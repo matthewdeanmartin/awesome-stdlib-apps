@@ -25,3 +25,8 @@ So a dependency in `pyproject.toml` is fine if the code copes without it.
 
 - [Apps that aren't listed](not-listed.md): their main job needs packages. Decided 2026-12-27 not to change them.
 - The README clone steps, and running safe_whale and metametameta without packages, were fixed on 2026-12-27.
+
+## Other people's apps
+
+- [Shortlist](shortlist.md): 20 to consider first.
+- [Candidates](candidates.md): everything `make find-apps` opened.
