@@ -2,7 +2,7 @@ Title: urllib GUI
 App: urllib_gui
 Slug: urllib-gui
 Tagline: an HTTP request tool in pure Python
-Category: Files and web
+Category: Network and web
 Schema: DeveloperApplication
 Docs: https://urllib-gui.readthedocs.io/en/latest/
 Description: Send HTTP requests, inspect the headers and response, and read web pages as text. Copies any request as Python or curl.

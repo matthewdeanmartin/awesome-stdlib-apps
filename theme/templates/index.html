@@ -1,28 +1,44 @@
 {% extends "base.html" %}
 {% block title %}Python desktop apps that need nothing but Python{% endblock %}
+{% block description %}{{ articles|length }} Python desktop apps that run from a git clone with only the standard library and tkinter. No pip, no installer, no administrator rights.{% endblock %}
+{% block head %}
+<script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "WebSite", "name": SITENAME, "description": SITEDESCRIPTION, "url": SITEURL ~ "/"}|tojson }}</script>
+{% endblock %}
 {% block content %}
-<div class="grid-row grid-gap">
-  <div class="desktop:grid-col-3">
-    <nav class="site-side" aria-label="Kinds of app">
-      <ul class="usa-sidenav">
-        {% for category, apps in categories|sort %}
-        <li class="usa-sidenav__item"><a href="#{{ category.slug }}">{{ category }} ({{ apps|length }})</a></li>
-        {% endfor %}
-      </ul>
-    </nav>
-  </div>
-  <div class="desktop:grid-col-9">
-    <div class="usa-prose">
-      <h1>Python desktop apps that need nothing but Python</h1>
-      <p class="usa-intro">Clone one and run it. No pip, no installer and no administrator rights: these {{ articles|length }} apps use only the standard library and tkinter.</p>
-      <p>They are for computers where you have Python but can’t install software. <a href="{{ SITEURL }}/run/">See how to run one</a>, even without git.</p>
-    </div>
-    {% for category, apps in categories|sort %}
-    <section class="site-group" id="{{ category.slug }}" aria-labelledby="{{ category.slug }}-title">
-      <h2 id="{{ category.slug }}-title"><a class="usa-link" href="{{ SITEURL }}/{{ category.url }}">{{ category }}</a></h2>
-      {% set level = "h3" %}{% include "collection.html" %}
-    </section>
-    {% endfor %}
-  </div>
+<div class="usa-prose">
+  <h1>Python desktop apps that need nothing but Python</h1>
+  <p class="usa-intro">Clone one and run it. No pip, no installer and no administrator rights: these {{ articles|length }} apps use only the standard library and tkinter.</p>
+  <p>They are for computers where you have Python but can’t install software. <a href="{{ SITEURL }}/run/">See how to run one</a>, even without git.</p>
 </div>
+<section class="site-group" aria-labelledby="picks">
+  <h2 id="picks">Our {{ articles|picks|length }} picks</h2>
+  <ul class="usa-card-group">
+    {% for app in articles|picks %}
+    <li class="usa-card tablet:grid-col-6 desktop:grid-col-3">
+      <div class="usa-card__container">
+        <div class="usa-card__header"><h3 class="usa-card__heading"><a class="usa-link" href="{{ SITEURL }}/{{ app.url }}">{{ app.title }}</a></h3></div>
+        {% if app.app in SCREENSHOTS %}{% set size = SCREENSHOTS[app.app] %}
+        <div class="usa-card__media usa-card__media--inset"><div class="usa-card__img site-thumb">
+          <img src="{{ SITEURL }}/theme/screenshots/{{ app.app }}.png" width="{{ size[0] }}" height="{{ size[1] }}" alt=""{% if loop.index > 4 %} loading="lazy"{% endif %}>
+        </div></div>{% endif %}
+        <div class="usa-card__body"><p>{{ app.description }}</p></div>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+<section class="site-group" aria-labelledby="kinds">
+  <h2 id="kinds">Browse by kind</h2>
+  <ul class="usa-collection usa-collection--condensed site-kinds">
+    {% for category, apps in categories|sort %}
+    <li class="usa-collection__item">
+      <div class="usa-collection__body">
+        <h3 class="usa-collection__heading"><a class="usa-link" href="{{ SITEURL }}/{{ category.url }}">{{ category }} ({{ apps|length }})</a></h3>
+        <p class="usa-collection__description">{{ CATEGORY_TEXT[category.name] }}</p>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+  <p><a class="usa-link" href="{{ SITEURL }}/apps/">See all {{ articles|length }} apps on one page</a></p>
+</section>
 {% endblock %}

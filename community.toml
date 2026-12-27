@@ -1,0 +1,1620 @@
+# Other people's apps. The owner approved this list on 2026-12-27. Nobody has reviewed the code.
+#
+# repo               owner/name on GitHub
+# module or script   how it starts, as in apps.toml
+# title, category, description   written for this site. No full stop at the end of the description
+# needs              other software, hardware or accounts for its main job
+# system             if it is made for one system only
+# language           if the window isn't in English
+# pick               order on the home page
+# hide_screenshot    true if the picture shouldn't be published
+
+[[app]]
+repo = "chyok/ollama-gui"
+script = "ollama_gui.py"
+title = "Ollama GUI"
+category = "AI tools"
+description = "Chat with a local Ollama model in a simple window"
+license = "MIT"
+needs = "an Ollama server"
+pick = 14
+
+[[app]]
+repo = "luli395/android_everything"
+script = "main.py"
+title = "Android Everything"
+category = "Files and folders"
+description = "Search the files on an Android device from your computer"
+license = "MIT"
+needs = "an Android device and adb"
+
+[[app]]
+repo = "akhil-dara/sqlite-gui-analyzer"
+script = "sqlite_gui_analyzer.py"
+title = "SQLite GUI Analyzer"
+category = "Data and statistics"
+description = "Browse and search SQLite databases, decode binary fields and recover deleted rows, without changing the file"
+license = "MIT"
+pick = 1
+
+[[app]]
+repo = "tonderaikawere/python-learning"
+script = "app.py"
+title = "Python Learning"
+category = "Learning"
+description = "Learn Python with lessons, examples to run, a practice editor and a quiz"
+license = "MIT"
+pick = 15
+
+[[app]]
+repo = "rezamardani01/codetree"
+module = "codetree"
+title = "CodeTree"
+category = "Developer tools"
+description = "See a codebase as an animated tree, with lines of code and languages for each folder"
+license = "MIT"
+pick = 13
+
+[[app]]
+repo = "jamesccupps/PingerPlot"
+module = "pingerplot"
+title = "PingerPlot"
+category = "Network and web"
+description = "Watch the network path to a host over time, with loss, delay and route changes"
+license = "MIT"
+pick = 5
+
+[[app]]
+repo = "radar-blip/texpert"
+script = "texpert.py"
+title = "Texpert"
+category = "Text and documents"
+description = "Write and edit plain text in a small, simple editor"
+license = "MIT"
+pick = 10
+
+[[app]]
+repo = "SergiosZZz/mxl-column-editor"
+script = "mxl_column_editor.py"
+title = "MXL Column Editor"
+category = "Text and documents"
+description = "Add, rename or delete columns across a folder of 1C:Enterprise .mxl documents"
+license = "MIT"
+needs = "1C:Enterprise for previews"
+
+[[app]]
+repo = "CafeConFenix/Bookfinch"
+module = "bookfinch"
+title = "Bookfinch"
+category = "Text and documents"
+description = "Search 21 open sources for free, legal books and download them"
+license = "MIT"
+pick = 4
+
+[[app]]
+repo = "Messansio/vertSheet"
+module = "vertsheet"
+title = "vertSheet"
+category = "Music, video and pictures"
+description = "Turn piano sheet music on its side, so it reads from top to bottom"
+license = "MIT"
+
+[[app]]
+repo = "abhishek-2006/Restaurant-Mangement-System-Python"
+script = "main.py"
+title = "Restaurant Order System"
+category = "Money and business"
+description = "Track pending and recently served restaurant orders"
+license = "MIT"
+
+[[app]]
+repo = "dexxstar1854/bluestar"
+script = "e.py"
+title = "BlueStar"
+category = "Developer tools"
+description = "Write and run programs in BlueStar, a small language written in Python"
+license = "MIT"
+
+[[app]]
+repo = "227294452ct/codex-traffic-light-win"
+script = "codex_light/app.py"
+title = "Codex Traffic Light"
+category = "AI tools"
+description = "See the status of Codex and Hermes agents as a floating traffic light"
+license = "Apache-2.0"
+needs = "Codex or Hermes"
+system = "Windows"
+language = "Chinese"
+
+[[app]]
+repo = "jamesccupps/FlavorForge"
+script = "flavorforge.py"
+title = "FlavorForge"
+category = "Notes, tasks and time"
+description = "Invent recipes from foods that share flavors, with filters for diets"
+license = "MIT"
+
+[[app]]
+repo = "mohammadjafari-dev/ExtensionFixer"
+script = "filetype_gui.py"
+title = "ExtensionFixer"
+category = "Files and folders"
+description = "Find files whose extension doesn't match what is inside, and rename them"
+license = "MIT"
+pick = 3
+
+[[app]]
+repo = "Equilibrium73/lm-studio-monitor"
+script = "monitor.py"
+title = "LM Studio Monitor"
+category = "AI tools"
+description = "See whether LM Studio keeps a model in graphics memory or system memory"
+license = "MIT"
+needs = "LM Studio"
+system = "Windows"
+language = "German, English"
+
+[[app]]
+repo = "D1000X/GrafixControl"
+script = "src/ui/usuarios_ui.py"
+title = "GrafixControl"
+category = "Money and business"
+description = "Manage quotes, customers, stock and production for a print shop"
+license = "GPL-3.0"
+language = "Portuguese"
+
+[[app]]
+repo = "Sizar-Dev/antigravity-backup-restore"
+script = "backup_antigravity.py"
+title = "Antigravity Backup"
+category = "AI tools"
+description = "Back up, check, restore and merge Google Antigravity conversations"
+license = ""
+needs = "Google Antigravity"
+system = "Windows"
+
+[[app]]
+repo = "TheLastMemeLeft/kenshi-start-forge"
+script = "app.py"
+title = "Kenshi Start Forge"
+category = "Game tools"
+description = "Design a starting squad, location and gear for the game Kenshi"
+license = "MIT"
+needs = "Kenshi"
+
+[[app]]
+repo = "lwc-XEH/ileapp-zh"
+script = "workbench.py"
+title = "iLEAPP ZH"
+category = "Science and engineering"
+description = "Turn iLEAPP phone forensics reports into Chinese"
+license = ""
+needs = "iLEAPP reports"
+language = "Chinese"
+
+[[app]]
+repo = "AhmedAlhadi/ollama_model_extractor"
+script = "ollama_export_gui.py"
+title = "Ollama Model Extractor"
+category = "AI tools"
+description = "Copy Ollama models from one computer to another without downloading them again"
+license = "MIT"
+needs = "Ollama"
+
+[[app]]
+repo = "AwenAINotes/awen-lan-share"
+script = "lan_share.py"
+title = "Awen LAN Share"
+category = "Network and web"
+description = "Share files and folders between computers on the same network"
+license = "MIT"
+language = "Chinese"
+
+[[app]]
+repo = "EMRECAN-1907/anno1800-save-tools"
+script = "anno_boost_gui.py"
+title = "Anno 1800 Save Tools"
+category = "Game tools"
+description = "Convert Anno 1800 saved games to XML and back, or change your money"
+license = "MIT"
+needs = "Anno 1800"
+
+[[app]]
+repo = "Hans-Tandt/Windows_System_Repair"
+script = "dark_scrollbar.py"
+title = "Windows System Repair"
+category = "System and security"
+description = "Run Windows' own repair tools, such as DISM, SFC and CHKDSK, from one window"
+license = "MIT"
+needs = "administrator rights"
+system = "Windows"
+
+[[app]]
+repo = "Ichrafsassi/Flight-Reservation-Desktop-App-Using-Tkinter-and-SQLite"
+script = "main.py"
+title = "FlySky Reservations"
+category = "Money and business"
+description = "Book and manage flight reservations in a sample SQLite app"
+license = "MIT"
+
+[[app]]
+repo = "JonDuplain16/TkBuilder"
+script = "app.py"
+title = "TkBuilder"
+category = "Developer tools"
+description = "Design tkinter windows by drag and drop, then export the code"
+license = "MIT"
+pick = 11
+
+[[app]]
+repo = "Liu-Project/floating-timer"
+script = "src/floating_timer.py"
+title = "Floating Timer"
+category = "Notes, tasks and time"
+description = "Keep a see-through countdown or stopwatch on top of other windows"
+license = "MIT"
+language = "Chinese"
+
+[[app]]
+repo = "Luis-lhgdf/claudecode-usage-widget"
+module = "ccwidget"
+title = "CC Widget"
+category = "AI tools"
+description = "See your Claude Code usage limits in a floating widget"
+license = "MIT"
+needs = "Claude Code"
+system = "Windows"
+language = "Portuguese"
+
+[[app]]
+repo = "MC-Oruc/File-Organizer-Tool"
+script = "main.py"
+title = "File Organizer Tool"
+category = "Files and folders"
+description = "Sort files into folders by the start of their names, with preview and undo"
+license = ""
+
+[[app]]
+repo = "RichUmbrella/GameNewsHub"
+module = "gamenewshub"
+title = "Game News Hub"
+category = "Game tools"
+description = "Find the games installed on your computer and read recent news about them"
+license = "MIT"
+system = "Windows"
+
+[[app]]
+repo = "RohitSingh0007-png/2048"
+script = "2048_game.py"
+title = "2048"
+category = "Games"
+description = "Slide and merge tiles to reach 2048, with a local leaderboard"
+license = "MIT"
+
+[[app]]
+repo = "RxinnotRstar/ratio-finder-python"
+script = "ratio-finder-python-by-Rxinns.py"
+title = "Ratio Finder"
+category = "Science and engineering"
+description = "Turn any two numbers into a simple whole-number ratio that is close enough"
+license = "MIT"
+language = "Chinese"
+
+[[app]]
+repo = "SamuelDesign928/Personal-Budgeting-App"
+script = "main.py"
+title = "Personal Budgeting App"
+category = "Money and business"
+description = "Track spending against budgets, with reports"
+license = "MIT"
+
+[[app]]
+repo = "Sturdy-Thimble/Audio-to-Sanskrit-to-English-Translator"
+script = "Versions [includes src]/V01D Audio to Sanksrit Translator 0.1 Alpha.py"
+title = "Sanskrit Audio Translator"
+category = "Music, video and pictures"
+description = "Map the sounds in a recording to Sanskrit notes, and generate chant tones"
+license = "MIT"
+
+[[app]]
+repo = "WanQTs/HashTool"
+script = "app.py"
+title = "HashTool"
+category = "Files and folders"
+description = "Calculate and compare file checksums, such as SHA-256 and MD5"
+license = "MIT"
+system = "Windows"
+
+[[app]]
+repo = "Xeayy/deep-folder-flattener"
+script = "main.py"
+title = "Deep Folder Flattener"
+category = "Files and folders"
+description = "Move files out of deeply nested folders into one, renaming duplicates"
+license = "MIT"
+system = "Windows"
+
+[[app]]
+repo = "Yata-Datacom/Jalur"
+script = "src/jalur/app.py"
+title = "Jalur"
+category = "Network and web"
+description = "Plan networks, check devices in batches and fill in configuration templates"
+license = "MIT"
+language = "Chinese"
+
+[[app]]
+repo = "YiShan-X/opencode-task-orchestrator"
+script = "opencode_orchestrator.py"
+title = "OpenCode Orchestrator"
+category = "AI tools"
+description = "Queue and run OpenCode tasks across several projects"
+license = "MIT"
+needs = "OpenCode"
+language = "Chinese"
+
+[[app]]
+repo = "ZDStudios/scratchpy-studio"
+script = "scratchpy_studio.py"
+title = "ScratchPy Studio"
+category = "Developer tools"
+description = "Build real Python programs by dragging Scratch-style blocks"
+license = "MIT"
+pick = 12
+
+[[app]]
+repo = "Zeray-World/RegistryBackupRestorer"
+script = "main.py"
+title = "Registry Backup Restorer"
+category = "System and security"
+description = "Back up and restore common Windows settings, such as the taskbar and file associations"
+license = "MIT"
+system = "Windows"
+language = "Chinese"
+
+[[app]]
+repo = "apothemm/focus-harbor"
+script = "app.py"
+title = "Focus Harbor"
+category = "Notes, tasks and time"
+description = "Time focused work and breaks, with a session history and CSV export"
+license = "MIT"
+language = "Russian"
+
+[[app]]
+repo = "apothemm/snippet-shelf"
+script = "app.py"
+title = "SnippetShelf"
+category = "Text and documents"
+description = "Keep reusable text templates with blanks to fill in"
+license = "MIT"
+language = "Russian"
+
+[[app]]
+repo = "arfarfgit/article-scraper"
+module = "article_scraper"
+title = "Article Scraper"
+category = "Network and web"
+description = "Save web articles as clean text files, one page or a whole site at a time"
+license = "MIT"
+
+[[app]]
+repo = "asifmahmuddev/personal-task-board"
+module = "task_board"
+title = "Personal Task Board"
+category = "Notes, tasks and time"
+description = "Organize tasks on a Kanban board with priorities, due dates and tags"
+license = "Apache-2.0"
+pick = 8
+
+[[app]]
+repo = "asvanix/screen-draw"
+script = "screen_draw.py"
+title = "Screen Draw"
+category = "Music, video and pictures"
+description = "Draw on top of your screen with the mouse, for demos and teaching"
+license = "MIT"
+system = "Windows"
+
+[[app]]
+repo = "denvermotel/minimalFTP"
+script = "minimalftp_gui.py"
+title = "minimalFTP"
+category = "Network and web"
+description = "Transfer files over FTP or FTPS, or keep a folder in sync"
+license = "MIT"
+
+[[app]]
+repo = "door-studio/ai-blocks"
+script = "main.py"
+title = "AI Blocks"
+category = "Learning"
+description = "Learn how machine learning works by building small models from blocks"
+license = "MIT"
+
+[[app]]
+repo = "dragonsterm/claude-code-manager"
+script = "main.py"
+title = "Claude Code Manager"
+category = "AI tools"
+description = "Pick a project folder and start Claude Code in it"
+license = "MIT"
+needs = "Claude Code"
+system = "Windows"
+
+[[app]]
+repo = "el3ssal/IS201-Course-Project"
+script = "main.py"
+title = "Wedding Hall Manager"
+category = "Money and business"
+description = "Manage bookings, customers and payments for a wedding hall"
+license = "Apache-2.0"
+
+[[app]]
+repo = "fifaba/game-and-watch-manhole"
+script = "manhole.py"
+title = "Manhole"
+category = "Games"
+description = "Play a remake of a 1981 handheld LCD game"
+license = ""
+
+[[app]]
+repo = "grit888/NeepuFlow"
+script = "neepu_flow.py"
+title = "NeepuFlow"
+category = "Network and web"
+description = "Sign in to the NEEPU campus network automatically"
+license = "MIT"
+needs = "a NEEPU campus account"
+system = "Windows"
+language = "Chinese"
+
+[[app]]
+repo = "ikun20110317/file-compare-tool"
+script = "file_compare_tool.py"
+title = "File Compare Tool"
+category = "Files and folders"
+description = "Find missing, changed and extra files between a folder and its backup"
+license = "MIT"
+
+[[app]]
+repo = "jasan-011/LawBuddy"
+script = "main.py"
+title = "LawBuddy"
+category = "Learning"
+description = "Ask questions about Indian law in a retro terminal"
+license = "Unlicense"
+needs = "a Gemini API key"
+
+[[app]]
+repo = "jongsu-king/perovskite-opv-solution-calculator"
+script = "solution_calculator.py"
+title = "Solution Preparation Calculator"
+category = "Science and engineering"
+description = "Work out the masses and volumes for perovskite and organic solar cell solutions"
+license = "MIT"
+
+[[app]]
+repo = "lilgremlion/roblox-dev-toolkit"
+script = "devex_calculator.py"
+title = "Roblox Dev Toolkit"
+category = "Game tools"
+description = "Calculate Roblox creator earnings, fees and revenue splits"
+license = "MIT"
+
+[[app]]
+repo = "maherayash/website-audit-tool"
+script = "app.py"
+title = "Website Audit Tool"
+category = "Network and web"
+description = "Check a website's SEO, security, speed and mobile layout, and save a report"
+license = "MIT"
+
+[[app]]
+repo = "matziq/cargo-hunters-save-editor"
+script = "editor_gui.py"
+title = "Cargo Hunters Save Editor"
+category = "Game tools"
+description = "Edit an offline Cargo Hunters saved game"
+license = "GPL-3.0"
+needs = "Cargo Hunters"
+system = "Windows"
+
+[[app]]
+repo = "meherazhosensiam/On-Screen-Keyboard"
+script = "on_screen_keyboard.py"
+title = "On-Screen Keyboard"
+category = "System and security"
+description = "Type with the mouse, with word suggestions and sticky keys"
+license = "GPL-3.0"
+system = "Windows"
+
+[[app]]
+repo = "ronaldgoodchild/dism-tool"
+script = "dism_tool.py"
+title = "DISM Tool"
+category = "System and security"
+description = "Build and service Windows images without typing DISM commands"
+license = "MIT"
+needs = "administrator rights"
+system = "Windows"
+
+[[app]]
+repo = "ronaldgoodchild/technicians-toolkit"
+script = "technicians_toolkit.py"
+title = "Technician's Toolkit"
+category = "System and security"
+description = "Check, repair and clean up Windows computers from one window"
+license = "MIT"
+needs = "administrator rights"
+system = "Windows"
+
+[[app]]
+repo = "sebastiansiju/inventory-management-system"
+script = "inventory_manager.py"
+title = "Inventory Management System"
+category = "Money and business"
+description = "Track stock, look up items by code and reorder when they run low"
+license = "MIT"
+
+[[app]]
+repo = "shubh72010/moonfall"
+script = "game.py"
+title = "Moonfall"
+category = "Games"
+description = "Shoot and dodge through waves in a pixel-art arcade game"
+license = "MIT"
+
+[[app]]
+repo = "sstalkerr31-ai/sky-animpack-tool"
+script = "legacy/animpack_tool.py"
+title = "Sky Animpack Tool"
+category = "Game tools"
+description = "View, play and edit animation files from Sky: Children of the Light"
+license = "MIT"
+
+[[app]]
+repo = "sztaroszta/PyCleanse"
+script = "python_package_cleaner.py"
+title = "PyCleanse"
+category = "Developer tools"
+description = "Find outdated Python packages, see their size and remove them cleanly"
+license = "MIT"
+
+[[app]]
+repo = "uncleJumbik/half-past"
+script = "main.py"
+title = "Half Past"
+category = "Notes, tasks and time"
+description = "Time your work, keep a timesheet and see your week as a chart"
+license = "MIT"
+pick = 7
+
+[[app]]
+repo = "1966bc/pittacium"
+script = "pittacium.py"
+title = "Pittacium"
+category = "Science and engineering"
+description = "Design and print clear barcode labels for a laboratory"
+license = "GPL-3.0"
+needs = "a Zebra printer to print"
+language = "Italian"
+
+[[app]]
+repo = "AlirezaAsady/md-note-toolkit"
+script = "md_batch_gui.py"
+title = "Markdown Note Toolkit"
+category = "Text and documents"
+description = "Clean up Markdown notes, with color, folding sections and right-to-left text"
+license = "MIT"
+
+[[app]]
+repo = "Alpaert/sub-renamer-gui"
+script = "subtitle_extractor.py"
+title = "Sub Renamer"
+category = "Music, video and pictures"
+description = "Rename subtitle files to match their videos, and extract subtitles from MKV files"
+license = "MIT"
+system = "Windows"
+language = "Chinese"
+
+[[app]]
+repo = "AmirinNS/ai-context"
+script = "python_gui_app.py"
+title = "AI Context"
+category = "AI tools"
+description = "Pack a project into one text file to paste into an AI chat"
+license = "MIT"
+
+[[app]]
+repo = "AmjadMKhan/python-tetris"
+script = "src/tetris.py"
+title = "Python Tetris"
+category = "Games"
+description = "Play classic falling blocks"
+license = "MIT"
+
+[[app]]
+repo = "AnguoCYF/codex-thread-manager"
+script = "codex_thread_manager.py"
+title = "Codex Thread Manager"
+category = "AI tools"
+description = "Browse, archive and delete Codex conversations on your computer"
+license = "MIT"
+needs = "Codex"
+
+[[app]]
+repo = "AralimNGA/speicher-scan"
+script = "Contents/Resources/speicherscan_app.py"
+title = "Speicher Scan"
+category = "Files and folders"
+description = "See what fills your disk as a folder tree and a treemap"
+license = "MIT"
+system = "macOS"
+language = "German"
+
+[[app]]
+repo = "Ark310/codex-session-manager"
+script = "codex_session_manager.py"
+title = "Codex Session Manager"
+category = "AI tools"
+description = "Watch running Codex sessions, token use and rate limits"
+license = "MIT"
+needs = "Codex"
+system = "Windows"
+
+[[app]]
+repo = "Ark310/readai-meeting-downloader"
+script = "readai_gui.py"
+title = "Read AI Downloader"
+category = "Notes, tasks and time"
+description = "Export Read AI meeting recordings, reports and transcripts in bulk"
+license = "MIT"
+needs = "a Read AI account"
+system = "Windows"
+
+[[app]]
+repo = "Artpardsur/work_timer"
+script = "gui_app.py"
+title = "Work Timer"
+category = "Notes, tasks and time"
+description = "Get reminders to stand up, blink and drink water while you work"
+license = "MIT"
+system = "Windows"
+language = "Russian"
+
+[[app]]
+repo = "BeepBoopT26/clipboard-plus"
+script = "clipboard_plus.py"
+title = "Clipboard Plus"
+category = "Notes, tasks and time"
+description = "Keep a history of what you copy, with saved snippets"
+license = "MIT"
+
+[[app]]
+repo = "CAnifas/Item-Manager"
+script = "item_ID.py"
+title = "Item Manager"
+category = "Notes, tasks and time"
+description = "Store items with icons and find them again by number or name"
+license = "MPL-2.0"
+language = "Russian"
+
+[[app]]
+repo = "CameronCrow/mcgen"
+module = "mcgen"
+title = "mcgen"
+category = "Game tools"
+description = "Generate Minecraft worlds with full control of the settings"
+license = "MIT"
+needs = "Java and a Minecraft server file"
+
+[[app]]
+repo = "Corread8/codex-usage-monitor"
+script = "codex_usage.py"
+title = "Codex Usage Monitor"
+category = "AI tools"
+description = "See your Codex rate limits and weekly use in a small widget"
+license = "MIT"
+needs = "Codex"
+
+[[app]]
+repo = "Costel-Iordan/Plan-Console-App"
+script = "plan-console.py"
+title = "Plan Console"
+category = "AI tools"
+description = "Plan and track work sessions for AI coding agents"
+license = "Apache-2.0"
+
+[[app]]
+repo = "Desai668/Hostel_management_system"
+script = "main.py"
+title = "Hostel Management System"
+category = "Money and business"
+description = "Manage students, rooms, fees, visitors and complaints in a hostel"
+license = "MIT"
+
+[[app]]
+repo = "Devon-GS/OFX-Viewer"
+script = "ofx_viewer.py"
+title = "OFX Viewer"
+category = "Money and business"
+description = "Read, search and export bank statements in OFX and QFX format"
+license = "MIT"
+
+[[app]]
+repo = "EMarionih/Sun-and-Moon"
+script = "sunMoon-4.py"
+title = "Sun and Moon"
+category = "Games"
+description = "Watch a sun and a moon made of text crash into each other"
+license = "MIT"
+
+[[app]]
+repo = "FlopyHU/subbox-designer"
+script = "subbox_designer_v2.3.py"
+title = "Subwoofer Box Designer"
+category = "Science and engineering"
+description = "Design a subwoofer box, view it in 3D and export a cutting list"
+license = ""
+
+[[app]]
+repo = "HakubaCode/File-Integrity-Monitor"
+script = "fim_app.py"
+title = "File Integrity Monitor"
+category = "System and security"
+description = "Get warned when files in a folder change"
+license = "MIT"
+system = "Windows"
+
+[[app]]
+repo = "Heykullat/file_collector"
+script = "file_collector.py"
+title = "File Collector"
+category = "Files and folders"
+description = "Copy or move files of chosen types from many folders into one"
+license = "MIT"
+
+[[app]]
+repo = "JatanMehta19/Aurora"
+script = "gui.py"
+title = "Aurora"
+category = "Developer tools"
+description = "Write programs in Aurora, a small typed language with its own editor"
+license = "MIT"
+
+[[app]]
+repo = "Luxcordia/binlang"
+script = "main.py"
+title = "Binlang"
+category = "Text and documents"
+description = "Convert text to binary and back"
+license = "MIT"
+
+[[app]]
+repo = "Lywright83/claude-desktop-pet"
+script = "claude_pet.py"
+title = "Claude Desktop Pet"
+category = "Games"
+description = "Keep a pixel pet on your desktop that reacts to Claude Code"
+license = "MIT"
+needs = "Claude Code"
+system = "Windows"
+
+[[app]]
+repo = "MauryaKandula/DuplicateCleaner"
+script = "duplicate_cleaner.py"
+title = "Duplicate Cleaner"
+category = "Files and folders"
+description = "Find duplicate files and see how much space you would get back"
+license = "MIT"
+system = "Windows"
+
+[[app]]
+repo = "MohamedLatif5/Subtitle-Edit"
+script = "main.py"
+title = "Bilingual Subtitles"
+category = "Music, video and pictures"
+description = "Merge two subtitle files in different languages into one"
+license = "MIT"
+
+[[app]]
+repo = "Moysed/claude-usage"
+script = "claude_usage.py"
+title = "Claude Usage"
+category = "AI tools"
+description = "See your Claude plan limits beside a pixel crab"
+license = "MIT"
+needs = "Claude Code"
+
+[[app]]
+repo = "Nancy521926/codec-translator"
+script = "编码转译工具.py"
+title = "Codec Translator"
+category = "Developer tools"
+description = "Encode and decode Base64, URLs, hex, HTML and more, offline"
+license = "MIT"
+system = "Windows"
+language = "Chinese"
+
+[[app]]
+repo = "NikkyBun/WhoIs"
+script = "whois_nameservers.py"
+title = "WhoIs"
+category = "Network and web"
+description = "Look up who runs a list of domains, and their name servers"
+license = "MIT"
+
+[[app]]
+repo = "Rg100152/neon-access-portal"
+script = "loginnnnnnnnnnnnn.py"
+title = "Neon Access Portal"
+category = "Developer tools"
+description = "See how a sign-up and login screen can store passwords safely"
+license = "MIT"
+
+[[app]]
+repo = "Saadee-1/cubesat-ground-station"
+module = "groundstation"
+title = "CubeSat Ground Station"
+category = "Science and engineering"
+description = "Send commands to a small satellite, or to the simulator included"
+license = "MIT"
+
+[[app]]
+repo = "SuperZydan/SuperZydan-Temp-Widget"
+script = "temp_widget.py"
+title = "Temp Widget"
+category = "System and security"
+description = "Show processor, graphics and memory readings on top of other windows"
+license = "MIT"
+needs = "LibreHardwareMonitor"
+system = "Windows"
+
+[[app]]
+repo = "Sys64k/clcr"
+module = "clcr"
+title = "Lighting Control Center"
+category = "System and security"
+description = "Control keyboard, case and mouse lighting on Linux"
+license = "MIT"
+needs = "Akko, ASUS or Logitech lights"
+system = "Linux"
+
+[[app]]
+repo = "TBAILIBILLAL/password-analyzer"
+module = "password_analyzer"
+title = "Password Strength Analyzer"
+category = "System and security"
+description = "Check how strong a password is and get stronger suggestions, offline"
+license = "MIT"
+
+[[app]]
+repo = "Talentless-Rift/invokyr-save-editor"
+script = "invokyr_gui.py"
+title = "Invokyr Save Editor"
+category = "Game tools"
+description = "Edit money, upgrades and items in an Invokyr saved game"
+license = "MIT"
+needs = "Invokyr"
+
+[[app]]
+repo = "The-Personal-Toolsetation/azki"
+script = "azki.py"
+title = "azki"
+category = "Text and documents"
+description = "Draw diagrams with plain text characters: boxes, lines and arrows"
+license = "GPL-3.0"
+pick = 9
+
+[[app]]
+repo = "The-Random-Phantom/Amethyst-Timer"
+script = "Amethyst.py"
+title = "Amethyst Timer"
+category = "Notes, tasks and time"
+description = "Run a see-through countdown timer or stopwatch"
+license = "MIT"
+system = "macOS"
+
+[[app]]
+repo = "TheunisLaGrange/sqlite_viewer"
+script = "run_sqlite_viewer.py"
+title = "SQLite Viewer"
+category = "Data and statistics"
+description = "Browse SQLite tables, run queries and export the results to CSV"
+license = "MIT"
+
+[[app]]
+repo = "Wasserpuncher/Sanitize-It"
+script = "sanitize_it.py"
+title = "Sanitize-It"
+category = "Text and documents"
+description = "Remove passwords, keys, addresses and card numbers from logs before you share them"
+license = "MIT"
+
+[[app]]
+repo = "Xrowly/Simple-Minimalistic-Household-Finance-Manager"
+script = "Finance.py"
+title = "Household Finance Manager"
+category = "Money and business"
+description = "Track household spending and cash by category"
+license = "MIT"
+
+[[app]]
+repo = "YUStulinu/Smith-Waterman_Algorithm"
+script = "gui.py"
+title = "Smith-Waterman"
+category = "Science and engineering"
+description = "Align DNA or protein sequences and see each step of the method"
+license = "MIT"
+
+[[app]]
+repo = "YigitKw/Campus-Resource-Reservation-System"
+script = "arayuz.py"
+title = "Campus Reservations"
+category = "Money and business"
+description = "Book campus rooms and equipment in a simulated system with waiting lists"
+license = "MIT"
+
+[[app]]
+repo = "YuganshGoyal2007/Tkinter"
+script = "11 of final.py"
+title = "QR Attendance"
+category = "Learning"
+description = "Manage classes and take attendance with QR codes"
+license = "Apache-2.0"
+
+[[app]]
+repo = "Yusuf-Tarlak/FunctionLab"
+script = "hesap_makinesi.py"
+title = "FunctionLab"
+category = "Science and engineering"
+description = "Plot functions, find roots and turning points, and hear a graph as sound"
+license = "MIT"
+pick = 16
+
+[[app]]
+repo = "ZengLLQ/chess"
+script = "main.py"
+title = "Royal Sage Chess"
+category = "Games"
+description = "Play chess against the computer"
+license = "MIT"
+needs = "a Gemini API key for the coach"
+
+[[app]]
+repo = "Zzzyyxx/aircraft-sizing-calculator"
+script = "aircraft_sizing_calculator.py"
+title = "Aircraft Sizing Calculator"
+category = "Science and engineering"
+description = "Estimate an aircraft's weight, wing and power from its payload, speed and range"
+license = "MIT"
+language = "Chinese"
+
+[[app]]
+repo = "adhityamishra30-maker/emergency-assistant-system"
+script = "main.py"
+title = "Emergency Assistant"
+category = "Learning"
+description = "Read first-aid guidance and Indian emergency numbers"
+license = "MIT"
+
+[[app]]
+repo = "alexdi2/PassphraseGen"
+script = "passgen.py"
+title = "PassphraseGen"
+category = "System and security"
+description = "Generate passphrases that are easy to remember, from word lists"
+license = "Apache-2.0"
+
+[[app]]
+repo = "anjalinmerosa/tkinter-all-in-one"
+script = "tkinter_all_in_one.py"
+title = "Tkinter All-in-One"
+category = "Developer tools"
+description = "See every common tkinter widget and layout in one window, with the code"
+license = "MIT"
+
+[[app]]
+repo = "anjomozda/FolderSorter"
+script = "gui.py"
+title = "Folder Sorter"
+category = "Files and folders"
+description = "Tidy a messy folder by file type, choose what moves, and undo it"
+license = "MIT"
+
+[[app]]
+repo = "anxntbhardwaj/CODSOFT_TASKS2"
+script = "main.py"
+title = "CalcX"
+category = "Notes, tasks and time"
+description = "Calculate with a scientific calculator that keeps a history"
+license = "MIT"
+
+[[app]]
+repo = "anxntbhardwaj/CODSOFT_TASKS3"
+script = "main.py"
+title = "KeyForge"
+category = "System and security"
+description = "Generate random passwords and passphrases"
+license = "MIT"
+
+[[app]]
+repo = "apanjocko/folderscanner"
+script = "folder_scanner.py"
+title = "Folder Size Scanner"
+category = "Files and folders"
+description = "See which folders take the most space"
+license = "MIT"
+
+[[app]]
+repo = "avro1199/python-regex-webscraper"
+script = "Scraping_GUI.py"
+title = "Regex Web Scraper"
+category = "Learning"
+description = "Learn web scraping with regular expressions, using news headlines"
+license = "GPL-3.0"
+
+[[app]]
+repo = "basharatfahad54-del/Snake-Game-python-offline-online-play"
+script = "snake_game.py"
+title = "Snake"
+category = "Games"
+description = "Play the classic snake game"
+license = "MIT"
+
+[[app]]
+repo = "chrisfik/vidquay"
+module = "vidquay"
+title = "vidquay"
+category = "Music, video and pictures"
+description = "Queue, pause and resume media downloads with yt-dlp"
+license = ""
+needs = "yt-dlp"
+
+[[app]]
+repo = "cottonnj/kicad-partbench"
+script = "kicad_partbench.py"
+title = "KiCad Partbench"
+category = "Science and engineering"
+description = "Import, repair and tidy parts in your KiCad libraries"
+license = "MIT"
+needs = "KiCad"
+
+[[app]]
+repo = "cptvalleyberg84/Journalious"
+module = "journalious"
+title = "Journalious"
+category = "Notes, tasks and time"
+description = "Keep a private journal with the keyboard, saved only on your computer"
+license = "MIT"
+system = "Windows"
+
+[[app]]
+repo = "cyberbazauz/ExamGuard"
+script = "Frontend/desktop_app.py"
+title = "ExamGuard"
+category = "Learning"
+description = "Give and take timed tests in full screen"
+license = "MIT"
+language = "Russian"
+
+[[app]]
+repo = "degenerator3003/NetPathGUI"
+script = "NetPathGUI.py"
+title = "NetPath GUI"
+category = "Network and web"
+description = "Trace the route to a host and see who runs each step"
+license = "MIT"
+
+[[app]]
+repo = "dhanish0711/AI-Based-Tic-Tac-Toe-Game"
+script = "main.py"
+title = "Tic-Tac-Toe"
+category = "Games"
+description = "Play tic-tac-toe against a computer that never loses"
+license = "MIT"
+
+[[app]]
+repo = "djfresh/minimal-py-sqlite-viewer"
+script = "minimalsqliteviewer.py"
+title = "Minimal SQLite Viewer"
+category = "Data and statistics"
+description = "Open a SQLite database and run queries, from a single file"
+license = ""
+
+[[app]]
+repo = "djlemke/7-GUIs-Tkinter"
+module = "guis"
+title = "7 GUIs"
+category = "Developer tools"
+description = "Compare seven classic interface exercises written in tkinter"
+license = "MIT"
+
+[[app]]
+repo = "dramitagrawal/PyDirStream"
+module = "pydirstream"
+title = "PyDirStream"
+category = "Notes, tasks and time"
+description = "Track research papers, their authors, status and submission dates"
+license = "MIT"
+
+[[app]]
+repo = "electricyoshi/Feedback-Phase-Shift-Sim"
+script = "feedback_phase_sim.py"
+title = "Feedback Phase Simulator"
+category = "Learning"
+description = "See how delay in a feedback loop makes an amplifier unstable"
+license = "MIT"
+
+[[app]]
+repo = "elqadyabdelwahab-hack/ai-titans-robot"
+script = "AI_TITANS_BOT.py"
+title = "AI Titans Robot"
+category = "Games"
+description = "Keep an animated robot on your desktop"
+license = "MIT"
+
+[[app]]
+repo = "emilhumm/ClaudeCodeCost"
+script = "moneysaved_live.py"
+title = "Claude Code Cost"
+category = "AI tools"
+description = "See what your Claude Code use would cost at API prices"
+license = "MIT"
+needs = "Claude Code"
+
+[[app]]
+repo = "gruto-art/morning-tabs"
+script = "opener-app.py"
+title = "Morning Tabs"
+category = "Notes, tasks and time"
+description = "Open your daily web pages one at a time, each in the right Chrome profile"
+license = "MIT"
+needs = "Google Chrome"
+system = "macOS"
+language = "Hebrew"
+
+[[app]]
+repo = "hafezomar/etherea-tkinter-rpg"
+script = "main.py"
+title = "Etherea"
+category = "Games"
+description = "Explore a dark fantasy dungeon, with three classes and boss fights"
+license = "MIT"
+pick = 19
+
+[[app]]
+repo = "i-voron/gamma-color-temperature"
+script = "gamma.py"
+title = "Gamma"
+category = "System and security"
+description = "Make your screen warmer or cooler with presets, on Linux with X11"
+license = "MIT"
+system = "Linux"
+
+[[app]]
+repo = "indomitusone/pypractice"
+script = "main.py"
+title = "PyPractice"
+category = "Learning"
+description = "Practice Python in a simple editor with a step-by-step debugger"
+license = "MIT"
+language = "Spanish"
+
+[[app]]
+repo = "itsmrbot/checkme"
+script = "main.py"
+title = "checkme"
+category = "Games"
+description = "Practice chess openings, middlegames and endgames against nine levels"
+license = "MIT"
+pick = 18
+
+[[app]]
+repo = "jongsu-king/nmr-analyzer"
+module = "nmranalyzer"
+title = "NMR Analyzer"
+category = "Science and engineering"
+description = "View and analyze NMR spectra from Bruker, ACD/Labs and JCAMP-DX files"
+license = "MIT"
+
+[[app]]
+repo = "kamran368syed-oss/breakout"
+module = "breakout"
+title = "Breakout"
+category = "Games"
+description = "Break bricks with a bat and ball, as in the 1976 arcade game"
+license = "MIT"
+pick = 20
+
+[[app]]
+repo = "kgarcia/cascade-course-merger"
+script = "cascade_merge_gui.py"
+title = "Cascade Course Merger"
+category = "Text and documents"
+description = "Merge Cascade LMS course exports into one web page for each module"
+license = "MIT"
+
+[[app]]
+repo = "kircheisgreen/Wooting_vJoy_Binder"
+script = "wooting_analog_vjoy_binder.py"
+title = "Wooting vJoy Binder"
+category = "Game tools"
+description = "Use an analog Wooting keyboard as a joystick"
+license = "MIT"
+needs = "a Wooting keyboard and vJoy"
+system = "Windows"
+
+[[app]]
+repo = "kubaam/ez-plinko-python"
+script = "main.py"
+title = "Plinko"
+category = "Games"
+description = "Drop balls through pegs and change the payouts"
+license = "MIT"
+
+[[app]]
+repo = "kyle2241345145351324321/uno"
+script = "ui.py"
+title = "LAN UNO"
+category = "Games"
+description = "Play the card game with 2 to 10 people on the same network"
+license = "MIT"
+
+[[app]]
+repo = "legacyveil/headroom"
+script = "headroom_widget.py"
+title = "Headroom"
+category = "AI tools"
+description = "See how much of your Claude allowance is left"
+license = "MIT"
+needs = "Claude Code"
+
+[[app]]
+repo = "leonelpedroza/Network_Port_Scout"
+script = "switchport_scout.py"
+title = "SwitchPort Scout"
+category = "Network and web"
+description = "Find out which network switch and port your computer is plugged into"
+license = "MIT"
+system = "Windows"
+
+[[app]]
+repo = "luoyuda123/PromptPersona"
+script = "main.py"
+title = "PromptPersona"
+category = "AI tools"
+description = "Answer 12 questions and get a reusable set of instructions for an AI"
+license = "MIT"
+needs = "an AI service for some features"
+
+[[app]]
+repo = "lv-dang/pnetlab-studio-console"
+script = "pnetlab_studio.py"
+title = "PNETLab Studio Console"
+category = "Network and web"
+description = "Open every device console in a network lab in one window"
+license = "MIT"
+
+[[app]]
+repo = "madnessbrainsbl/Laplace_Demon"
+script = "gui.py"
+title = "Laplace Demon"
+category = "Science and engineering"
+description = "Explore what can and can't be predicted, with chaos and cellular automata"
+license = "MIT"
+
+[[app]]
+repo = "maynard242/sync_folders"
+script = "gui.py"
+title = "Sync Folders"
+category = "Files and folders"
+description = "Keep folders in sync with rsync, with a trial run first"
+license = "MIT"
+needs = "rsync"
+
+[[app]]
+repo = "mchlcsAI/futmanager"
+script = "gui/app.py"
+title = "FutManager"
+category = "Games"
+description = "Run a football club season by season"
+license = "MIT"
+language = "Portuguese"
+
+[[app]]
+repo = "mdsaad31/python-text-editor"
+script = "texteditor.py"
+title = "PyEdit"
+category = "Text and documents"
+description = "Edit code or text with syntax colors and a dark mode"
+license = "MIT"
+
+[[app]]
+repo = "minn0x/diskpeek"
+script = "diskpeek.py"
+title = "diskpeek"
+category = "Files and folders"
+description = "See what is using your disk space, and find the largest files"
+license = "GPL-3.0"
+pick = 2
+
+[[app]]
+repo = "mshreyes/gutenread"
+module = "gutenread"
+title = "GutenRead"
+category = "Text and documents"
+description = "Speed-read Project Gutenberg books, one word at a time"
+license = "MIT"
+pick = 17
+
+[[app]]
+repo = "muhammadfazalerabbianjum-dot/adventures-of-AJX-704"
+script = "ICT project/brokenHighway/main.py"
+title = "Adventures of AJX-704"
+category = "Games"
+description = "Jump the gaps in a one-life arcade runner"
+license = ""
+
+[[app]]
+repo = "nzekenov/distributed_poker"
+script = "poker/client.py"
+title = "Distributed Poker"
+category = "Games"
+description = "Play Texas hold'em with friends on the same network"
+license = "MIT"
+
+[[app]]
+repo = "obeynothing/mc2zone"
+script = "mc2zone.py"
+title = "mc2zone"
+category = "Game tools"
+description = "Turn a Minecraft world into a map for The Zone drone simulator"
+license = "MIT"
+needs = "The Zone FPV Simulator"
+
+[[app]]
+repo = "okieotsec/ot-triage"
+script = "ot_triage_gui.py"
+title = "OT Triage"
+category = "System and security"
+description = "Decide which industrial control system vulnerabilities to fix first"
+license = "AGPL-3.0"
+
+[[app]]
+repo = "onetrickpony1/tvmi-rc"
+script = "tvmi-rc.py"
+title = "TVMi Recorder"
+category = "Music, video and pictures"
+description = "Record live channels from Malta's tvmi.mt, by hand or by schedule"
+license = "GPL-3.0"
+
+[[app]]
+repo = "ozdemirumit/XMLAuditViewer"
+script = "xml_audit_viewer.py"
+title = "XML Audit Viewer"
+category = "System and security"
+description = "Read and follow NetApp ONTAP file access logs"
+license = "MIT"
+needs = "NetApp ONTAP audit logs"
+
+[[app]]
+repo = "pabitralenka07/Countdown-Timer"
+script = "app.py"
+title = "Countdown Timer"
+category = "Notes, tasks and time"
+description = "Count down to several events and get an alert for each"
+license = "MIT"
+
+[[app]]
+repo = "pabitralenka07/Dollars-to-Cent"
+module = "dollars_to_cents"
+title = "Dollars to Cents"
+category = "Money and business"
+description = "Work out coins, change and the contents of a till"
+license = "MIT"
+
+[[app]]
+repo = "pangchi/usb_drive_health"
+script = "usb_drive_health.py"
+title = "USB Drive Health"
+category = "System and security"
+description = "Check a USB drive or memory card for errors and fake capacity"
+license = "MIT"
+
+[[app]]
+repo = "revvy10/ipv4-calculator"
+script = "ipv4calc.py"
+title = "IPv4 Calculator"
+category = "Network and web"
+description = "Convert IPv4 addresses and split networks into subnets"
+license = "MIT"
+pick = 6
+
+[[app]]
+repo = "ricky5932TW/local-llm-mcp-router"
+script = "app_ui.py"
+title = "Local LLM Router"
+category = "AI tools"
+description = "Send AI tasks to different models by difficulty"
+license = "MIT"
+needs = "Ollama or another AI service"
+language = "Chinese"
+
+[[app]]
+repo = "rizky-916/python-calculator"
+script = "main.py"
+title = "Python Calculator"
+category = "Notes, tasks and time"
+description = "Calculate with exact decimal math"
+license = "MIT"
+
+[[app]]
+repo = "robin-fc/checkin-app"
+script = "checkin_app.py"
+title = "Check-in App"
+category = "Notes, tasks and time"
+description = "Log the days you check in, on a calendar"
+license = "MIT"
+language = "Chinese"
+
+[[app]]
+repo = "ryohei-iwamoto-lvgs/yt-dlp-gui"
+script = "yt-dlp-gui.py"
+title = "yt-dlp GUI"
+category = "Music, video and pictures"
+description = "Download media with yt-dlp by pasting an address"
+license = "MIT"
+needs = "yt-dlp"
+language = "Japanese"
+
+[[app]]
+repo = "saniya-2496/SmartSpend_AI_Expense_Categorizer"
+script = "smartspend.py"
+title = "SmartSpend"
+category = "Money and business"
+description = "Track expenses that are sorted into categories for you"
+license = "MIT"
+
+[[app]]
+repo = "schmatik1986/codefaiter"
+script = "main.py"
+title = "Codefaiter"
+category = "Developer tools"
+description = "Automate tasks by connecting blocks"
+license = "MIT"
+
+[[app]]
+repo = "scncvk19/Text-Filter-Anonymizer"
+script = "text_anonymizer.py"
+title = "Text Filter Anonymizer"
+category = "Text and documents"
+description = "Replace personal details in text with placeholders you can reverse later"
+license = "MIT"
+
+[[app]]
+repo = "sebastiansiju/dynamic-task-manager-simulator"
+script = "dynamic_task_manager.py"
+title = "Task Manager Simulator"
+category = "Learning"
+description = "Compare how operating systems choose which task to run next"
+license = "MIT"
+
+[[app]]
+repo = "shiboshreeroydev/qodora-live-pixel-drawing"
+script = "live_animation.py"
+title = "Qodora Pixel Drawing"
+category = "Music, video and pictures"
+description = "Watch a picture being drawn one pixel at a time"
+license = "MIT"
+hide_screenshot = true
+
+[[app]]
+repo = "shudiptosid/BMI-Calculator"
+script = "bmi_calculator.py"
+title = "BMI Calculator"
+category = "Notes, tasks and time"
+description = "Work out body mass index in metric or other units"
+license = "MIT"
+
+[[app]]
+repo = "solimancj/template-note-hub"
+script = "main.py"
+title = "Template & Note Hub"
+category = "Text and documents"
+description = "Keep email templates, AI prompts and notes ready to copy"
+license = "MIT"
+
+[[app]]
+repo = "stanoba/FM-1-EMU-Launcher"
+module = "fm1launcher"
+title = "FM-1 Emu Launcher"
+category = "Music, video and pictures"
+description = "Download and run firmware for the M-VAVE FM-1 emulator"
+license = "MIT"
+needs = "the fm1-emu emulator"
+
+[[app]]
+repo = "steng234/mailstore-export"
+script = "mailstore_gui.py"
+title = "MailStore Export"
+category = "Text and documents"
+description = "Export a MailStore email archive to separate .eml files"
+license = "MIT"
+needs = "a MailStore Server"
+
+[[app]]
+repo = "teacherJ-1/chapter-paste"
+module = "chapter_paste"
+title = "ChapterPaste"
+category = "Text and documents"
+description = "Paste the chapters of a manuscript into a website one after another"
+license = "AGPL-3.0"
+system = "Windows"
+
+[[app]]
+repo = "the-silly-team/hallway-inspector"
+script = "hallway_inspector.py"
+title = "Hallway Inspector"
+category = "Game tools"
+description = "Look inside Sillysoft .sl asset files"
+license = "MIT"
+
+[[app]]
+repo = "vitoatmo/bangboo"
+script = "main.py"
+title = "Bangboo"
+category = "Games"
+description = "Keep a pair of floating eyes on your desktop"
+license = "MIT"
+needs = "Ollama for replies"
+system = "macOS"
+language = "Indonesian"
+
+[[app]]
+repo = "voidloop-dev/Banking-OS-Simulator"
+script = "python_gui_version/banking_os_gui.py"
+title = "Banking OS Simulator"
+category = "Learning"
+description = "Learn operating system ideas through an animated bank"
+license = "MIT"
+
+[[app]]
+repo = "xujiaz2000/npu-monitor"
+script = "npu_monitor.py"
+title = "NPU Monitor"
+category = "System and security"
+description = "Watch how busy Ascend AI processors are"
+license = "MIT"
+needs = "Ascend NPU hardware"
+system = "Linux"
+language = "Chinese"
+
+[[app]]
+repo = "yahya-badar/PyMIPS32-Studio-A-Modern-MIPS32-Simulator-for-Students-Educators"
+script = "main.py"
+title = "PyMIPS32 Studio"
+category = "Learning"
+description = "Write, run and step through MIPS32 assembly programs"
+license = "MIT"
+
+[[app]]
+repo = "yfeiwu/vnc-lite"
+script = "vnc_lite.py"
+title = "vnc-lite"
+category = "Network and web"
+description = "Control another computer over VNC, including older servers"
+license = "MIT"
+language = "Chinese"
+
+[[app]]
+repo = "yj-xie/pic2tex"
+module = "pic2tex"
+title = "Pic2TeX"
+category = "AI tools"
+description = "Turn a screenshot of a formula into LaTeX"
+license = "MIT"
+needs = "a DeepSeek API key"
+system = "Windows"
+language = "Chinese"

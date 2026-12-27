@@ -42,6 +42,7 @@ install:
 
 assets:
 	$(PYTHON) scripts/copy_assets.py
+	$(PYTHON) scripts/write_pages.py
 	npm run --silent css
 
 html: assets
@@ -61,7 +62,7 @@ serve: html
 	$(UV) run python -m http.server $(PORT) --bind 127.0.0.1 --directory output
 
 clean:
-	rm -rf output theme/static/css theme/static/uswds theme/static/screenshots
+	rm -rf output theme/static/css theme/static/uswds theme/static/screenshots content/community
 
 gha-lock:
 	gh actions-lock --no-interactive

@@ -2,7 +2,7 @@ Title: FTPLib GUI
 App: ftplib_gui
 Slug: ftplib-gui
 Tagline: an FTP and FTPS client in pure Python
-Category: Files and web
+Category: Network and web
 Schema: UtilitiesApplication
 Docs: https://ftplib-gui.readthedocs.io/en/latest/
 Description: Browse local and remote files side by side, queue uploads and downloads, and save connection profiles, over FTP or FTPS.

@@ -2,7 +2,7 @@ Title: safe-whale
 App: safe_whale
 Slug: safe-whale
 Tagline: run Python tools in containers
-Category: System tools
+Category: System and security
 Schema: DeveloperApplication
 Docs: https://safe-whale.readthedocs.io/en/latest/
 Description: Runs command-line tools from PyPI inside locked-down containers, with commands that follow pipx.

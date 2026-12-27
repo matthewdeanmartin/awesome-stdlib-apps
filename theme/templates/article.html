@@ -1,30 +1,45 @@
 {% extends "base.html" %}
 {% set fact = FACTS[article.app] %}
-{% block title %}{{ article.title }}: {{ article.tagline }}{% endblock %}
+{% block title %}{{ article.title }}: {{ article.tagline or (article.category.name|lower ~ ", in Python with no dependencies") }}{% endblock %}
 {% block description %}{{ article.description }}{% endblock %}
 {% block path %}{{ article.url }}{% endblock %}
+{% block share %}{% if article.app in SCREENSHOTS %}<meta property="og:image" content="{{ SITEURL }}/theme/screenshots/{{ article.app }}.png">
+<meta name="twitter:card" content="summary_large_image">{% else %}<meta name="twitter:card" content="summary">{% endif %}{% endblock %}
 {% block head %}
-<script type="application/ld+json">{{ {
+<script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+  {"@type": "ListItem", "position": 1, "name": "All apps", "item": SITEURL ~ "/apps/"},
+  {"@type": "ListItem", "position": 2, "name": article.category.name, "item": SITEURL ~ "/" ~ article.category.url},
+  {"@type": "ListItem", "position": 3, "name": article.title}]}|tojson }}</script>
+{% set data = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": article.title,
   "description": article.description,
   "applicationCategory": article.schema,
   "operatingSystem": "Windows, macOS, Linux",
-  "softwareRequirements": "Python " ~ (fact.requires_python|python_version) ~ " with tkinter",
-  "license": fact.license,
+  "softwareRequirements": "Python " ~ (fact.requires_python|python_version if fact.requires_python else "3") ~ " with tkinter",
   "url": SITEURL ~ "/" ~ article.url,
   "downloadUrl": fact.repo,
-  "screenshot": SITEURL ~ "/theme/screenshots/" ~ article.app ~ ".png",
   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
-}|tojson }}</script>
+} %}
+{% if article.app in SCREENSHOTS %}{% set data = dict(data, screenshot=SITEURL ~ "/theme/screenshots/" ~ article.app ~ ".png") %}{% endif %}
+{% if article.owner %}{% set data = dict(data, author={"@type": "Person", "name": article.owner, "url": "https://github.com/" ~ article.owner}) %}{% endif %}
+<script type="application/ld+json">{{ data|tojson }}</script>
 {% endblock %}
 {% block content %}
-{% set crumbs = [("All apps", ""), (article.category, article.category.url)] %}{% set here = article.title %}{% include "crumbs.html" %}
+{% set crumbs = [("Home", ""), ("All apps", "apps/"), (article.category, article.category.url)] %}{% set here = article.title %}{% include "crumbs.html" %}
 <div class="grid-row desktop:grid-gap-6">
   <div class="desktop:grid-col-8 usa-prose">
     <h1>{{ article.title }}</h1>
     <p class="usa-intro">{{ article.description }}</p>
+    {% if article.owner %}
+    <div class="usa-alert usa-alert--warning">
+      <div class="usa-alert__body">
+        <h2 class="usa-alert__heading">We haven’t reviewed this code</h2>
+        <p class="usa-alert__text">It was written by <a class="usa-link" href="https://github.com/{{ article.owner }}">{{ article.owner }}</a>. We opened it once in a sealed container. Read the code before you trust it with your files or passwords.</p>
+      </div>
+    </div>
+    {% endif %}
     <h2>Run it</h2>
 <pre tabindex="0"><code>{{ fact|run_lines(article.setup) }}</code></pre>
     {% if fact.in_python %}<p>There is nothing to download. It comes with Python.</p>
@@ -33,14 +48,21 @@
     <img class="site-shot" src="{{ SITEURL }}/theme/screenshots/{{ article.app }}.png" width="{{ size[0] }}" height="{{ size[1] }}" alt="The {{ article.title }} window just after it opens, on Linux.">
     {% endif %}
     {{ article.content }}
+    {% set siblings = dict(categories)[article.category] %}
+    {% set others = siblings|first_picks|rejectattr("app", "equalto", article.app)|list %}
+    {% if others %}
+    <h2>More in {{ article.category }}</h2>
+    <ul>{% for other in others[:5] %}<li><a href="{{ SITEURL }}/{{ other.url }}">{{ other.title }}</a>: {{ other.description }}</li>{% endfor %}</ul>
+    <p><a href="{{ SITEURL }}/{{ article.category.url }}">See all {{ siblings|length }}</a></p>
+    {% endif %}
   </div>
   <div class="desktop:grid-col-4">
     <table class="usa-table usa-table--borderless site-facts">
       <caption>Facts</caption>
       <tbody>
-        <tr><th scope="row">Python</th><td>{{ fact.requires_python|python_version }}</td></tr>
+        <tr><th scope="row">Python</th><td>{% if fact.requires_python %}{{ fact.requires_python|python_version }}{% elif fact.in_python %}Any Python 3{% else %}The author doesn’t say{% endif %}</td></tr>
         <tr><th scope="row">Packages needed</th><td>None</td></tr>
-        <tr><th scope="row">License</th><td>{{ fact.license }}</td></tr>
+        <tr><th scope="row">License</th><td>{{ fact.license or "See the source code" }}</td></tr>
         <tr><th scope="row">Last checked</th><td><time datetime="{{ fact.checked }}">{{ fact.checked|long_date }}</time>{% if fact.commit %}, commit <code>{{ fact.commit }}</code>{% endif %}</td></tr>
         <tr><th scope="row">Checked with</th><td>Python {{ fact.python }} on {{ fact.platform }}</td></tr>
       </tbody>

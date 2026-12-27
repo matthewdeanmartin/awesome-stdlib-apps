@@ -1,6 +1,7 @@
 """Site settings. App facts come from data/results.json, written by "make check-apps"."""
 
 import json
+import re
 import struct
 from datetime import date
 from pathlib import Path
@@ -17,10 +18,10 @@ REPO = "https://github.com/matthewdeanmartin/awesome-stdlib-apps"
 AUTHOR = "Matthew Martin"
 TIMEZONE = "UTC"
 DEFAULT_LANG = "en"
-MENU = [("All apps", ""), ("How to run an app", "run/"), ("How apps are checked", "checks/")]
+MENU = [("Home", ""), ("All apps", "apps/"), ("How to run an app", "run/"), ("How apps are checked", "checks/")]
 
 PATH = "content"
-ARTICLE_PATHS = ["apps"]
+ARTICLE_PATHS = ["apps", "community"]
 PAGE_PATHS = ["pages"]
 THEME = "theme"
 OUTPUT_PATH = "output"
@@ -31,7 +32,8 @@ PAGE_URL, PAGE_SAVE_AS = "{slug}/", "{slug}/index.html"
 CATEGORY_URL, CATEGORY_SAVE_AS = "kind/{slug}/", "kind/{slug}/index.html"
 AUTHOR_SAVE_AS = TAG_SAVE_AS = ""
 USE_FOLDER_AS_CATEGORY = False
-DIRECT_TEMPLATES = ["index", "404", "sitemap"]
+DIRECT_TEMPLATES = ["index", "all", "404", "sitemap"]
+ALL_SAVE_AS = "apps/index.html"
 SITEMAP_SAVE_AS = "sitemap.xml"
 DEFAULT_PAGINATION = False
 DEFAULT_DATE = "fs"
@@ -48,9 +50,8 @@ SCREENSHOTS = {path.stem: png_size(path) for path in (ROOT / "data" / "screensho
 
 
 def python_version(spec):
-    if not spec:
-        return "3"
-    return spec.removeprefix(">=") + " or newer" if spec.startswith(">=") else spec
+    simple = re.fullmatch(r">=\s*(\d+\.\d+)(\.0)?(\s*,\s*<\s*4(\.0)?)?", spec)
+    return f"{simple[1]} or newer" if simple else spec
 
 
 def long_date(text):
@@ -67,4 +68,38 @@ def run_lines(fact, setup=None):
     return "\n".join([*lines, *([setup] if setup else []), fact["command"]])
 
 
-JINJA_FILTERS = {"python_version": python_version, "long_date": long_date, "run_lines": run_lines}
+def first(apps):
+    """Picks first, then by title."""
+    return sorted(apps, key=lambda app: (int(getattr(app, "pick", 1000)), app.title.lower()))
+
+
+def picks(apps):
+    return [app for app in first(apps) if hasattr(app, "pick")]
+
+
+CATEGORY_TEXT = {
+    "AI tools": "Chat windows, usage meters and helpers for AI models and coding agents. Most need an AI service or a local model.",
+    "Comes with Python": "Desktop apps that are part of Python itself. If you have Python, you already have them.",
+    "Data and statistics": "Open SQLite databases, run queries, and do statistics on your own data.",
+    "Developer tools": "Design windows, explore code, manage packages and try small programming languages.",
+    "Files and folders": "Browse, compare, sort and sync files, find duplicates, and see what fills your disk.",
+    "Game tools": "Saved-game editors, calculators and converters for players and modders.",
+    "Games": "Chess, arcade classics, puzzles, card games and desktop toys.",
+    "Learning": "Learn Python, arithmetic, machine learning and how computers work.",
+    "Money and business": "Budgets, bank statements, stock, bookings and tills.",
+    "Music, video and pictures": "Subtitles, sheet music, downloads and drawing on the screen.",
+    "Network and web": "Transfer files, watch network paths, calculate subnets and save web pages.",
+    "Notes, tasks and time": "Timers, timesheets, task boards, journals, clipboards and calculators.",
+    "Science and engineering": "Graphing, spectra, sequence alignment, electronics and design calculators.",
+    "System and security": "PATH repair, passwords, screen color, hardware readings and Windows repair.",
+    "Text and documents": "Edit text, draw diagrams in plain text, clean up notes and hide private details.",
+}
+
+JINJA_GLOBALS = {"dict": dict}
+JINJA_FILTERS = {
+    "first_picks": first,
+    "picks": picks,
+    "python_version": python_version,
+    "long_date": long_date,
+    "run_lines": run_lines,
+}

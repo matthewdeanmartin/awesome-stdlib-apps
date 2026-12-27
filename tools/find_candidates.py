@@ -5,7 +5,7 @@
 3. Open the ones with no third-party imports in the check_apps.py container.
 
 Writes spec/candidates.md, and .cache/review/index.html with screenshots. It adds
-nothing to the directory: a person copies an app into apps.toml.
+nothing to the directory: a person copies an app into community.toml.
 """
 
 import argparse
@@ -49,7 +49,7 @@ def search(settings):
     for name in settings["also"]:
         if repo := github(f"repos/{name}"):
             found[repo["full_name"]] = repo
-    listed = (ROOT / "apps.toml").read_text(encoding="utf-8").lower()
+    listed = {app["repo"].lower() for app in check_apps.read_apps()}
     return {
         name: {key: repo.get(key) for key in FIELDS.split(",")}
         for name, repo in sorted(found.items())
@@ -57,7 +57,7 @@ def search(settings):
         and not repo["archived"]
         and repo["license"]  # no license means nobody may copy or change it
         and repo["size"] < settings["max_megabytes"] * 1024
-        and f"github.com/{name.lower()}." not in listed
+        and f"https://github.com/{name.lower()}.git" not in listed
         and not name.lower().startswith("matthewdeanmartin/")
     }
 

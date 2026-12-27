@@ -2,7 +2,7 @@ Title: Sumsmaster
 App: sumsmaster
 Slug: sumsmaster
 Tagline: mental arithmetic practice
-Category: Statistics and learning
+Category: Learning
 Schema: EducationalApplication
 Docs: https://sumsmaster.readthedocs.io/en/latest/
 Description: Practice mental arithmetic one trick at a time. It tracks which tricks you have mastered and picks problems to match.

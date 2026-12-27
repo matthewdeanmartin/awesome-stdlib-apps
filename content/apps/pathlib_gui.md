@@ -2,7 +2,7 @@ Title: Pathlib GUI
 App: pathlib_gui
 Slug: pathlib-gui
 Tagline: a file manager in pure Python
-Category: Files and web
+Category: Files and folders
 Schema: UtilitiesApplication
 Docs: https://pathlib-gui.readthedocs.io/en/latest/
 Description: Browse, preview, compare, search and archive local files, find duplicates, and undo renames and moves.

@@ -16,11 +16,14 @@ A tutorial exercise doesn't fit, unless people would really use it.
 
 You need Docker, [uv](https://docs.astral.sh/uv/), Node.js and make. Run `make install` once.
 
-1. Add the app to `apps.toml`.
-2. Run `make check-apps APPS="name"`. It opens the app and saves the result and a screenshot in `data/`.
-3. If the result is `opens`, describe the app in `content/apps/name.md`. Copy an existing file.
+1. Add the app to `community.toml`. Write the title and description yourself: say what a person does with it.
+2. Run `make check-apps APPS="owner__name"`. It opens the app and saves the result and a screenshot in `data/`. Look at
+   the screenshot before publishing it.
+3. If the result is `opens`, the site makes a page for it.
 4. Run `make readme`. README.md is generated, so don't edit it by hand.
 5. Run `make check`, then look at the site with `make serve`.
+
+The site owner's own apps are in `apps.toml`, and have hand-written pages in `content/apps`.
 
 ## How apps are checked
 
@@ -34,7 +37,7 @@ marked `trusted = true` in `apps.toml`. Use that only for code you wrote or have
 ## Find apps
 
 `make find-apps` searches GitHub, reads each project's imports, and opens the clean ones in the container. The searches
-and the list of rejected apps are in `candidates.toml`. It writes [spec/candidates.md](spec/candidates.md) and a page of
+and the list of rejected apps are in `candidates.toml`. It writes `spec/candidates.md` and a page of
 screenshots, `.cache/review/index.html`. It needs the `gh` command, signed in.
 
 ## Change the site

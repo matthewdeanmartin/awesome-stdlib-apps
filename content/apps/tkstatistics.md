@@ -2,7 +2,7 @@ Title: tkstatistics
 App: tkstatistics
 Slug: tkstatistics
 Tagline: a statistics program in pure Python
-Category: Statistics and learning
+Category: Data and statistics
 Schema: EducationalApplication
 Docs: https://github.com/matthewdeanmartin/tkstatistics#readme
 Description: Import a CSV file, run common statistical tests and draw charts. You can commit to a hypothesis before you see the result.

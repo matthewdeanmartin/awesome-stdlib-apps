@@ -17,11 +17,13 @@ import json
 import os
 import re
 import shutil
+import struct
 import subprocess
 import sys
 import tomllib
 import uuid
 import venv
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -75,7 +77,17 @@ def target(app):
 
 
 def command(app):
-    return " ".join(["python", *([] if "script" in app else ["-m"]), *target(app)])
+    words = ["python", *([] if "script" in app else ["-m"]), *target(app)]
+    return " ".join(f'"{word}"' if " " in word else word for word in words)
+
+
+def read_apps():
+    """Our own apps, then other people's, which are named owner__repo."""
+    apps = tomllib.loads((ROOT / "apps.toml").read_text(encoding="utf-8"))["app"]
+    for app in tomllib.loads((ROOT / "community.toml").read_text(encoding="utf-8"))["app"]:
+        repo = app["repo"]
+        apps.append({**app, "name": repo.replace("/", "__"), "repo": f"https://github.com/{repo}.git", "trusted": False})
+    return apps
 
 
 def build_image():
@@ -126,7 +138,8 @@ def save_screenshot(run, path):
         picture = base64.b64decode(run.pop("screenshot", ""), validate=True)
     except ValueError:
         return
-    if picture.startswith(PNG) and len(picture) < 2_000_000:
+    width, height = struct.unpack(">II", picture[16:24]) if picture.startswith(PNG) and len(picture) > 24 else (0, 0)
+    if min(width, height) > 50 and len(picture) < 2_000_000:  # an empty screen is trimmed to nothing
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(picture)
 
@@ -211,8 +224,10 @@ def check(app, timeout, local=False):
         status = "fails"
     else:
         status = "hollow" if app.get("hollow") else "opens"
-    if status == "opens":
-        save_screenshot(run, ROOT / "data" / "screenshots" / f"{app['name']}.png")
+    screenshot = ROOT / "data" / "screenshots" / f"{app['name']}.png"
+    screenshot.unlink(missing_ok=True)
+    if status == "opens" and not app.get("hide_screenshot"):
+        save_screenshot(run, screenshot)
     run.pop("screenshot", None)
     return {
         "name": app["name"],
@@ -263,15 +278,16 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("names", nargs="*", help="only these apps; others keep their last result")
     parser.add_argument("--timeout", type=int, default=45, help="seconds to wait for each window")
+    parser.add_argument("--jobs", type=int, default=4, help="apps to check at once, in Docker")
     parser.add_argument("--local", action="store_true", help="open trusted apps on this computer, not in Docker")
     options = parser.parse_args()
     if not options.local:
         build_image()
 
-    apps = tomllib.loads((ROOT / "apps.toml").read_text(encoding="utf-8"))["app"]
+    apps = read_apps()
     known = {app["name"] for app in apps}
     if unknown := set(options.names) - known:
-        parser.error(f"not in apps.toml: {', '.join(sorted(unknown))}")
+        parser.error(f"not in apps.toml or community.toml: {', '.join(sorted(unknown))}")
 
     output = ROOT / "data" / "results.json"
     results = {}
@@ -279,15 +295,21 @@ def main():
         old = json.loads(output.read_text(encoding="utf-8"))
         results = {item["name"]: item for item in old if item["name"] in known}
     broken = False
-    for app in apps:
-        if options.names and app["name"] not in options.names:
-            continue
+
+    def work(app):
         try:
-            results[app["name"]] = check(app, options.timeout, options.local)
-            print(f"{results[app['name']]['status']:8} {app['name']}", flush=True)
+            result = check(app, options.timeout, options.local)
         except (subprocess.CalledProcessError, OSError, ValueError) as error:
-            broken = True
             print(f"ERROR    {app['name']}: {error}", file=sys.stderr, flush=True)
+            return app["name"], None
+        print(f"{result['status']:8} {app['name']}", flush=True)
+        return app["name"], result
+
+    with ThreadPoolExecutor(1 if options.local else options.jobs) as pool:
+        for name, result in pool.map(work, [app for app in apps if not options.names or app["name"] in options.names]):
+            broken |= result is None
+            if result:
+                results[name] = result
 
     ordered = sorted(results.values(), key=lambda item: item["name"].lower())
     output.parent.mkdir(exist_ok=True)

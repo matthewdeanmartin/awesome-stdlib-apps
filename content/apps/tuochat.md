@@ -2,7 +2,7 @@ Title: tuochat
 App: tuochat
 Slug: tuochat
 Tagline: a cautious GitLab Duo Chat client
-Category: Developer tools
+Category: AI tools
 Schema: DeveloperApplication
 Docs: https://tuochat.readthedocs.io/en/latest/
 Description: Chat with GitLab Duo from a window or a terminal. You choose what it sees, and it never edits your files or runs commands.

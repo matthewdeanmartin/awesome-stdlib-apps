@@ -15,14 +15,28 @@ this site come from.
 ## What it doesn't cover
 
 - **Every feature.** The script doesn't click through the app. Each page lists the features known to need packages.
-- **Security.** This is not a code review. Read the code, or ask someone who can.
+- **Security.** This is not a code review. Nobody here has read the code of other people's apps. Read it yourself, or ask
+  someone who can, before you trust an app with your files or passwords.
 - **Other systems.** An app checked on Linux may behave differently on Windows or macOS.
 
 ## What gets listed
 
 - The app has a tkinter window.
 - It does its main job with only the standard library. Extra packages may add to it.
-- It says how to run it from a clone.
+- It has a license.
+- It isn't a hacking tool, a cheat, a bulk sender or a way round network rules.
 
-The [script and its results](https://github.com/matthewdeanmartin/awesome-stdlib-apps) are public. So far, apart
-from the two that come with Python, every app here is written by the person who keeps this list.
+The [script and its results](https://github.com/matthewdeanmartin/awesome-stdlib-apps) are public.
+
+## Where the apps come from
+
+A script searches GitHub for tkinter projects, reads their imports, and opens the ones that need no packages. Each
+screenshot is then looked at, apps that don't belong are removed, and a description is written for this site. The picks
+are the ones that seem most useful on a computer where you can't install software.
+
+Matthew Martin runs this site and wrote some of the apps. Those are labeled.
+
+## Add or remove an app
+
+[Open an issue](https://github.com/matthewdeanmartin/awesome-stdlib-apps/issues). If you wrote an app and don't want it
+here, say so and it will be removed.

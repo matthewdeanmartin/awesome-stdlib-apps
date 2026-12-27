@@ -1,5 +1,993 @@
 [
   {
+    "name": "1966bc__pittacium",
+    "repo": "https://github.com/1966bc/pittacium",
+    "clone_url": "https://github.com/1966bc/pittacium.git",
+    "folder": "",
+    "command": "python pittacium.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "GPL-3.0",
+    "in_python": false,
+    "commit": "32830dd",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "pittacium",
+      "widgets": 40,
+      "missing": [
+        "win32print"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "memory_log": "tests/test_dbms.py:17"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "227294452ct__codex-traffic-light-win",
+    "repo": "https://github.com/227294452ct/codex-traffic-light-win",
+    "clone_url": "https://github.com/227294452ct/codex-traffic-light-win.git",
+    "folder": "",
+    "command": "python codex_light/app.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "Apache-2.0",
+    "in_python": false,
+    "commit": "2a5f4bb",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Codex Traffic Light MXP",
+      "widgets": 2,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "abhishek-2006__Restaurant-Mangement-System-Python",
+    "repo": "https://github.com/abhishek-2006/Restaurant-Mangement-System-Python",
+    "clone_url": "https://github.com/abhishek-2006/Restaurant-Mangement-System-Python.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "40c1d21",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "🍔 Restaurant Manager",
+      "widgets": 24,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "adhityamishra30-maker__emergency-assistant-system",
+    "repo": "https://github.com/adhityamishra30-maker/emergency-assistant-system",
+    "clone_url": "https://github.com/adhityamishra30-maker/emergency-assistant-system.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "13bd645",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Emergency Assistance System - LifeLine",
+      "widgets": 70,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "AhmedAlhadi__ollama_model_extractor",
+    "repo": "https://github.com/AhmedAlhadi/ollama_model_extractor",
+    "clone_url": "https://github.com/AhmedAlhadi/ollama_model_extractor.git",
+    "folder": "",
+    "command": "python ollama_export_gui.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "cf380dc",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Ollama Model Exporter",
+      "widgets": 18,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "akhil-dara__sqlite-gui-analyzer",
+    "repo": "https://github.com/akhil-dara/sqlite-gui-analyzer",
+    "clone_url": "https://github.com/akhil-dara/sqlite-gui-analyzer.git",
+    "folder": "",
+    "command": "python sqlite_gui_analyzer.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "3c7184a",
+    "requires_python": ">=3.8",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "SQLite GUI Analyzer v3.1.0",
+      "widgets": 1241,
+      "missing": [
+        "PIL"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "app": "tests/test_ui_helpers.py:12",
+      "browse_sources": "src/app.py:63",
+      "calc_columns": "src/app.py:51",
+      "case": "src/app.py:29",
+      "case_ui": "src/app.py:30",
+      "colfilter": "src/grid.py:80",
+      "combobox": "src/app.py:19",
+      "constants": "src/app.py:20",
+      "database": "src/app.py:28",
+      "datamap_ui": "src/app.py:70",
+      "date_columns": "src/app.py:49",
+      "date_reading": "src/dialogs.py:2110",
+      "datepicker": "src/timeline_tab.py:34",
+      "density": "src/timeline_tab.py:35",
+      "dialogs": "src/app.py:43",
+      "engine": "src/app.py:37",
+      "erd_view": "src/relations_tab.py:40",
+      "fastlist": "src/app.py:52",
+      "fields_ui": "src/app.py:54",
+      "forensics_tab": "src/app.py:46",
+      "fuzz": "tests/test_fuzz_quick.py:15",
+      "grid": "src/app.py:60",
+      "hexview": "src/forensics_tab.py:31",
+      "inspector": "src/dialogs.py:21",
+      "jobs": "src/app.py:61",
+      "lookups": "src/app.py:53",
+      "navigator": "src/app.py:31",
+      "number_display": "src/app.py:50",
+      "overview_tab": "src/app.py:32",
+      "palette": "src/app.py:33",
+      "parts": "src/app.py:34",
+      "previews": "src/dialogs.py:22",
+      "query_tab": "src/app.py:48",
+      "recordui": "src/forensics_tab.py:32",
+      "relations_tab": "src/app.py:69",
+      "relations_view": "src/app.py:68",
+      "release": "tests/test_release.py:18",
+      "scope": "src/app.py:35",
+      "search_results": "src/app.py:44",
+      "sql_complete": "tests/test_sql_complete.py:9",
+      "tagging": "src/app.py:64",
+      "tags_tab": "src/app.py:67",
+      "timeline_tab": "src/app.py:47",
+      "tokens": "src/app.py:36",
+      "utils": "src/app.py:23",
+      "wal_tab": "src/app.py:66",
+      "widgets": "src/app.py:39"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "alexdi2__PassphraseGen",
+    "repo": "https://github.com/alexdi2/PassphraseGen",
+    "clone_url": "https://github.com/alexdi2/PassphraseGen.git",
+    "folder": "",
+    "command": "python passgen.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "Apache-2.0",
+    "in_python": false,
+    "commit": "2c0d25a",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Passphrase Generator 1.0",
+      "widgets": 71,
+      "missing": [],
+      "errors": [],
+      "dialogs": [
+        "showwarning: Wordlist Download Issue: Download failed (simple: <urlopen error [Errno -3] Temporary failure in name resolution>; all: <urlopen error [Errno -3] Temporary failure in name resolution>). You can browse for local .txt lists."
+      ],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "AlirezaAsady__md-note-toolkit",
+    "repo": "https://github.com/AlirezaAsady/md-note-toolkit",
+    "clone_url": "https://github.com/AlirezaAsady/md-note-toolkit.git",
+    "folder": "",
+    "command": "python md_batch_gui.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "1aea865",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Markdown batch processor",
+      "widgets": 24,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Alpaert__sub-renamer-gui",
+    "repo": "https://github.com/Alpaert/sub-renamer-gui",
+    "clone_url": "https://github.com/Alpaert/sub-renamer-gui.git",
+    "folder": "",
+    "command": "python subtitle_extractor.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "1163eb9",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "tk",
+      "widgets": 41,
+      "missing": [],
+      "errors": [],
+      "dialogs": [
+        "showwarning: 缺少必要程序: 未找到 ffmpeg、ffprobe。\n请安装 ffmpeg 并加入 PATH（或放到 C:\\ffmpeg\\bin\\），否则无法读取或提取字幕轨。"
+      ],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "AmirinNS__ai-context",
+    "repo": "https://github.com/AmirinNS/ai-context",
+    "clone_url": "https://github.com/AmirinNS/ai-context.git",
+    "folder": "",
+    "command": "python python_gui_app.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "6c55d66",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "AI Context & Tree Generator",
+      "widgets": 92,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "AmjadMKhan__python-tetris",
+    "repo": "https://github.com/AmjadMKhan/python-tetris",
+    "clone_url": "https://github.com/AmjadMKhan/python-tetris.git",
+    "folder": "",
+    "command": "python src/tetris.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "f9a3251",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Tetris",
+      "widgets": 13,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "AnguoCYF__codex-thread-manager",
+    "repo": "https://github.com/AnguoCYF/codex-thread-manager",
+    "clone_url": "https://github.com/AnguoCYF/codex-thread-manager.git",
+    "folder": "",
+    "command": "python codex_thread_manager.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "416cb4c",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Codex Thread Manager",
+      "widgets": 30,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "anjalinmerosa__tkinter-all-in-one",
+    "repo": "https://github.com/anjalinmerosa/tkinter-all-in-one",
+    "clone_url": "https://github.com/anjalinmerosa/tkinter-all-in-one.git",
+    "folder": "",
+    "command": "python tkinter_all_in_one.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "91eeb02",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Tkinter All-in-One Project",
+      "widgets": 88,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "anjomozda__FolderSorter",
+    "repo": "https://github.com/anjomozda/FolderSorter",
+    "clone_url": "https://github.com/anjomozda/FolderSorter.git",
+    "folder": "",
+    "command": "python gui.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "fbabfc1",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "FolderSorter",
+      "widgets": 25,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "anxntbhardwaj__CODSOFT_TASKS2",
+    "repo": "https://github.com/anxntbhardwaj/CODSOFT_TASKS2",
+    "clone_url": "https://github.com/anxntbhardwaj/CODSOFT_TASKS2.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "ef361f9",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "CalcX  —  Scientific Calculator  ·  by @anxntbhardwaj",
+      "widgets": 94,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "anxntbhardwaj__CODSOFT_TASKS3",
+    "repo": "https://github.com/anxntbhardwaj/CODSOFT_TASKS3",
+    "clone_url": "https://github.com/anxntbhardwaj/CODSOFT_TASKS3.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "bf317be",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "KeyForge  —  Password Generator  ·  by @anxntbhardwaj",
+      "widgets": 71,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "apanjocko__folderscanner",
+    "repo": "https://github.com/apanjocko/folderscanner",
+    "clone_url": "https://github.com/apanjocko/folderscanner.git",
+    "folder": "",
+    "command": "python folder_scanner.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "77af572",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Folder Size Scanner v1.2.0",
+      "widgets": 43,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "apothemm__focus-harbor",
+    "repo": "https://github.com/apothemm/focus-harbor",
+    "clone_url": "https://github.com/apothemm/focus-harbor.git",
+    "folder": "",
+    "command": "python app.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "c966a14",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "FocusHarbor — время для важного",
+      "widgets": 24,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "apothemm__snippet-shelf",
+    "repo": "https://github.com/apothemm/snippet-shelf",
+    "clone_url": "https://github.com/apothemm/snippet-shelf.git",
+    "folder": "",
+    "command": "python app.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "147159f",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "SnippetShelf — библиотека текстов",
+      "widgets": 30,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "AralimNGA__speicher-scan",
+    "repo": "https://github.com/AralimNGA/speicher-scan",
+    "clone_url": "https://github.com/AralimNGA/speicher-scan.git",
+    "folder": "",
+    "command": "python Contents/Resources/speicherscan_app.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "b248e71",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "SpeicherScan",
+      "widgets": 48,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "arfarfgit__article-scraper",
+    "repo": "https://github.com/arfarfgit/article-scraper",
+    "clone_url": "https://github.com/arfarfgit/article-scraper.git",
+    "folder": "",
+    "command": "python -m article_scraper",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "4c5fabb",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Article Scraper",
+      "widgets": 66,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Ark310__codex-session-manager",
+    "repo": "https://github.com/Ark310/codex-session-manager",
+    "clone_url": "https://github.com/Ark310/codex-session-manager.git",
+    "folder": "",
+    "command": "python codex_session_manager.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "cb6e3cf",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Codex Session Manager",
+      "widgets": 52,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Ark310__readai-meeting-downloader",
+    "repo": "https://github.com/Ark310/readai-meeting-downloader",
+    "clone_url": "https://github.com/Ark310/readai-meeting-downloader.git",
+    "folder": "",
+    "command": "python readai_gui.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "e161b2d",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Read AI Meeting Downloader",
+      "widgets": 65,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Artpardsur__work_timer",
+    "repo": "https://github.com/Artpardsur/work_timer",
+    "clone_url": "https://github.com/Artpardsur/work_timer.git",
+    "folder": "",
+    "command": "python gui_app.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "4ad3be2",
+    "requires_python": ">=3.9",
+    "dependencies": [],
+    "extras": [
+      "dev"
+    ],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Work Timer — забота о здоровье",
+      "widgets": 38,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "pytest": "tests/test_away.py:7"
+    },
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": [
+        "dev"
+      ]
+    }
+  },
+  {
+    "name": "asifmahmuddev__personal-task-board",
+    "repo": "https://github.com/asifmahmuddev/personal-task-board",
+    "clone_url": "https://github.com/asifmahmuddev/personal-task-board.git",
+    "folder": "",
+    "command": "python -m task_board",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "Apache-2.0",
+    "in_python": false,
+    "commit": "58d32cd",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Personal Task Board",
+      "widgets": 66,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "asvanix__screen-draw",
+    "repo": "https://github.com/asvanix/screen-draw",
+    "clone_url": "https://github.com/asvanix/screen-draw.git",
+    "folder": "",
+    "command": "python screen_draw.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "a1298fc",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "ScreenDraw",
+      "widgets": 2,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "avro1199__python-regex-webscraper",
+    "repo": "https://github.com/avro1199/python-regex-webscraper",
+    "clone_url": "https://github.com/avro1199/python-regex-webscraper.git",
+    "folder": "",
+    "command": "python Scraping_GUI.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "GPL-3.0",
+    "in_python": false,
+    "commit": "5c85bf8",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Avro's Fact Checking",
+      "widgets": 19,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "AwenAINotes__awen-lan-share",
+    "repo": "https://github.com/AwenAINotes/awen-lan-share",
+    "clone_url": "https://github.com/AwenAINotes/awen-lan-share.git",
+    "folder": "",
+    "command": "python lan_share.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "1230ceb",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "局域网双向文件共享",
+      "widgets": 34,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
     "name": "bash2gitlab",
     "repo": "https://github.com/matthewdeanmartin/bash2gitlab",
     "clone_url": "https://github.com/matthewdeanmartin/bash2gitlab.git",
@@ -127,6 +1115,72 @@
     }
   },
   {
+    "name": "basharatfahad54-del__Snake-Game-python-offline-online-play",
+    "repo": "https://github.com/basharatfahad54-del/Snake-Game-python-offline-online-play",
+    "clone_url": "https://github.com/basharatfahad54-del/Snake-Game-python-offline-online-play.git",
+    "folder": "",
+    "command": "python snake_game.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "1a65a8d",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Snake",
+      "widgets": 2,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "BeepBoopT26__clipboard-plus",
+    "repo": "https://github.com/BeepBoopT26/clipboard-plus",
+    "clone_url": "https://github.com/BeepBoopT26/clipboard-plus.git",
+    "folder": "",
+    "command": "python clipboard_plus.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "c2bbd6c",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Clipboard Plus",
+      "widgets": 122,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
     "name": "bluesky-finder",
     "repo": "https://github.com/matthewdeanmartin/bluesky-finder",
     "clone_url": "https://github.com/matthewdeanmartin/bluesky-finder.git",
@@ -227,6 +1281,177 @@
     }
   },
   {
+    "name": "CafeConFenix__Bookfinch",
+    "repo": "https://github.com/CafeConFenix/Bookfinch",
+    "clone_url": "https://github.com/CafeConFenix/Bookfinch.git",
+    "folder": "",
+    "command": "python -m bookfinch",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "1832b2b",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Bookfinch 1.0.0 – Free books",
+      "widgets": 32,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "CameronCrow__mcgen",
+    "repo": "https://github.com/CameronCrow/mcgen",
+    "clone_url": "https://github.com/CameronCrow/mcgen.git",
+    "folder": "",
+    "command": "python -m mcgen",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "2b7a573",
+    "requires_python": ">=3.10",
+    "dependencies": [],
+    "extras": [
+      "build"
+    ],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "mcgen - headless Minecraft world generator",
+      "widgets": 185,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": [
+        "build"
+      ]
+    }
+  },
+  {
+    "name": "CAnifas__Item-Manager",
+    "repo": "https://github.com/CAnifas/Item-Manager",
+    "clone_url": "https://github.com/CAnifas/Item-Manager.git",
+    "folder": "",
+    "command": "python item_ID.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MPL-2.0",
+    "in_python": false,
+    "commit": "72c4904",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Менеджер предметов",
+      "widgets": 28,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "chrisfik__vidquay",
+    "repo": "https://github.com/chrisfik/vidquay",
+    "clone_url": "https://github.com/chrisfik/vidquay.git",
+    "folder": "",
+    "command": "python -m vidquay",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "",
+    "in_python": false,
+    "commit": "5b26883",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Vidquay - media downloader",
+      "widgets": 73,
+      "missing": [],
+      "errors": [],
+      "dialogs": [
+        "showwarning: Vidquay - check your setup: yt-dlp was not found at /work/home/bin/yt-dlp. Install it, then set the path in Settings."
+      ],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "chyok__ollama-gui",
+    "repo": "https://github.com/chyok/ollama-gui",
+    "clone_url": "https://github.com/chyok/ollama-gui.git",
+    "folder": "",
+    "command": "python ollama_gui.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "7008a31",
+    "requires_python": ">=3.8",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Ollama GUI",
+      "widgets": 25,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
     "name": "cli_tool_audit",
     "repo": "https://github.com/matthewdeanmartin/cli_tool_audit",
     "clone_url": "https://github.com/matthewdeanmartin/cli_tool_audit.git",
@@ -277,6 +1502,815 @@
       "tqdm": "cli_tool_audit/view_npm_stress_test.py:14",
       "whichcraft": "cli_tool_audit/audit_manager.py:19"
     },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Corread8__codex-usage-monitor",
+    "repo": "https://github.com/Corread8/codex-usage-monitor",
+    "clone_url": "https://github.com/Corread8/codex-usage-monitor.git",
+    "folder": "",
+    "command": "python codex_usage.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "1a3dd67",
+    "requires_python": ">=3.9",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Codex Usage",
+      "widgets": 42,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Costel-Iordan__Plan-Console-App",
+    "repo": "https://github.com/Costel-Iordan/Plan-Console-App",
+    "clone_url": "https://github.com/Costel-Iordan/Plan-Console-App.git",
+    "folder": "",
+    "command": "python plan-console.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "Apache-2.0",
+    "in_python": false,
+    "commit": "963e143",
+    "requires_python": ">=3.9",
+    "dependencies": [],
+    "extras": [
+      "dev"
+    ],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Plan Console 3.15",
+      "widgets": 137,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "pytest": "test/test_audit_v313.py:19"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": [
+        "dev"
+      ]
+    }
+  },
+  {
+    "name": "cottonnj__kicad-partbench",
+    "repo": "https://github.com/cottonnj/kicad-partbench",
+    "clone_url": "https://github.com/cottonnj/kicad-partbench.git",
+    "folder": "",
+    "command": "python kicad_partbench.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "c90cf4b",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "⚡ KiCad PartBench 6.1.0",
+      "widgets": 285,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "gui_harness": "tests/test_features_3d_settings.py:24",
+      "practice_lib": "tests/gui_harness.py:31"
+    },
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "cptvalleyberg84__Journalious",
+    "repo": "https://github.com/cptvalleyberg84/Journalious",
+    "clone_url": "https://github.com/cptvalleyberg84/Journalious.git",
+    "folder": "",
+    "command": "python -m journalious",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "503fa6f",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Journalious",
+      "widgets": 63,
+      "missing": [
+        "PIL"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "cyberbazauz__ExamGuard",
+    "repo": "https://github.com/cyberbazauz/ExamGuard",
+    "clone_url": "https://github.com/cyberbazauz/ExamGuard.git",
+    "folder": "",
+    "command": "python Frontend/desktop_app.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "f5afb67",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Тестировщик",
+      "widgets": 13,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "D1000X__GrafixControl",
+    "repo": "https://github.com/D1000X/GrafixControl",
+    "clone_url": "https://github.com/D1000X/GrafixControl.git",
+    "folder": "",
+    "command": "python src/ui/usuarios_ui.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "GPL-3.0",
+    "in_python": false,
+    "commit": "c420bdb",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Sistema Gráfica - Gerenciamento de Usuários",
+      "widgets": 25,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "modules": "src/ui/usuarios_ui.py:22"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "degenerator3003__NetPathGUI",
+    "repo": "https://github.com/degenerator3003/NetPathGUI",
+    "clone_url": "https://github.com/degenerator3003/NetPathGUI.git",
+    "folder": "",
+    "command": "python NetPathGUI.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "76b0708",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Net Path",
+      "widgets": 30,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "denvermotel__minimalFTP",
+    "repo": "https://github.com/denvermotel/minimalFTP",
+    "clone_url": "https://github.com/denvermotel/minimalFTP.git",
+    "folder": "",
+    "command": "python minimalftp_gui.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "99f989c",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "minimalFTP v1.0",
+      "widgets": 84,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Desai668__Hostel_management_system",
+    "repo": "https://github.com/Desai668/Hostel_management_system",
+    "clone_url": "https://github.com/Desai668/Hostel_management_system.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "8201651",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Hostel Management System",
+      "widgets": 17,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Devon-GS__OFX-Viewer",
+    "repo": "https://github.com/Devon-GS/OFX-Viewer",
+    "clone_url": "https://github.com/Devon-GS/OFX-Viewer.git",
+    "folder": "",
+    "command": "python ofx_viewer.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "58c74dd",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "OFX Viewer",
+      "widgets": 41,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "dexxstar1854__bluestar",
+    "repo": "https://github.com/dexxstar1854/bluestar",
+    "clone_url": "https://github.com/dexxstar1854/bluestar.git",
+    "folder": "",
+    "command": "python e.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "bbb5ad3",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "BlueStar IDE",
+      "widgets": 13,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "dhanish0711__AI-Based-Tic-Tac-Toe-Game",
+    "repo": "https://github.com/dhanish0711/AI-Based-Tic-Tac-Toe-Game",
+    "clone_url": "https://github.com/dhanish0711/AI-Based-Tic-Tac-Toe-Game.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "908b5bd",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Tic-Tac-Toe VS AI",
+      "widgets": 24,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "djfresh__minimal-py-sqlite-viewer",
+    "repo": "https://github.com/djfresh/minimal-py-sqlite-viewer",
+    "clone_url": "https://github.com/djfresh/minimal-py-sqlite-viewer.git",
+    "folder": "",
+    "command": "python minimalsqliteviewer.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "",
+    "in_python": false,
+    "commit": "6795af4",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Minimal SQLite Viewer",
+      "widgets": 40,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "djlemke__7-GUIs-Tkinter",
+    "repo": "https://github.com/djlemke/7-GUIs-Tkinter",
+    "clone_url": "https://github.com/djlemke/7-GUIs-Tkinter.git",
+    "folder": "",
+    "command": "python -m guis",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "2d05918",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "7 GUIs Launcher",
+      "widgets": 9,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "door-studio__ai-blocks",
+    "repo": "https://github.com/door-studio/ai-blocks",
+    "clone_url": "https://github.com/door-studio/ai-blocks.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "ae3d1b6",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "AI Blocks  v1.0",
+      "widgets": 45,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "dragonsterm__claude-code-manager",
+    "repo": "https://github.com/dragonsterm/claude-code-manager",
+    "clone_url": "https://github.com/dragonsterm/claude-code-manager.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "6a67c07",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Claude Code Manager",
+      "widgets": 12,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "dramitagrawal__PyDirStream",
+    "repo": "https://github.com/dramitagrawal/PyDirStream",
+    "clone_url": "https://github.com/dramitagrawal/PyDirStream.git",
+    "folder": "",
+    "command": "python -m pydirstream",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "9ce2ff8",
+    "requires_python": ">=3.11",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "PyDirStream — Project & Folder Tracker",
+      "widgets": 123,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "common": "pydirstream/cli.py:16",
+      "scanner": "pydirstream/cli.py:17",
+      "storage": "pydirstream/scanner.py:18"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "el3ssal__IS201-Course-Project",
+    "repo": "https://github.com/el3ssal/IS201-Course-Project",
+    "clone_url": "https://github.com/el3ssal/IS201-Course-Project.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "Apache-2.0",
+    "in_python": false,
+    "commit": "5f3c3ae",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Wedding Hall Management System",
+      "widgets": 267,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "electricyoshi__Feedback-Phase-Shift-Sim",
+    "repo": "https://github.com/electricyoshi/Feedback-Phase-Shift-Sim",
+    "clone_url": "https://github.com/electricyoshi/Feedback-Phase-Shift-Sim.git",
+    "folder": "",
+    "command": "python feedback_phase_sim.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "a351581",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Feedback & Phase Shift",
+      "widgets": 31,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "elqadyabdelwahab-hack__ai-titans-robot",
+    "repo": "https://github.com/elqadyabdelwahab-hack/ai-titans-robot",
+    "clone_url": "https://github.com/elqadyabdelwahab-hack/ai-titans-robot.git",
+    "folder": "",
+    "command": "python AI_TITANS_BOT.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "7e7414c",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "tk",
+      "widgets": 9,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "EMarionih__Sun-and-Moon",
+    "repo": "https://github.com/EMarionih/Sun-and-Moon",
+    "clone_url": "https://github.com/EMarionih/Sun-and-Moon.git",
+    "folder": "",
+    "command": "python sunMoon-4.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "39c60f4",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Sun & Moon",
+      "widgets": 2,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "emilhumm__ClaudeCodeCost",
+    "repo": "https://github.com/emilhumm/ClaudeCodeCost",
+    "clone_url": "https://github.com/emilhumm/ClaudeCodeCost.git",
+    "folder": "",
+    "command": "python moneysaved_live.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "49036a8",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Claude Code Costs",
+      "widgets": 52,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "EMRECAN-1907__anno1800-save-tools",
+    "repo": "https://github.com/EMRECAN-1907/anno1800-save-tools",
+    "clone_url": "https://github.com/EMRECAN-1907/anno1800-save-tools.git",
+    "folder": "",
+    "command": "python anno_boost_gui.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "c1179f5",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Anno 1800 - Money Editor",
+      "widgets": 16,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Equilibrium73__lm-studio-monitor",
+    "repo": "https://github.com/Equilibrium73/lm-studio-monitor",
+    "clone_url": "https://github.com/Equilibrium73/lm-studio-monitor.git",
+    "folder": "",
+    "command": "python monitor.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "1cd08d6",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "LLM VRAM / RAM Monitor",
+      "widgets": 40,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
     "readme": {
       "from_clone": "none",
       "extras_undocumented": []
@@ -351,6 +2385,76 @@
     },
     "readme": {
       "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "fifaba__game-and-watch-manhole",
+    "repo": "https://github.com/fifaba/game-and-watch-manhole",
+    "clone_url": "https://github.com/fifaba/game-and-watch-manhole.git",
+    "folder": "",
+    "command": "python manhole.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "",
+    "in_python": false,
+    "commit": "14a3e8f",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "GAME & WATCH - MANHOLE (火柴人過兩座小橋)",
+      "widgets": 3,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "PIL": "tools/capture_gif.py:25"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "FlopyHU__subbox-designer",
+    "repo": "https://github.com/FlopyHU/subbox-designer",
+    "clone_url": "https://github.com/FlopyHU/subbox-designer.git",
+    "folder": "",
+    "command": "python subbox_designer_v2.3.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "",
+    "in_python": false,
+    "commit": "1fa27b3",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "SubBox Designer",
+      "widgets": 372,
+      "missing": [
+        "PIL"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
       "extras_undocumented": []
     }
   },
@@ -460,6 +2564,72 @@
     }
   },
   {
+    "name": "grit888__NeepuFlow",
+    "repo": "https://github.com/grit888/NeepuFlow",
+    "clone_url": "https://github.com/grit888/NeepuFlow.git",
+    "folder": "",
+    "command": "python neepu_flow.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "e32d457",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "NeepuFlow · 东电宿舍宽带自动认证",
+      "widgets": 59,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "gruto-art__morning-tabs",
+    "repo": "https://github.com/gruto-art/morning-tabs",
+    "clone_url": "https://github.com/gruto-art/morning-tabs.git",
+    "folder": "",
+    "command": "python opener-app.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "b22b7d5",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "בוקר טוב — פותח קישורים",
+      "widgets": 19,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
     "name": "gui4aws",
     "repo": "https://github.com/matthewdeanmartin/gui4aws",
     "clone_url": "https://github.com/matthewdeanmartin/gui4aws.git",
@@ -516,6 +2686,142 @@
     }
   },
   {
+    "name": "hafezomar__etherea-tkinter-rpg",
+    "repo": "https://github.com/hafezomar/etherea-tkinter-rpg",
+    "clone_url": "https://github.com/hafezomar/etherea-tkinter-rpg.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "e8bbcd9",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Etherea: Blood Wing",
+      "widgets": 22,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "HakubaCode__File-Integrity-Monitor",
+    "repo": "https://github.com/HakubaCode/File-Integrity-Monitor",
+    "clone_url": "https://github.com/HakubaCode/File-Integrity-Monitor.git",
+    "folder": "",
+    "command": "python fim_app.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "485ac6d",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "File Integrity Monitor",
+      "widgets": 62,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Hans-Tandt__Windows_System_Repair",
+    "repo": "https://github.com/Hans-Tandt/Windows_System_Repair",
+    "clone_url": "https://github.com/Hans-Tandt/Windows_System_Repair.git",
+    "folder": "",
+    "command": "python dark_scrollbar.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "e26decf",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Dark scrollbar preview",
+      "widgets": 9,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "PIL": "tools/make_wrench_frames.py:24",
+      "numpy": "tools/make_wrench_frames.py:23",
+      "scipy": "tools/make_wrench_frames.py:25"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Heykullat__file_collector",
+    "repo": "https://github.com/Heykullat/file_collector",
+    "clone_url": "https://github.com/Heykullat/file_collector.git",
+    "folder": "",
+    "command": "python file_collector.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "3d3bef5",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "File Collector",
+      "widgets": 31,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
     "name": "hissbytenotation",
     "repo": "https://github.com/matthewdeanmartin/hissbytenotation",
     "clone_url": "https://github.com/matthewdeanmartin/hissbytenotation.git",
@@ -526,7 +2832,7 @@
     "platform": "Linux",
     "license": "MIT",
     "in_python": false,
-    "commit": "16fa4d6",
+    "commit": "fc97005",
     "requires_python": ">=3.11",
     "dependencies": [
       "cerberus>=1.3.8"
@@ -560,6 +2866,72 @@
     }
   },
   {
+    "name": "i-voron__gamma-color-temperature",
+    "repo": "https://github.com/i-voron/gamma-color-temperature",
+    "clone_url": "https://github.com/i-voron/gamma-color-temperature.git",
+    "folder": "",
+    "command": "python gamma.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "cd080e8",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Gamma — Color Temperature Manager v1.0",
+      "widgets": 48,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Ichrafsassi__Flight-Reservation-Desktop-App-Using-Tkinter-and-SQLite",
+    "repo": "https://github.com/Ichrafsassi/Flight-Reservation-Desktop-App-Using-Tkinter-and-SQLite",
+    "clone_url": "https://github.com/Ichrafsassi/Flight-Reservation-Desktop-App-Using-Tkinter-and-SQLite.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "1aa47b5",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Flight Reservation System",
+      "widgets": 115,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
     "name": "idle",
     "repo": "https://github.com/python/cpython/tree/main/Lib/idlelib",
     "clone_url": "https://github.com/python/cpython/tree/main/Lib/idlelib",
@@ -588,6 +2960,381 @@
     },
     "unguarded_imports": {},
     "readme": null
+  },
+  {
+    "name": "ikun20110317__file-compare-tool",
+    "repo": "https://github.com/ikun20110317/file-compare-tool",
+    "clone_url": "https://github.com/ikun20110317/file-compare-tool.git",
+    "folder": "",
+    "command": "python file_compare_tool.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "a5ca6e5",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Multi-file Comparison Tool - SHA-256",
+      "widgets": 50,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "indomitusone__pypractice",
+    "repo": "https://github.com/indomitusone/pypractice",
+    "clone_url": "https://github.com/indomitusone/pypractice.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "22cf22d",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Sin título 1.py — PyPractice v0.2.1",
+      "widgets": 103,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "itsmrbot__checkme",
+    "repo": "https://github.com/itsmrbot/checkme",
+    "clone_url": "https://github.com/itsmrbot/checkme.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "d4a0dd3",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "checkme - chess practice",
+      "widgets": 2,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "jamesccupps__FlavorForge",
+    "repo": "https://github.com/jamesccupps/FlavorForge",
+    "clone_url": "https://github.com/jamesccupps/FlavorForge.git",
+    "folder": "",
+    "command": "python flavorforge.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "52052e1",
+    "requires_python": ">=3.10",
+    "dependencies": [],
+    "extras": [
+      "dev"
+    ],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "FlavorForge — Procedural Cooking Engine v3.4.0",
+      "widgets": 467,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "pytest": "tests/conftest.py:16"
+    },
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "jamesccupps__PingerPlot",
+    "repo": "https://github.com/jamesccupps/PingerPlot",
+    "clone_url": "https://github.com/jamesccupps/PingerPlot.git",
+    "folder": "",
+    "command": "python -m pingerplot",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "4a33488",
+    "requires_python": ">=3.10",
+    "dependencies": [],
+    "extras": [
+      "dev"
+    ],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "PingerPlot",
+      "widgets": 103,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": [
+        "dev"
+      ]
+    }
+  },
+  {
+    "name": "jasan-011__LawBuddy",
+    "repo": "https://github.com/jasan-011/LawBuddy",
+    "clone_url": "https://github.com/jasan-011/LawBuddy.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "Unlicense",
+    "in_python": false,
+    "commit": "2003525",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "LawBuddy - Indian Legal Literacy Terminal",
+      "widgets": 16,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "JatanMehta19__Aurora",
+    "repo": "https://github.com/JatanMehta19/Aurora",
+    "clone_url": "https://github.com/JatanMehta19/Aurora.git",
+    "folder": "",
+    "command": "python gui.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "7898542",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Aurora Language IDE  v2.0",
+      "widgets": 19,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "conftest": "tests/test_examples.py:10"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "JonDuplain16__TkBuilder",
+    "repo": "https://github.com/JonDuplain16/TkBuilder",
+    "clone_url": "https://github.com/JonDuplain16/TkBuilder.git",
+    "folder": "",
+    "command": "python app.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "3bda8d6",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "TkBuilder",
+      "widgets": 136,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "jongsu-king__nmr-analyzer",
+    "repo": "https://github.com/jongsu-king/nmr-analyzer",
+    "clone_url": "https://github.com/jongsu-king/nmr-analyzer.git",
+    "folder": "",
+    "command": "python -m nmranalyzer",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "5a03ac2",
+    "requires_python": ">=3.8",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Untitled - NMR Analyzer",
+      "widgets": 126,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "jongsu-king__perovskite-opv-solution-calculator",
+    "repo": "https://github.com/jongsu-king/perovskite-opv-solution-calculator",
+    "clone_url": "https://github.com/jongsu-king/perovskite-opv-solution-calculator.git",
+    "folder": "",
+    "command": "python solution_calculator.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "abc1d8f",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Solution Preparation Calculator v1.1.2 — perovskite / organic solar cells |  © 2026 Jongsu Lim",
+      "widgets": 347,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "PIL": "packaging/make_icons.py:14"
+    },
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "kamran368syed-oss__breakout",
+    "repo": "https://github.com/kamran368syed-oss/breakout",
+    "clone_url": "https://github.com/kamran368syed-oss/breakout.git",
+    "folder": "",
+    "command": "python -m breakout",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "6f08f5c",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Breakout",
+      "widgets": 2,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
   },
   {
     "name": "keepachangelog-manager",
@@ -689,6 +3436,584 @@
       "do_i_need_to_upgrade": "keynest/upgrade_integration.py:9",
       "keyring": "keynest/backends/os_keyring.py:24"
     },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "kgarcia__cascade-course-merger",
+    "repo": "https://github.com/kgarcia/cascade-course-merger",
+    "clone_url": "https://github.com/kgarcia/cascade-course-merger.git",
+    "folder": "",
+    "command": "python cascade_merge_gui.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "8a1a477",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Cascade Course Merger",
+      "widgets": 16,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "kircheisgreen__Wooting_vJoy_Binder",
+    "repo": "https://github.com/kircheisgreen/Wooting_vJoy_Binder",
+    "clone_url": "https://github.com/kircheisgreen/Wooting_vJoy_Binder.git",
+    "folder": "",
+    "command": "python wooting_analog_vjoy_binder.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "13bd778",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Wooting Analog -> vJoy Binder v0.21.0",
+      "widgets": 45,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "kubaam__ez-plinko-python",
+    "repo": "https://github.com/kubaam/ez-plinko-python",
+    "clone_url": "https://github.com/kubaam/ez-plinko-python.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "de1e398",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "EZ Plinko - Multi-Balls with Smaller Multipliers",
+      "widgets": 14,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "kyle2241345145351324321__uno",
+    "repo": "https://github.com/kyle2241345145351324321/uno",
+    "clone_url": "https://github.com/kyle2241345145351324321/uno.git",
+    "folder": "",
+    "command": "python ui.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "8af2368",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "UNO LAN Party",
+      "widgets": 120,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "PIL": "tools/build_cards.py:24"
+    },
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "legacyveil__headroom",
+    "repo": "https://github.com/legacyveil/headroom",
+    "clone_url": "https://github.com/legacyveil/headroom.git",
+    "folder": "",
+    "command": "python headroom_widget.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "8a0e8dc",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "tk",
+      "widgets": 5,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "leonelpedroza__Network_Port_Scout",
+    "repo": "https://github.com/leonelpedroza/Network_Port_Scout",
+    "clone_url": "https://github.com/leonelpedroza/Network_Port_Scout.git",
+    "folder": "",
+    "command": "python switchport_scout.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "09b7ba4",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "SwitchPort Scout 1.0.1  -  LLDP / CDP / FDP / SONMP / EDP / DHCP",
+      "widgets": 110,
+      "missing": [
+        "scapy",
+        "psutil"
+      ],
+      "errors": [],
+      "dialogs": [
+        "showerror: scapy is missing: scapy could not be imported, so no capture is possible.\n\nInstall it with:\n    pip install -r requirements.txt\n\nTechnical detail:\nModuleNotFoundError: No module named 'scapy'"
+      ],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "lilgremlion__roblox-dev-toolkit",
+    "repo": "https://github.com/lilgremlion/roblox-dev-toolkit",
+    "clone_url": "https://github.com/lilgremlion/roblox-dev-toolkit.git",
+    "folder": "",
+    "command": "python devex_calculator.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "04a9075",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Dev Toolkit — DevEx Cash-Out",
+      "widgets": 202,
+      "missing": [
+        "tzdata"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Liu-Project__floating-timer",
+    "repo": "https://github.com/Liu-Project/floating-timer",
+    "clone_url": "https://github.com/Liu-Project/floating-timer.git",
+    "folder": "",
+    "command": "python src/floating_timer.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "7cc27e8",
+    "requires_python": ">=3.8",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "tk",
+      "widgets": 8,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "floating_timer": "tests/test_floating_timer.py:9"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Luis-lhgdf__claudecode-usage-widget",
+    "repo": "https://github.com/Luis-lhgdf/claudecode-usage-widget",
+    "clone_url": "https://github.com/Luis-lhgdf/claudecode-usage-widget.git",
+    "folder": "",
+    "command": "python -m ccwidget",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "1d9dd7d",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "CC Widget",
+      "widgets": 34,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "luli395__android_everything",
+    "repo": "https://github.com/luli395/android_everything",
+    "clone_url": "https://github.com/luli395/android_everything.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "aa36fe0",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Android Everything 0.1.7",
+      "widgets": 24,
+      "missing": [],
+      "errors": [],
+      "dialogs": [
+        "showwarning: ADB Setup Required: ADB was not found. Install Android Platform Tools and add adb to PATH, or set ANDROID_EVERYTHING_ADB to the adb executable.\n\nThe application can remain open, but device operations require ADB. Install Android Platform Tools and restart Android Everything."
+      ],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "test_search_special_characters": "tests/test_search_cancellation.py:12"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "luoyuda123__PromptPersona",
+    "repo": "https://github.com/luoyuda123/PromptPersona",
+    "clone_url": "https://github.com/luoyuda123/PromptPersona.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "6babddd",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "PromptPersona 1.4.0",
+      "widgets": 16,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Luxcordia__binlang",
+    "repo": "https://github.com/Luxcordia/binlang",
+    "clone_url": "https://github.com/Luxcordia/binlang.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "710aef9",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Binlang 1.5.0  —  ASCII ↔ Binary Converter",
+      "widgets": 27,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "pytest": "tests/test_converter.py:24"
+    },
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "lv-dang__pnetlab-studio-console",
+    "repo": "https://github.com/lv-dang/pnetlab-studio-console",
+    "clone_url": "https://github.com/lv-dang/pnetlab-studio-console.git",
+    "folder": "",
+    "command": "python pnetlab_studio.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "415ebfd",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "PNETLab Studio Console [32K Buffer + Config Vault]",
+      "widgets": 31,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "lwc-XEH__ileapp-zh",
+    "repo": "https://github.com/lwc-XEH/ileapp-zh",
+    "clone_url": "https://github.com/lwc-XEH/ileapp-zh.git",
+    "folder": "",
+    "command": "python workbench.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "",
+    "in_python": false,
+    "commit": "44b8568",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "iLEAPP 汉化版 2026.4.4",
+      "widgets": 36,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Lywright83__claude-desktop-pet",
+    "repo": "https://github.com/Lywright83/claude-desktop-pet",
+    "clone_url": "https://github.com/Lywright83/claude-desktop-pet.git",
+    "folder": "",
+    "command": "python claude_pet.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "d31543c",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "tk",
+      "widgets": 23,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "madnessbrainsbl__Laplace_Demon",
+    "repo": "https://github.com/madnessbrainsbl/Laplace_Demon",
+    "clone_url": "https://github.com/madnessbrainsbl/Laplace_Demon.git",
+    "folder": "",
+    "command": "python gui.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "b537eb2",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Laplace Demon",
+      "widgets": 224,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "maherayash__website-audit-tool",
+    "repo": "https://github.com/maherayash/website-audit-tool",
+    "clone_url": "https://github.com/maherayash/website-audit-tool.git",
+    "folder": "",
+    "command": "python app.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "5fc04e1",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Website Audit Tool v2.2.0 — by Maher Ayash",
+      "widgets": 34,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
     "readme": {
       "from_clone": "none",
       "extras_undocumented": []
@@ -811,6 +4136,274 @@
     }
   },
   {
+    "name": "matziq__cargo-hunters-save-editor",
+    "repo": "https://github.com/matziq/cargo-hunters-save-editor",
+    "clone_url": "https://github.com/matziq/cargo-hunters-save-editor.git",
+    "folder": "",
+    "command": "python editor_gui.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "GPL-3.0",
+    "in_python": false,
+    "commit": "8b9854c",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Cargo Hunters Save Editor",
+      "widgets": 128,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "MauryaKandula__DuplicateCleaner",
+    "repo": "https://github.com/MauryaKandula/DuplicateCleaner",
+    "clone_url": "https://github.com/MauryaKandula/DuplicateCleaner.git",
+    "folder": "",
+    "command": "python duplicate_cleaner.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "7c05496",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Duplicate File Cleaner v1.0",
+      "widgets": 20,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "maynard242__sync_folders",
+    "repo": "https://github.com/maynard242/sync_folders",
+    "clone_url": "https://github.com/maynard242/sync_folders.git",
+    "folder": "",
+    "command": "python gui.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "5b14120",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "sync_folders",
+      "widgets": 31,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "MC-Oruc__File-Organizer-Tool",
+    "repo": "https://github.com/MC-Oruc/File-Organizer-Tool",
+    "clone_url": "https://github.com/MC-Oruc/File-Organizer-Tool.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "",
+    "in_python": false,
+    "commit": "3f09b76",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "File Organizer Tool",
+      "widgets": 40,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "setuptools": "setup.py:1"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "mchlcsAI__futmanager",
+    "repo": "https://github.com/mchlcsAI/futmanager",
+    "clone_url": "https://github.com/mchlcsAI/futmanager.git",
+    "folder": "",
+    "command": "python gui/app.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "9de3c74",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "FUTMANAGER",
+      "widgets": 10,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "helpers": "tests/test_career.py:12"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "mdsaad31__python-text-editor",
+    "repo": "https://github.com/mdsaad31/python-text-editor",
+    "clone_url": "https://github.com/mdsaad31/python-text-editor.git",
+    "folder": "",
+    "command": "python texteditor.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "26db953",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "PyEdit - Text Editor",
+      "widgets": 29,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "meherazhosensiam__On-Screen-Keyboard",
+    "repo": "https://github.com/meherazhosensiam/On-Screen-Keyboard",
+    "clone_url": "https://github.com/meherazhosensiam/On-Screen-Keyboard.git",
+    "folder": "",
+    "command": "python on_screen_keyboard.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "GPL-3.0",
+    "in_python": false,
+    "commit": "11c4004",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "On-Screen Keyboard",
+      "widgets": 3,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Messansio__vertSheet",
+    "repo": "https://github.com/Messansio/vertSheet",
+    "clone_url": "https://github.com/Messansio/vertSheet.git",
+    "folder": "",
+    "command": "python -m vertsheet",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "2f1c21e",
+    "requires_python": ">=3.9",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "vertSheet",
+      "widgets": 94,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
     "name": "metametameta",
     "repo": "https://github.com/matthewdeanmartin/metametameta",
     "clone_url": "https://github.com/matthewdeanmartin/metametameta.git",
@@ -847,6 +4440,416 @@
     "unguarded_imports": {},
     "readme": {
       "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "minn0x__diskpeek",
+    "repo": "https://github.com/minn0x/diskpeek",
+    "clone_url": "https://github.com/minn0x/diskpeek.git",
+    "folder": "",
+    "command": "python diskpeek.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "GPL-3.0",
+    "in_python": false,
+    "commit": "bd6fffd",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "DiskPeek",
+      "widgets": 41,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "MohamedLatif5__Subtitle-Edit",
+    "repo": "https://github.com/MohamedLatif5/Subtitle-Edit",
+    "clone_url": "https://github.com/MohamedLatif5/Subtitle-Edit.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "61cbb9d",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Subtitle Merger — دمج الترجمات ثنائية اللغة",
+      "widgets": 19,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "mohammadjafari-dev__ExtensionFixer",
+    "repo": "https://github.com/mohammadjafari-dev/ExtensionFixer",
+    "clone_url": "https://github.com/mohammadjafari-dev/ExtensionFixer.git",
+    "folder": "",
+    "command": "python filetype_gui.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "2a05deb",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "ExtensionFixer — Fix Real File Extensions",
+      "widgets": 32,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Moysed__claude-usage",
+    "repo": "https://github.com/Moysed/claude-usage",
+    "clone_url": "https://github.com/Moysed/claude-usage.git",
+    "folder": "",
+    "command": "python claude_usage.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "d7f950c",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Claude Usage",
+      "widgets": 31,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "mshreyes__gutenread",
+    "repo": "https://github.com/mshreyes/gutenread",
+    "clone_url": "https://github.com/mshreyes/gutenread.git",
+    "folder": "",
+    "command": "python -m gutenread",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "6e793cd",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "GutenRead",
+      "widgets": 53,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "muhammadfazalerabbianjum-dot__adventures-of-AJX-704",
+    "repo": "https://github.com/muhammadfazalerabbianjum-dot/adventures-of-AJX-704",
+    "clone_url": "https://github.com/muhammadfazalerabbianjum-dot/adventures-of-AJX-704.git",
+    "folder": "",
+    "command": "python \"ICT project/brokenHighway/main.py\"",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "",
+    "in_python": false,
+    "commit": "daabad0",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "The adventures of AJX 704 - Select Resolution",
+      "widgets": 10,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "assets": "ICT project/brokenHighway/game.py:78",
+      "config": "ICT project/brokenHighway/assets.py:11",
+      "entities": "ICT project/brokenHighway/game.py:80",
+      "game": "ICT project/brokenHighway/main.py:22",
+      "parallax": "ICT project/brokenHighway/game.py:81",
+      "physics": "ICT project/brokenHighway/game.py:79",
+      "ui": "ICT project/brokenHighway/game.py:82"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Nancy521926__codec-translator",
+    "repo": "https://github.com/Nancy521926/codec-translator",
+    "clone_url": "https://github.com/Nancy521926/codec-translator.git",
+    "folder": "",
+    "command": "python 编码转译工具.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "2d72553",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "常用编码转译 · v1.0",
+      "widgets": 68,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "NikkyBun__WhoIs",
+    "repo": "https://github.com/NikkyBun/WhoIs",
+    "clone_url": "https://github.com/NikkyBun/WhoIs.git",
+    "folder": "",
+    "command": "python whois_nameservers.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "1f51ccb",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "NikkyBun — WHOIS Nameserver Batch Lookup  v2.23626",
+      "widgets": 33,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "PIL": "build_icon.py:12"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "nzekenov__distributed_poker",
+    "repo": "https://github.com/nzekenov/distributed_poker",
+    "clone_url": "https://github.com/nzekenov/distributed_poker.git",
+    "folder": "",
+    "command": "python poker/client.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "67e2484",
+    "requires_python": ">=3.11",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Poker",
+      "widgets": 9,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "obeynothing__mc2zone",
+    "repo": "https://github.com/obeynothing/mc2zone",
+    "clone_url": "https://github.com/obeynothing/mc2zone.git",
+    "folder": "",
+    "command": "python mc2zone.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "7556303",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "mc2zone – Minecraft → The Zone",
+      "widgets": 91,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "okieotsec__ot-triage",
+    "repo": "https://github.com/okieotsec/ot-triage",
+    "clone_url": "https://github.com/okieotsec/ot-triage.git",
+    "folder": "",
+    "command": "python ot_triage_gui.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "AGPL-3.0",
+    "in_python": false,
+    "commit": "7641d0b",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "OT Triage · OkieOTSec",
+      "widgets": 254,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "cvss_vectors": "tools/verify_cvss_against_reference.py:22"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "onetrickpony1__tvmi-rc",
+    "repo": "https://github.com/onetrickpony1/tvmi-rc",
+    "clone_url": "https://github.com/onetrickpony1/tvmi-rc.git",
+    "folder": "",
+    "command": "python tvmi-rc.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "GPL-3.0",
+    "in_python": false,
+    "commit": "9b1771a",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "TVMi Recorder",
+      "widgets": 111,
+      "missing": [
+        "certifi"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
       "extras_undocumented": []
     }
   },
@@ -905,6 +4908,140 @@
     }
   },
   {
+    "name": "ozdemirumit__XMLAuditViewer",
+    "repo": "https://github.com/ozdemirumit/XMLAuditViewer",
+    "clone_url": "https://github.com/ozdemirumit/XMLAuditViewer.git",
+    "folder": "",
+    "command": "python xml_audit_viewer.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "aafaf49",
+    "requires_python": ">=3.10",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "XML Audit Viewer  v1.2.1",
+      "widgets": 52,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "pytest": "test_gui.py:10"
+    },
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "pabitralenka07__Countdown-Timer",
+    "repo": "https://github.com/pabitralenka07/Countdown-Timer",
+    "clone_url": "https://github.com/pabitralenka07/Countdown-Timer.git",
+    "folder": "",
+    "command": "python app.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "29b203b",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Nixie Countdown Timer",
+      "widgets": 26,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "pabitralenka07__Dollars-to-Cent",
+    "repo": "https://github.com/pabitralenka07/Dollars-to-Cent",
+    "clone_url": "https://github.com/pabitralenka07/Dollars-to-Cent.git",
+    "folder": "",
+    "command": "python -m dollars_to_cents",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "747557d",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Dollars to Cents — Pure Python",
+      "widgets": 122,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "pangchi__usb_drive_health",
+    "repo": "https://github.com/pangchi/usb_drive_health",
+    "clone_url": "https://github.com/pangchi/usb_drive_health.git",
+    "folder": "",
+    "command": "python usb_drive_health.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "2095b77",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "USB Drive Health Checker 1.4.0",
+      "widgets": 71,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
     "name": "pathkeeper",
     "repo": "https://github.com/matthewdeanmartin/pathkeeper",
     "clone_url": "https://github.com/matthewdeanmartin/pathkeeper.git",
@@ -915,7 +5052,7 @@
     "platform": "Linux",
     "license": "MIT",
     "in_python": false,
-    "commit": "704835f",
+    "commit": "da3e3a6",
     "requires_python": ">=3.12",
     "dependencies": [
       "pytable-formatter>=0.1.1",
@@ -1084,6 +5221,473 @@
     }
   },
   {
+    "name": "radar-blip__texpert",
+    "repo": "https://github.com/radar-blip/texpert",
+    "clone_url": "https://github.com/radar-blip/texpert.git",
+    "folder": "",
+    "command": "python texpert.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "3a6ff38",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Texpert Text Editor",
+      "widgets": 36,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "revvy10__ipv4-calculator",
+    "repo": "https://github.com/revvy10/ipv4-calculator",
+    "clone_url": "https://github.com/revvy10/ipv4-calculator.git",
+    "folder": "",
+    "command": "python ipv4calc.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "aea337e",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "IPv4 Calculator",
+      "widgets": 32,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "rezamardani01__codetree",
+    "repo": "https://github.com/rezamardani01/codetree",
+    "clone_url": "https://github.com/rezamardani01/codetree.git",
+    "folder": "",
+    "command": "python -m codetree",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "c9c9aab",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "CodeTree 0.5.0",
+      "widgets": 72,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Rg100152__neon-access-portal",
+    "repo": "https://github.com/Rg100152/neon-access-portal",
+    "clone_url": "https://github.com/Rg100152/neon-access-portal.git",
+    "folder": "",
+    "command": "python loginnnnnnnnnnnnn.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "01e0162",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Access Portal",
+      "widgets": 22,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "RichUmbrella__GameNewsHub",
+    "repo": "https://github.com/RichUmbrella/GameNewsHub",
+    "clone_url": "https://github.com/RichUmbrella/GameNewsHub.git",
+    "folder": "",
+    "command": "python -m gamenewshub",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "efa01fd",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Game News Hub",
+      "widgets": 85,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "ricky5932TW__local-llm-mcp-router",
+    "repo": "https://github.com/ricky5932TW/local-llm-mcp-router",
+    "clone_url": "https://github.com/ricky5932TW/local-llm-mcp-router.git",
+    "folder": "",
+    "command": "python app_ui.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "c24d05a",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Local LLM MCP Router — 節點與派發管理",
+      "widgets": 72,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "rizky-916__python-calculator",
+    "repo": "https://github.com/rizky-916/python-calculator",
+    "clone_url": "https://github.com/rizky-916/python-calculator.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "bab5859",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Calculator",
+      "widgets": 27,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "robin-fc__checkin-app",
+    "repo": "https://github.com/robin-fc/checkin-app",
+    "clone_url": "https://github.com/robin-fc/checkin-app.git",
+    "folder": "",
+    "command": "python checkin_app.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "6ca74b3",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "打卡",
+      "widgets": 25,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "RohitSingh0007-png__2048",
+    "repo": "https://github.com/RohitSingh0007-png/2048",
+    "clone_url": "https://github.com/RohitSingh0007-png/2048.git",
+    "folder": "",
+    "command": "python 2048_game.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "626e2b3",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "2048",
+      "widgets": 49,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "ronaldgoodchild__dism-tool",
+    "repo": "https://github.com/ronaldgoodchild/dism-tool",
+    "clone_url": "https://github.com/ronaldgoodchild/dism-tool.git",
+    "folder": "",
+    "command": "python dism_tool.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "7d8cca3",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "DISM Tool  –  Windows Image Servicing & Deployment",
+      "widgets": 454,
+      "missing": [],
+      "errors": [],
+      "dialogs": [
+        "showwarning: Not Administrator: Most DISM operations require Administrator privileges.\n\nRight-click the program → Run as administrator.",
+        "showerror: DISM not found: DISM not found at:\n  C:\\Windows\\System32\\dism.exe\n\nThis tool requires Windows with DISM installed."
+      ],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "ronaldgoodchild__technicians-toolkit",
+    "repo": "https://github.com/ronaldgoodchild/technicians-toolkit",
+    "clone_url": "https://github.com/ronaldgoodchild/technicians-toolkit.git",
+    "folder": "",
+    "command": "python technicians_toolkit.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "bf906a2",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "REGTeches Technician's Toolkit Pro Suite v4.0  —  By: Ronald Goodchild",
+      "widgets": 172,
+      "missing": [],
+      "errors": [],
+      "dialogs": [
+        "showwarning: Administrator Rights Required: Some features require administrator privileges.\n\nPlease run this script as administrator for full functionality."
+      ],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "RxinnotRstar__ratio-finder-python",
+    "repo": "https://github.com/RxinnotRstar/ratio-finder-python",
+    "clone_url": "https://github.com/RxinnotRstar/ratio-finder-python.git",
+    "folder": "",
+    "command": "python ratio-finder-python-by-Rxinns.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "4578a7d",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "近似比例计算器",
+      "widgets": 7,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "ryohei-iwamoto-lvgs__yt-dlp-gui",
+    "repo": "https://github.com/ryohei-iwamoto-lvgs/yt-dlp-gui",
+    "clone_url": "https://github.com/ryohei-iwamoto-lvgs/yt-dlp-gui.git",
+    "folder": "",
+    "command": "python yt-dlp-gui.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "6233fcc",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "yt-dlp GUI",
+      "widgets": 25,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Saadee-1__cubesat-ground-station",
+    "repo": "https://github.com/Saadee-1/cubesat-ground-station",
+    "clone_url": "https://github.com/Saadee-1/cubesat-ground-station.git",
+    "folder": "",
+    "command": "python -m groundstation",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "86e4dfc",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "CubeSat Ground Station",
+      "widgets": 207,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
     "name": "safari_writer",
     "repo": "https://github.com/matthewdeanmartin/safari_writer",
     "clone_url": "https://github.com/matthewdeanmartin/safari_writer.git",
@@ -1174,6 +5778,547 @@
     }
   },
   {
+    "name": "SamuelDesign928__Personal-Budgeting-App",
+    "repo": "https://github.com/SamuelDesign928/Personal-Budgeting-App",
+    "clone_url": "https://github.com/SamuelDesign928/Personal-Budgeting-App.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "21aeb06",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Personal Finance Tracker",
+      "widgets": 20,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "saniya-2496__SmartSpend_AI_Expense_Categorizer",
+    "repo": "https://github.com/saniya-2496/SmartSpend_AI_Expense_Categorizer",
+    "clone_url": "https://github.com/saniya-2496/SmartSpend_AI_Expense_Categorizer.git",
+    "folder": "",
+    "command": "python smartspend.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "c6e5cc7",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "SmartSpend - Intelligent Expense Categorizer",
+      "widgets": 43,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "schmatik1986__codefaiter",
+    "repo": "https://github.com/schmatik1986/codefaiter",
+    "clone_url": "https://github.com/schmatik1986/codefaiter.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "40e0e2f",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "PyFlow",
+      "widgets": 14,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "scncvk19__Text-Filter-Anonymizer",
+    "repo": "https://github.com/scncvk19/Text-Filter-Anonymizer",
+    "clone_url": "https://github.com/scncvk19/Text-Filter-Anonymizer.git",
+    "folder": "",
+    "command": "python text_anonymizer.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "677c303",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Text-Filter & Anonymisierer",
+      "widgets": 80,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "sebastiansiju__dynamic-task-manager-simulator",
+    "repo": "https://github.com/sebastiansiju/dynamic-task-manager-simulator",
+    "clone_url": "https://github.com/sebastiansiju/dynamic-task-manager-simulator.git",
+    "folder": "",
+    "command": "python dynamic_task_manager.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "935c12c",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Dynamic Task Manager Simulator",
+      "widgets": 31,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "sebastiansiju__inventory-management-system",
+    "repo": "https://github.com/sebastiansiju/inventory-management-system",
+    "clone_url": "https://github.com/sebastiansiju/inventory-management-system.git",
+    "folder": "",
+    "command": "python inventory_manager.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "bd4a52f",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "502IT Problem 4: Enterprise Inventory Manager",
+      "widgets": 35,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "SergiosZZz__mxl-column-editor",
+    "repo": "https://github.com/SergiosZZz/mxl-column-editor",
+    "clone_url": "https://github.com/SergiosZZz/mxl-column-editor.git",
+    "folder": "",
+    "command": "python mxl_column_editor.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "2f590c2",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "MXL Column Editor",
+      "widgets": 104,
+      "missing": [
+        "tkinterweb"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "shiboshreeroydev__qodora-live-pixel-drawing",
+    "repo": "https://github.com/shiboshreeroydev/qodora-live-pixel-drawing",
+    "clone_url": "https://github.com/shiboshreeroydev/qodora-live-pixel-drawing.git",
+    "folder": "",
+    "command": "python live_animation.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "50eeb1b",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Manu - Live Pixel Drawing",
+      "widgets": 11,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "shubh72010__moonfall",
+    "repo": "https://github.com/shubh72010/moonfall",
+    "clone_url": "https://github.com/shubh72010/moonfall.git",
+    "folder": "",
+    "command": "python game.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "c1f8cc7",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "moonfall",
+      "widgets": 4,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "shudiptosid__BMI-Calculator",
+    "repo": "https://github.com/shudiptosid/BMI-Calculator",
+    "clone_url": "https://github.com/shudiptosid/BMI-Calculator.git",
+    "folder": "",
+    "command": "python bmi_calculator.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "0f449a9",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "BMI Calculator",
+      "widgets": 86,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "needs PyPI",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Sizar-Dev__antigravity-backup-restore",
+    "repo": "https://github.com/Sizar-Dev/antigravity-backup-restore",
+    "clone_url": "https://github.com/Sizar-Dev/antigravity-backup-restore.git",
+    "folder": "",
+    "command": "python backup_antigravity.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "",
+    "in_python": false,
+    "commit": "39c2ab1",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Antigravity Backup Tool  v3.1.0",
+      "widgets": 40,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "solimancj__template-note-hub",
+    "repo": "https://github.com/solimancj/template-note-hub",
+    "clone_url": "https://github.com/solimancj/template-note-hub.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "71f8fae",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Template & Note Hub",
+      "widgets": 46,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "sstalkerr31-ai__sky-animpack-tool",
+    "repo": "https://github.com/sstalkerr31-ai/sky-animpack-tool",
+    "clone_url": "https://github.com/sstalkerr31-ai/sky-animpack-tool.git",
+    "folder": "",
+    "command": "python legacy/animpack_tool.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "594ec57",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "AnimPack Tool 0.2",
+      "widgets": 32,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "anim_edit": "SkyAnimStudio/anim_glb.py:19",
+      "anim_glb": "SkyAnimStudio/anim_project.py:24",
+      "anim_project": "SkyAnimStudio/sky_anim_studio.py:38",
+      "anim_rig": "SkyAnimStudio/anim_script.py:26",
+      "anim_script": "SkyAnimStudio/code_window.py:10",
+      "animlist": "SkyAnimStudio/anim_project.py:22",
+      "animpack_core": "SkyAnimStudio/anim_edit.py:12",
+      "code_window": "SkyAnimStudio/sky_anim_studio.py:40"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "stanoba__FM-1-EMU-Launcher",
+    "repo": "https://github.com/stanoba/FM-1-EMU-Launcher",
+    "clone_url": "https://github.com/stanoba/FM-1-EMU-Launcher.git",
+    "folder": "",
+    "command": "python -m fm1launcher",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "789e21c",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "FM-1 EMU Launcher",
+      "widgets": 154,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "steng234__mailstore-export",
+    "repo": "https://github.com/steng234/mailstore-export",
+    "clone_url": "https://github.com/steng234/mailstore-export.git",
+    "folder": "",
+    "command": "python mailstore_gui.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "d39196d",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "MailStore — Export Web API",
+      "widgets": 122,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Sturdy-Thimble__Audio-to-Sanskrit-to-English-Translator",
+    "repo": "https://github.com/Sturdy-Thimble/Audio-to-Sanskrit-to-English-Translator",
+    "clone_url": "https://github.com/Sturdy-Thimble/Audio-to-Sanskrit-to-English-Translator.git",
+    "folder": "",
+    "command": "python \"Versions [includes src]/V01D Audio to Sanksrit Translator 0.1 Alpha.py\"",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "03ced93",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Sanskrit Audio Translator",
+      "widgets": 178,
+      "missing": [
+        "numpy"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
     "name": "sumsmaster",
     "repo": "https://github.com/matthewdeanmartin/sumsmaster",
     "clone_url": "https://github.com/matthewdeanmartin/sumsmaster.git",
@@ -1207,6 +6352,369 @@
     }
   },
   {
+    "name": "SuperZydan__SuperZydan-Temp-Widget",
+    "repo": "https://github.com/SuperZydan/SuperZydan-Temp-Widget",
+    "clone_url": "https://github.com/SuperZydan/SuperZydan-Temp-Widget.git",
+    "folder": "",
+    "command": "python temp_widget.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "9dda018",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Temp Widget",
+      "widgets": 2,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Sys64k__clcr",
+    "repo": "https://github.com/Sys64k/clcr",
+    "clone_url": "https://github.com/Sys64k/clcr.git",
+    "folder": "",
+    "command": "python -m clcr",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "0a3d11d",
+    "requires_python": ">=3.10",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Computer Lighting Control Center",
+      "widgets": 61,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "sztaroszta__PyCleanse",
+    "repo": "https://github.com/sztaroszta/PyCleanse",
+    "clone_url": "https://github.com/sztaroszta/PyCleanse.git",
+    "folder": "",
+    "command": "python python_package_cleaner.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "1f12b49",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "PyCleanse - Python Package Cleaner",
+      "widgets": 38,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Talentless-Rift__invokyr-save-editor",
+    "repo": "https://github.com/Talentless-Rift/invokyr-save-editor",
+    "clone_url": "https://github.com/Talentless-Rift/invokyr-save-editor.git",
+    "folder": "",
+    "command": "python invokyr_gui.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "b6ad6a5",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Invokyr save editor",
+      "widgets": 178,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "TBAILIBILLAL__password-analyzer",
+    "repo": "https://github.com/TBAILIBILLAL/password-analyzer",
+    "clone_url": "https://github.com/TBAILIBILLAL/password-analyzer.git",
+    "folder": "",
+    "command": "python -m password_analyzer",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "25cd1f2",
+    "requires_python": ">=3.10",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Password Strength Analyzer",
+      "widgets": 38,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "teacherJ-1__chapter-paste",
+    "repo": "https://github.com/teacherJ-1/chapter-paste",
+    "clone_url": "https://github.com/teacherJ-1/chapter-paste.git",
+    "folder": "",
+    "command": "python -m chapter_paste",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "AGPL-3.0",
+    "in_python": false,
+    "commit": "d398b3f",
+    "requires_python": ">=3.8",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "ChapterPaste v1.0.0 - Batch Chapter Assistant",
+      "widgets": 42,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "The-Personal-Toolsetation__azki",
+    "repo": "https://github.com/The-Personal-Toolsetation/azki",
+    "clone_url": "https://github.com/The-Personal-Toolsetation/azki.git",
+    "folder": "",
+    "command": "python azki.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "GPL-3.0",
+    "in_python": false,
+    "commit": "eac7fc1",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "af - ASCII Whiteboard (azki)",
+      "widgets": 24,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "The-Random-Phantom__Amethyst-Timer",
+    "repo": "https://github.com/The-Random-Phantom/Amethyst-Timer",
+    "clone_url": "https://github.com/The-Random-Phantom/Amethyst-Timer.git",
+    "folder": "",
+    "command": "python Amethyst.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "a274593",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Amethyst",
+      "widgets": 4,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "the-silly-team__hallway-inspector",
+    "repo": "https://github.com/the-silly-team/hallway-inspector",
+    "clone_url": "https://github.com/the-silly-team/hallway-inspector.git",
+    "folder": "",
+    "command": "python hallway_inspector.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "a552889",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "SILLYSOFT HALLWAY INSPECTOR // proprietary binary viewer",
+      "widgets": 34,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "TheLastMemeLeft__kenshi-start-forge",
+    "repo": "https://github.com/TheLastMemeLeft/kenshi-start-forge",
+    "clone_url": "https://github.com/TheLastMemeLeft/kenshi-start-forge.git",
+    "folder": "",
+    "command": "python app.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "ac336c2",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Start Forge - custom Kenshi starts",
+      "widgets": 155,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "TheunisLaGrange__sqlite_viewer",
+    "repo": "https://github.com/TheunisLaGrange/sqlite_viewer",
+    "clone_url": "https://github.com/TheunisLaGrange/sqlite_viewer.git",
+    "folder": "",
+    "command": "python run_sqlite_viewer.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "3a3808a",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "StrataRisk — Standalone SQLite Viewer",
+      "widgets": 24,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
     "name": "tkstatistics",
     "repo": "https://github.com/matthewdeanmartin/tkstatistics",
     "clone_url": "https://github.com/matthewdeanmartin/tkstatistics.git",
@@ -1225,7 +6733,7 @@
     "note": "",
     "run": {
       "opened": true,
-      "title": "tkstatistics - tmphzww6say.statproj",
+      "title": "tkstatistics - tmp10_u3d0o.statproj",
       "widgets": 32,
       "missing": [],
       "errors": [],
@@ -1240,6 +6748,39 @@
     }
   },
   {
+    "name": "tonderaikawere__python-learning",
+    "repo": "https://github.com/tonderaikawere/python-learning",
+    "clone_url": "https://github.com/tonderaikawere/python-learning.git",
+    "folder": "",
+    "command": "python app.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "e9c1219",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Python Tutor",
+      "widgets": 143,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
     "name": "tuochat",
     "repo": "https://github.com/matthewdeanmartin/tuochat",
     "clone_url": "https://github.com/matthewdeanmartin/tuochat.git",
@@ -1250,7 +6791,7 @@
     "platform": "Linux",
     "license": "MIT",
     "in_python": false,
-    "commit": "8a4b5ed",
+    "commit": "80657de",
     "requires_python": ">=3.11",
     "dependencies": [
       "keyring"
@@ -1340,6 +6881,39 @@
     "readme": null
   },
   {
+    "name": "uncleJumbik__half-past",
+    "repo": "https://github.com/uncleJumbik/half-past",
+    "clone_url": "https://github.com/uncleJumbik/half-past.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "83c76ed",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Half Past",
+      "widgets": 33,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
     "name": "urllib_gui",
     "repo": "https://github.com/matthewdeanmartin/urllib_gui",
     "clone_url": "https://github.com/matthewdeanmartin/urllib_gui.git",
@@ -1377,6 +6951,699 @@
     "unguarded_imports": {},
     "readme": {
       "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "vitoatmo__bangboo",
+    "repo": "https://github.com/vitoatmo/bangboo",
+    "clone_url": "https://github.com/vitoatmo/bangboo.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "f1f3e26",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Bangboo",
+      "widgets": 2,
+      "missing": [
+        "AppKit"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "PIL": "scripts/make_icon.py:9"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "voidloop-dev__Banking-OS-Simulator",
+    "repo": "https://github.com/voidloop-dev/Banking-OS-Simulator",
+    "clone_url": "https://github.com/voidloop-dev/Banking-OS-Simulator.git",
+    "folder": "",
+    "command": "python python_gui_version/banking_os_gui.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "d730870",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "OS Lab - Banking Simulation | Python GUI",
+      "widgets": 500,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "WanQTs__HashTool",
+    "repo": "https://github.com/WanQTs/HashTool",
+    "clone_url": "https://github.com/WanQTs/HashTool.git",
+    "folder": "",
+    "command": "python app.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "4715774",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "File Hash Calculator & Verifier v1.5.1",
+      "widgets": 45,
+      "missing": [
+        "ttkbootstrap"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Wasserpuncher__Sanitize-It",
+    "repo": "https://github.com/Wasserpuncher/Sanitize-It",
+    "clone_url": "https://github.com/Wasserpuncher/Sanitize-It.git",
+    "folder": "",
+    "command": "python sanitize_it.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "ea1892b",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "🛡️ Sanitize-It | Zero-Trust Purifier",
+      "widgets": 46,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Xeayy__deep-folder-flattener",
+    "repo": "https://github.com/Xeayy/deep-folder-flattener",
+    "clone_url": "https://github.com/Xeayy/deep-folder-flattener.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "13c116e",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Deep Folder Flattener",
+      "widgets": 25,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Xrowly__Simple-Minimalistic-Household-Finance-Manager",
+    "repo": "https://github.com/Xrowly/Simple-Minimalistic-Household-Finance-Manager",
+    "clone_url": "https://github.com/Xrowly/Simple-Minimalistic-Household-Finance-Manager.git",
+    "folder": "",
+    "command": "python Finance.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "3d5462d",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Personal Finance Manager",
+      "widgets": 21,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "xujiaz2000__npu-monitor",
+    "repo": "https://github.com/xujiaz2000/npu-monitor",
+    "clone_url": "https://github.com/xujiaz2000/npu-monitor.git",
+    "folder": "",
+    "command": "python npu_monitor.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "8ad3b8b",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "NPU 占用监控  v1.2",
+      "widgets": 20,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "yahya-badar__PyMIPS32-Studio-A-Modern-MIPS32-Simulator-for-Students-Educators",
+    "repo": "https://github.com/yahya-badar/PyMIPS32-Studio-A-Modern-MIPS32-Simulator-for-Students-Educators",
+    "clone_url": "https://github.com/yahya-badar/PyMIPS32-Studio-A-Modern-MIPS32-Simulator-for-Students-Educators.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "1ab7fae",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "PyMIPS32 Studio",
+      "widgets": 27,
+      "missing": [
+        "oracledb"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Yata-Datacom__Jalur",
+    "repo": "https://github.com/Yata-Datacom/Jalur",
+    "clone_url": "https://github.com/Yata-Datacom/Jalur.git",
+    "folder": "",
+    "command": "python src/jalur/app.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "16640ce",
+    "requires_python": ">=3.10",
+    "dependencies": [
+      "paramiko>=3.4"
+    ],
+    "extras": [
+      "dev",
+      "openflow"
+    ],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Jalur SDN Console v4.8.0",
+      "widgets": 195,
+      "missing": [
+        "paramiko",
+        "ncclient",
+        "os_ken",
+        "ryu"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "PIL": "tools/make_icon.py:11",
+      "capture_shot": "tools/capture_screens.py:34",
+      "jalur": "main.py:7",
+      "netforge_lib": "tools/import_cli_templates.py:23",
+      "pytest": "tests/conftest.py:16"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": [
+        "openflow"
+      ]
+    }
+  },
+  {
+    "name": "yfeiwu__vnc-lite",
+    "repo": "https://github.com/yfeiwu/vnc-lite",
+    "clone_url": "https://github.com/yfeiwu/vnc-lite.git",
+    "folder": "",
+    "command": "python vnc_lite.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "da2005d",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "vnc-lite - 登录",
+      "widgets": 23,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "needs PyPI",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "YigitKw__Campus-Resource-Reservation-System",
+    "repo": "https://github.com/YigitKw/Campus-Resource-Reservation-System",
+    "clone_url": "https://github.com/YigitKw/Campus-Resource-Reservation-System.git",
+    "folder": "",
+    "command": "python arayuz.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "4601cff",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Kampüs Kaynak Rezervasyon Sistemi",
+      "widgets": 205,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "YiShan-X__opencode-task-orchestrator",
+    "repo": "https://github.com/YiShan-X/opencode-task-orchestrator",
+    "clone_url": "https://github.com/YiShan-X/opencode-task-orchestrator.git",
+    "folder": "",
+    "command": "python opencode_orchestrator.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "5e970b5",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "OpenCode 任务编排工具",
+      "widgets": 30,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "yj-xie__pic2tex",
+    "repo": "https://github.com/yj-xie/pic2tex",
+    "clone_url": "https://github.com/yj-xie/pic2tex.git",
+    "folder": "",
+    "command": "python -m pic2tex",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "d80f4f0",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Pic2TeX · 图片转 LaTeX",
+      "widgets": 115,
+      "missing": [
+        "PIL"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "YuganshGoyal2007__Tkinter",
+    "repo": "https://github.com/YuganshGoyal2007/Tkinter",
+    "clone_url": "https://github.com/YuganshGoyal2007/Tkinter.git",
+    "folder": "",
+    "command": "python \"11 of final.py\"",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "Apache-2.0",
+    "in_python": false,
+    "commit": "973b614",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "UMS — QR Attendance (fixed v2)",
+      "widgets": 61,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "YUStulinu__Smith-Waterman_Algorithm",
+    "repo": "https://github.com/YUStulinu/Smith-Waterman_Algorithm",
+    "clone_url": "https://github.com/YUStulinu/Smith-Waterman_Algorithm.git",
+    "folder": "",
+    "command": "python gui.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "4b1654a",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Smith-Waterman local alignment",
+      "widgets": 49,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Yusuf-Tarlak__FunctionLab",
+    "repo": "https://github.com/Yusuf-Tarlak/FunctionLab",
+    "clone_url": "https://github.com/Yusuf-Tarlak/FunctionLab.git",
+    "folder": "",
+    "command": "python hesap_makinesi.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "ce56fe3",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Setup",
+      "widgets": 7,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "ZDStudios__scratchpy-studio",
+    "repo": "https://github.com/ZDStudios/scratchpy-studio",
+    "clone_url": "https://github.com/ZDStudios/scratchpy-studio.git",
+    "folder": "",
+    "command": "python scratchpy_studio.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "8103a21",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "ScratchPy Studio - Untitled",
+      "widgets": 174,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "ZengLLQ__chess",
+    "repo": "https://github.com/ZengLLQ/chess",
+    "clone_url": "https://github.com/ZengLLQ/chess.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "c3c2e6e",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Royal Sage Chess — Deep Chocolate • Soft Sage • Warm Cream",
+      "widgets": 21,
+      "missing": [
+        "google"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Zeray-World__RegistryBackupRestorer",
+    "repo": "https://github.com/Zeray-World/RegistryBackupRestorer",
+    "clone_url": "https://github.com/Zeray-World/RegistryBackupRestorer.git",
+    "folder": "",
+    "command": "python main.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "d2c64eb",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "注册表备份恢复器 --Zeray制作 求求star! 链接:https://github.com/Zeray-World/RegistryBackupRestorer",
+      "widgets": 203,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "Zzzyyxx__aircraft-sizing-calculator",
+    "repo": "https://github.com/Zzzyyxx/aircraft-sizing-calculator",
+    "clone_url": "https://github.com/Zzzyyxx/aircraft-sizing-calculator.git",
+    "folder": "",
+    "command": "python aircraft_sizing_calculator.py",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "e4dbebd",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "飞机总体参数计算器",
+      "widgets": 259,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "env_check": "tools/env_setup.py:25",
+      "openpyxl": "tools/export_samples.py:22"
+    },
+    "readme": {
+      "from_clone": "none",
       "extras_undocumented": []
     }
   }

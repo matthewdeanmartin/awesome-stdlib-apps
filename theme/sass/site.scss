@@ -35,6 +35,8 @@
 @forward "usa-intro";
 @forward "usa-breadcrumb";
 @forward "usa-sidenav";
+@forward "usa-alert";
+@forward "usa-card";
 @forward "usa-collection";
 @forward "usa-tag";
 @forward "usa-table";
@@ -116,4 +118,34 @@ code {
   display: block;
   height: auto;
   max-width: 100%;
+}
+
+.site-thumb {
+  @include u-border(1px, "base-lighter");
+  aspect-ratio: 16 / 10;
+
+  img {
+    height: 100%;
+    object-fit: cover;
+    object-position: top left;
+    width: 100%;
+  }
+}
+
+.site-kinds {
+  @include u-margin-bottom(3);
+
+  @include at-media("tablet") {
+    columns: 2;
+    column-gap: units(4);
+    max-width: none;
+  }
+
+  .usa-collection__item {
+    break-inside: avoid;
+  }
+}
+
+.usa-prose .usa-alert .usa-alert__heading {
+  @include u-font("sans", "md");
 }

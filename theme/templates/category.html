@@ -1,9 +1,26 @@
 {% extends "base.html" %}
-{% block title %}{{ category }} written in Python with no dependencies | {{ SITENAME }}{% endblock %}
-{% block description %}{{ category }} that run from a git clone with only Python and tkinter: {{ articles|map(attribute="title")|join(", ") }}.{% endblock %}
+{% block title %}{{ category }}: {{ articles|length }} Python apps with no dependencies{% endblock %}
+{% block description %}{{ CATEGORY_TEXT[category.name] }} {{ articles|length }} Python apps that run with only the standard library and tkinter.{% endblock %}
 {% block path %}{{ category.url }}{% endblock %}
+{% block head %}
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [{% for app in articles|first_picks %}{{ {"@type": "ListItem", "position": loop.index, "name": app.title, "url": SITEURL ~ "/" ~ app.url}|tojson }}{% if not loop.last %}, {% endif %}{% endfor %}]}</script>
+{% endblock %}
 {% block content %}
-{% set crumbs = [("All apps", "")] %}{% set here = category %}{% include "crumbs.html" %}
-<h1>{{ category }}</h1>
-{% set apps = articles %}{% set level = "h2" %}{% include "collection.html" %}
+{% set crumbs = [("Home", ""), ("All apps", "apps/")] %}{% set here = category %}{% include "crumbs.html" %}
+<div class="grid-row desktop:grid-gap-6">
+  <div class="desktop:grid-col-3">
+    <nav class="site-side" aria-label="Kinds of app">
+      <ul class="usa-sidenav">
+        {% for other, apps in categories|sort %}
+        <li class="usa-sidenav__item"><a href="{{ SITEURL }}/{{ other.url }}"{% if other == category %} class="usa-current" aria-current="page"{% endif %}>{{ other }} ({{ apps|length }})</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+  </div>
+  <div class="desktop:grid-col-9">
+    <h1>{{ category }}</h1>
+    <p class="usa-intro">{{ CATEGORY_TEXT[category.name] }}</p>
+    {% set apps = articles %}{% set level = "h2" %}{% include "collection.html" %}
+  </div>
+</div>
 {% endblock %}

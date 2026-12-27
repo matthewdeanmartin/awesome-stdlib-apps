@@ -60,7 +60,7 @@ def main():
 
     facts = {item["name"]: item for item in json.loads((ROOT / "data" / "results.json").read_text(encoding="utf-8"))}
     listed = set()
-    for path in (ROOT / "content" / "apps").glob("*.md"):
+    for path in [*(ROOT / "content" / "apps").glob("*.md"), *(ROOT / "content" / "community").glob("*.md")]:
         app = re.search(r"^App: (.+)$", path.read_text(encoding="utf-8"), re.MULTILINE).group(1).strip()
         listed.add(app)
         if facts.get(app, {}).get("status") != "opens":
@@ -71,6 +71,11 @@ def main():
             if not re.search(rf"(^|<code>){re.escape(facts[app]['command'])}</code>", built, re.MULTILINE):
                 problems.append(f"{path.name}: the page doesn't show its command on a line of its own")
     problems += [f"{name} opens but has no page" for name, item in facts.items() if item["status"] == "opens" and name not in listed]
+
+    sitemap = re.findall(r"<loc>(.*?)</loc>", (OUTPUT / "sitemap.xml").read_text(encoding="utf-8"))
+    built = {"/" + path.parent.relative_to(OUTPUT).as_posix().removeprefix(".") for path in OUTPUT.rglob("index.html")}
+    if missing := built ^ {link.rstrip("/") or "/" for link in sitemap}:
+        problems.append(f"sitemap.xml and the pages differ: {sorted(missing)}")
 
     print("\n".join(problems) or f"{len(pages)} pages, {len(listed)} apps, no problems")
     return bool(problems)

@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}All {{ articles|length }} Python apps with no dependencies | {{ SITENAME }}{% endblock %}
+{% block description %}Every app in the directory on one page, by kind: files, notes, games, networks, science and more. All run with only Python and tkinter.{% endblock %}
+{% block path %}apps/{% endblock %}
+{% block content %}
+{% set crumbs = [("Home", "")] %}{% set here = "All apps" %}{% include "crumbs.html" %}
+<div class="grid-row desktop:grid-gap-6">
+  <div class="desktop:grid-col-3">
+    <nav class="site-side" aria-label="Kinds of app">
+      <ul class="usa-sidenav">
+        {% for category, apps in categories|sort %}
+        <li class="usa-sidenav__item"><a href="#{{ category.slug }}">{{ category }} ({{ apps|length }})</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+  </div>
+  <div class="desktop:grid-col-9">
+    <h1>All apps</h1>
+    {% for category, apps in categories|sort %}
+    <section class="site-group" id="{{ category.slug }}" aria-labelledby="{{ category.slug }}-title">
+      <h2 id="{{ category.slug }}-title"><a class="usa-link" href="{{ SITEURL }}/{{ category.url }}">{{ category }}</a></h2>
+      {% set level = "h3" %}{% set condensed = true %}{% include "collection.html" %}
+    </section>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

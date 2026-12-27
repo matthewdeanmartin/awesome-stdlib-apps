@@ -14,6 +14,7 @@
 <meta property="og:site_name" content="{{ SITENAME }}">
 <meta property="og:title" content="{{ page_title }}">
 <meta property="og:description" content="{{ page_description }}">
+{% block share %}<meta name="twitter:card" content="summary">{% endblock %}
 <link rel="icon" href="{{ SITEURL }}/theme/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{{ SITEURL }}/theme/css/site.css">
 <script src="{{ SITEURL }}/theme/uswds/js/uswds-init.min.js"></script>

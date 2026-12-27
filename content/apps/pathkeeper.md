@@ -2,7 +2,7 @@ Title: pathkeeper
 App: pathkeeper
 Slug: pathkeeper
 Tagline: back up and repair your PATH
-Category: System tools
+Category: System and security
 Schema: UtilitiesApplication
 Docs: https://pathkeeper.readthedocs.io/en/latest/
 Description: Finds broken and duplicate entries in your PATH, backs it up, and restores it after an installer breaks it.
@@ -14,11 +14,6 @@ Description: Finds broken and duplicate entries in your PATH, backs it up, and r
 - Finds commands that should be on your PATH but aren't.
 
 Changing the PATH for every user of a computer needs administrator rights. Changing your own doesn't.
-
-## What packages would add
-
-`pytable-formatter` is needed by `pathkeeper backups list` in the terminal, which fails without it. The window doesn't
-need it.
 
 ## If you can install software
 

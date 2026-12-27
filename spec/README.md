@@ -16,8 +16,6 @@ So a dependency in `pyproject.toml` is fine if the code copes without it.
 
 | App | Problem | Kind |
 | --- | --- | --- |
-| [tuochat](tuochat.md) | A missing folder can crash the window; setup repeats forever if input is closed | bug |
-| [pathkeeper](pathkeeper.md) | `backups list` crashes without `pytable_formatter` | bug |
 | [ftplib_gui](ftplib_gui.md) | A package used only by tests is a user-facing extra | packaging |
 | [urllib_gui](urllib_gui.md) | Four optional renderers have no extra | packaging |
 
@@ -28,5 +26,6 @@ So a dependency in `pyproject.toml` is fine if the code copes without it.
 
 ## Other people's apps
 
-- [Shortlist](shortlist.md): 20 to consider first.
-- [Candidates](candidates.md): everything `make find-apps` opened.
+- 184 were approved and listed on 2026-12-27. Nobody has reviewed their code.
+- `candidates.toml` records each app that was turned down, and why.
+- Ideas for later: a security review, and a project health score on each page.

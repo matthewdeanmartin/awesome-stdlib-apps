@@ -1,0 +1,5 @@
+<ul class="usa-collection__meta" aria-label="More information">
+  {% if app.pick is defined %}<li class="usa-collection__meta-item usa-tag usa-tag--new">Pick</li>{% endif %}
+  <li class="usa-collection__meta-item">{% if fact.in_python %}Comes with Python{% elif app.owner %}By {{ app.owner }}{% else %}By Matthew Martin, who runs this site{% endif %}</li>
+  {% if fact.requires_python %}<li class="usa-collection__meta-item">Python {{ fact.requires_python|python_version }}</li>{% endif %}
+</ul>
