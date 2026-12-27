@@ -1,0 +1,206 @@
+# Apps to check. "make check-apps" reads this and writes data/.
+#
+# name, repo        required
+# module            what you would run with "python -m"
+# script            or the file you would run with "python"
+# args              arguments after that, such as "gui"
+# folder            where the package lives, if not the top of the repo
+# env               extra environment variables
+# trusted           true allows "make check-apps-here", which runs the code on this computer
+# hollow            true if the window opens but the main job needs packages
+# note              shown in the report
+# in_python         true if the app comes with Python, so there is nothing to clone
+# license, requires_python   only if pyproject.toml doesn't say
+
+[[app]]
+name = "idle"
+repo = "https://github.com/python/cpython/tree/main/Lib/idlelib"
+module = "idlelib"
+in_python = true
+license = "PSF-2.0"
+trusted = true
+
+[[app]]
+name = "turtledemo"
+repo = "https://github.com/python/cpython/tree/main/Lib/turtledemo"
+module = "turtledemo"
+in_python = true
+license = "PSF-2.0"
+trusted = true
+
+[[app]]
+name = "bash2gitlab"
+repo = "https://github.com/matthewdeanmartin/bash2gitlab.git"
+module = "bash2yaml.gui"
+trusted = true
+
+[[app]]
+name = "bash2yaml"
+repo = "https://github.com/matthewdeanmartin/bash2yaml.git"
+module = "bash2yaml.gui"
+trusted = true
+
+[[app]]
+name = "bluesky-finder"
+repo = "https://github.com/matthewdeanmartin/bluesky-finder.git"
+module = "bluesky_finder.gui"
+trusted = true
+hollow = true
+note = "The pipeline needs atproto, pydantic, sqlalchemy and openai."
+
+[[app]]
+name = "bot_mail"
+repo = "https://github.com/matthewdeanmartin/bot_mail.git"
+module = "bot_mail"
+trusted = true
+
+[[app]]
+name = "cli_tool_audit"
+repo = "https://github.com/matthewdeanmartin/cli_tool_audit.git"
+module = "cli_tool_audit"
+args = ["gui"]
+trusted = true
+
+[[app]]
+name = "examexam"
+repo = "https://github.com/matthewdeanmartin/examexam.git"
+module = "examexam"
+args = ["manager"]
+trusted = true
+
+[[app]]
+name = "ftplib_gui"
+repo = "https://github.com/matthewdeanmartin/ftplib_gui.git"
+module = "ftplib_gui"
+args = ["gui"]
+trusted = true
+
+[[app]]
+name = "git_mirror"
+repo = "https://github.com/matthewdeanmartin/git_mirror.git"
+module = "git_mirror"
+args = ["gui"]
+trusted = true
+
+[[app]]
+name = "gui4aws"
+repo = "https://github.com/matthewdeanmartin/gui4aws.git"
+module = "gui4aws"
+args = ["gui"]
+trusted = true
+
+[[app]]
+name = "hissbytenotation"
+repo = "https://github.com/matthewdeanmartin/hissbytenotation.git"
+module = "hissbytenotation"
+args = ["gui"]
+trusted = true
+
+[[app]]
+name = "keepachangelog-manager"
+repo = "https://github.com/matthewdeanmartin/keepachangelog-manager.git"
+module = "changelogmanager"
+args = ["gui"]
+trusted = true
+
+[[app]]
+name = "keynest"
+repo = "https://github.com/matthewdeanmartin/keynest.git"
+module = "keynest.app"
+trusted = true
+
+[[app]]
+name = "markpickle"
+repo = "https://github.com/matthewdeanmartin/markpickle.git"
+module = "markpickle"
+args = ["gui"]
+trusted = true
+
+[[app]]
+name = "matthewdeanmartin_pypi"
+repo = "https://github.com/matthewdeanmartin/matthewdeanmartin_pypi.git"
+module = "pypi_profile.gui"
+trusted = true
+folder = "pypi_profile"
+hollow = true
+note = "Loading a profile needs pydantic."
+
+[[app]]
+name = "metametameta"
+repo = "https://github.com/matthewdeanmartin/metametameta.git"
+module = "metametameta"
+args = ["gui"]
+trusted = true
+
+[[app]]
+name = "openmock"
+repo = "https://github.com/matthewdeanmartin/openmock.git"
+module = "openmock"
+args = ["gui"]
+trusted = true
+
+[[app]]
+name = "pathkeeper"
+repo = "https://github.com/matthewdeanmartin/pathkeeper.git"
+module = "pathkeeper"
+args = ["gui"]
+trusted = true
+
+[[app]]
+name = "pathlib_gui"
+repo = "https://github.com/matthewdeanmartin/pathlib_gui.git"
+module = "pathlib_gui"
+trusted = true
+
+[[app]]
+name = "pip_ui"
+repo = "https://github.com/matthewdeanmartin/pip_ui.git"
+module = "pip_ui"
+trusted = true
+
+[[app]]
+name = "pydoc_fork"
+repo = "https://github.com/matthewdeanmartin/pydoc_fork.git"
+module = "pydoc_fork"
+args = ["gui"]
+trusted = true
+
+[[app]]
+name = "safari_writer"
+repo = "https://github.com/matthewdeanmartin/safari_writer.git"
+module = "safari_view.ui_tk.tk_app"
+trusted = true
+
+[[app]]
+name = "safe_whale"
+repo = "https://github.com/matthewdeanmartin/safe_whale.git"
+module = "safe_whale"
+trusted = true
+
+[[app]]
+name = "sumsmaster"
+repo = "https://github.com/matthewdeanmartin/sumsmaster.git"
+module = "sumsmaster"
+args = ["gui"]
+trusted = true
+
+[[app]]
+name = "tkstatistics"
+repo = "https://github.com/matthewdeanmartin/tkstatistics.git"
+module = "tkstatistics"
+trusted = true
+
+[[app]]
+name = "tuochat"
+repo = "https://github.com/matthewdeanmartin/tuochat.git"
+module = "tuochat"
+args = ["gui"]
+trusted = true
+# Skips the terminal setup wizard. The host does not exist.
+env = { TUOCHAT_GITLAB_HOST = "https://gitlab.invalid", TUOCHAT_GITLAB_TOKEN = "dummy" }
+
+[[app]]
+name = "urllib_gui"
+repo = "https://github.com/matthewdeanmartin/urllib_gui.git"
+module = "urllib_gui"
+trusted = true

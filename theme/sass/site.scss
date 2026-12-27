@@ -1,0 +1,119 @@
+// Only the USWDS components this site uses. Settings: designsystem.digital.gov/documentation/settings/
+@use "uswds-core" with (
+  $theme-show-notifications: false,
+  $theme-show-compile-warnings: false,
+  $theme-font-path: "../uswds/fonts",
+  $theme-image-path: "../uswds/img",
+  $theme-font-type-sans: "public-sans",
+  $theme-font-type-serif: false,
+  $theme-font-role-heading: "sans",
+  $theme-font-role-body: "sans",
+  // Not the default blue, so nobody takes this for a government site.
+  $theme-color-primary-family: "green-cool",
+  $theme-color-primary-lightest: "green-cool-5",
+  $theme-color-primary-lighter: "green-cool-10",
+  $theme-color-primary-light: "green-cool-20",
+  $theme-color-primary: "green-cool-60v",
+  $theme-color-primary-vivid: "green-cool-50v",
+  $theme-color-primary-dark: "green-cool-70",
+  $theme-color-primary-darker: "green-cool-80",
+  $theme-link-color: "primary",
+  $theme-link-visited-color: "violet-70v",
+  $theme-link-hover-color: "primary-dark",
+  $theme-link-active-color: "primary-darker",
+  $theme-global-link-styles: true,
+  $theme-header-min-width: "desktop"
+);
+
+@forward "uswds-fonts";
+@forward "uswds-elements";
+@forward "usa-layout-grid";
+@forward "usa-skipnav";
+@forward "usa-header";
+@forward "usa-section";
+@forward "usa-prose";
+@forward "usa-intro";
+@forward "usa-breadcrumb";
+@forward "usa-sidenav";
+@forward "usa-collection";
+@forward "usa-tag";
+@forward "usa-table";
+@forward "usa-summary-box";
+@forward "usa-footer";
+@forward "usa-link";
+
+@use "uswds-core" as *;
+
+body {
+  @include u-font-family("sans");
+  overflow-x: hidden;
+  margin: 0;
+}
+
+pre {
+  @include u-bg("base-lightest");
+  @include u-border-left(0.5, "primary");
+  @include u-padding(2);
+  @include u-margin-y(2);
+  overflow-x: auto;
+}
+
+pre,
+code {
+  @include u-font("mono", "xs");
+  @include u-line-height("mono", 5);
+}
+
+.site-side {
+  @include at-media("desktop") {
+    @include u-position("sticky");
+    @include u-top(2);
+  }
+}
+
+.site-group {
+  scroll-margin-top: units(2);
+}
+
+.site-group + .site-group {
+  @include u-margin-top(6);
+}
+
+.usa-section.site-main {
+  @include u-padding-top(4);
+}
+
+.site-note {
+  @include u-margin(0);
+}
+
+.site-page {
+  @include u-measure(5);
+}
+
+.site-facts {
+  width: 100%;
+}
+
+.site-side {
+  @include u-margin-bottom(4);
+}
+
+.site-group {
+  @include u-margin-top(5);
+}
+
+// The grid gap is wider than the page margin on phones.
+.usa-footer__nav .grid-gap {
+  @include at-media-max("mobile-lg") {
+    @include u-margin-x(0);
+  }
+}
+
+.site-shot {
+  @include u-border(1px, "base-lighter");
+  @include u-margin-top(2);
+  display: block;
+  height: auto;
+  max-width: 100%;
+}

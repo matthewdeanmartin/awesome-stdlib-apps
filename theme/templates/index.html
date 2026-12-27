@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}Python desktop apps that need nothing but Python{% endblock %}
+{% block content %}
+<div class="grid-row grid-gap">
+  <div class="desktop:grid-col-3">
+    <nav class="site-side" aria-label="Kinds of app">
+      <ul class="usa-sidenav">
+        {% for category, apps in categories|sort %}
+        <li class="usa-sidenav__item"><a href="#{{ category.slug }}">{{ category }} ({{ apps|length }})</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+  </div>
+  <div class="desktop:grid-col-9">
+    <div class="usa-prose">
+      <h1>Python desktop apps that need nothing but Python</h1>
+      <p class="usa-intro">Clone one and run it. No pip, no installer and no administrator rights: these {{ articles|length }} apps use only the standard library and tkinter.</p>
+      <p>They are for computers where you have Python but can’t install software. <a href="{{ SITEURL }}/run/">See how to run one</a>, even without git.</p>
+    </div>
+    {% for category, apps in categories|sort %}
+    <section class="site-group" id="{{ category.slug }}" aria-labelledby="{{ category.slug }}-title">
+      <h2 id="{{ category.slug }}-title"><a class="usa-link" href="{{ SITEURL }}/{{ category.url }}">{{ category }}</a></h2>
+      {% set level = "h3" %}{% include "collection.html" %}
+    </section>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

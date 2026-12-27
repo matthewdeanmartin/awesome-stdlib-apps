@@ -1,0 +1,12 @@
+{
+  "name": "awesome-stdlib-apps-site",
+  "private": true,
+  "description": "Builds the USWDS styles for the site",
+  "scripts": {
+    "css": "sass --no-source-map --style=compressed --quiet-deps --load-path=node_modules/@uswds/uswds/packages theme/sass/site.scss theme/static/css/site.css"
+  },
+  "devDependencies": {
+    "@uswds/uswds": "3.14.0",
+    "sass": "^1.77.0"
+  }
+}

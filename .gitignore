@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Site
+node_modules/
+output/
+theme/static/css/
+theme/static/uswds/
+theme/static/screenshots/

@@ -1,0 +1,1383 @@
+[
+  {
+    "name": "bash2gitlab",
+    "repo": "https://github.com/matthewdeanmartin/bash2gitlab",
+    "clone_url": "https://github.com/matthewdeanmartin/bash2gitlab.git",
+    "folder": "",
+    "command": "python -m bash2yaml.gui",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "2f2e23c",
+    "requires_python": ">=3.11",
+    "dependencies": [
+      "ruamel.yaml>=0.18.14",
+      "jsonschema>=4.23.0",
+      "importlib_resources>=6.4.5",
+      "toml>=0.10.2",
+      "rtoml>=0.13.0; python_version == '3.14'",
+      "rtoml>=0.14.0; python_version >= '3.15'",
+      "rtoml>=0.5.0; python_version < '3.14'",
+      "urllib3>=2.0.0",
+      "certifi>=2025.8.3",
+      "pluggy>=1.0.0",
+      "python-gitlab>=1.0.0"
+    ],
+    "extras": [
+      "all"
+    ],
+    "status": "fails",
+    "note": "",
+    "run": {
+      "opened": false,
+      "title": "",
+      "widgets": 0,
+      "missing": [
+        "rtoml",
+        "ruamel"
+      ],
+      "errors": [
+        "ModuleNotFoundError: No module named 'ruamel'"
+      ],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "certifi": "bash2yaml/commands/upgrade_pinned_templates.py:11",
+      "gitlab": "bash2yaml/__main__.py:60",
+      "jsonschema": "bash2yaml/utils/validate_pipeline.py:14",
+      "packaging": "bash2yaml/commands/upgrade_pinned_templates.py:14",
+      "pluggy": "bash2yaml/builtin_plugins.py:9",
+      "rich": "bash2yaml/commands/init_project.py:11",
+      "ruamel": "bash2yaml/commands/best_effort_runner.py:17",
+      "textual": "bash2yaml/tui.py:25",
+      "tomlkit": "bash2yaml/commands/init_project.py:10",
+      "urllib3": "bash2yaml/__main__.py:53",
+      "watchdog": "bash2yaml/watch_files.py:24"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "bash2yaml",
+    "repo": "https://github.com/matthewdeanmartin/bash2yaml",
+    "clone_url": "https://github.com/matthewdeanmartin/bash2yaml.git",
+    "folder": "",
+    "command": "python -m bash2yaml.gui",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "735e39d",
+    "requires_python": ">=3.11",
+    "dependencies": [
+      "ruamel.yaml>=0.18.14",
+      "jsonschema>=4.23.0",
+      "importlib_resources>=6.4.5",
+      "toml>=0.10.2",
+      "do_i_need_to_upgrade>=0.1.0",
+      "urllib3>=2.0.0",
+      "certifi>=2025.8.3",
+      "python-gitlab>=1.0.0"
+    ],
+    "extras": [
+      "all",
+      "bitrab",
+      "fast",
+      "pure-python-features"
+    ],
+    "status": "fails",
+    "note": "",
+    "run": {
+      "opened": false,
+      "title": "",
+      "widgets": 0,
+      "missing": [
+        "rtoml",
+        "ruamel"
+      ],
+      "errors": [
+        "ModuleNotFoundError: No module named 'ruamel'"
+      ],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "certifi": "bash2yaml/commands/upgrade_pinned_templates.py:12",
+      "gitlab": "bash2yaml/__main__.py:65",
+      "jsonschema": "bash2yaml/utils/validate_pipeline.py:14",
+      "packaging": "bash2yaml/commands/upgrade_pinned_templates.py:15",
+      "rich": "bash2yaml/commands/init_project.py:11",
+      "ruamel": "bash2yaml/commands/compile_all.py:16",
+      "textual": "bash2yaml/tui.py:29",
+      "tomlkit": "bash2yaml/commands/init_project.py:10",
+      "urllib3": "bash2yaml/__main__.py:58",
+      "watchdog": "bash2yaml/watch_files.py:24"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "bluesky-finder",
+    "repo": "https://github.com/matthewdeanmartin/bluesky-finder",
+    "clone_url": "https://github.com/matthewdeanmartin/bluesky-finder.git",
+    "folder": "",
+    "command": "python -m bluesky_finder.gui",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "9021de4",
+    "requires_python": ">=3.14",
+    "dependencies": [
+      "atproto>=0.0.0",
+      "pydantic>=2.5.0",
+      "pydantic-settings>=2.1.0",
+      "openai>=1.0.0",
+      "typer>=0.9.0",
+      "rich>=13.7.0",
+      "pyyaml>=6.0.0",
+      "sqlalchemy>=2.0.0",
+      "requests-cache>=1.0.0",
+      "jinja2",
+      "python-dotenv>=1.0.0"
+    ],
+    "extras": [],
+    "status": "hollow",
+    "note": "The pipeline needs atproto, pydantic, sqlalchemy and openai.",
+    "run": {
+      "opened": true,
+      "title": "Bluesky Finder",
+      "widgets": 47,
+      "missing": [
+        "dotenv",
+        "sqlalchemy"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "atproto": "bluesky_finder/at_client.py:4",
+      "atproto_client": "bluesky_finder/at_client.py:5",
+      "dotenv": "bluesky_finder/config.py:4",
+      "jinja2": "bluesky_finder/pipeline.py:5",
+      "openai": "bluesky_finder/llm.py:4",
+      "pydantic": "bluesky_finder/config.py:5",
+      "pydantic_settings": "bluesky_finder/config.py:6",
+      "sqlalchemy": "bluesky_finder/database.py:2"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "bot_mail",
+    "repo": "https://github.com/matthewdeanmartin/bot_mail",
+    "clone_url": "https://github.com/matthewdeanmartin/bot_mail.git",
+    "folder": "",
+    "command": "python -m bot_mail",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "5950bfa",
+    "requires_python": ">=3.13",
+    "dependencies": [
+      "aiosmtpd>=1.4.6",
+      "httpx2>=2.0,<3"
+    ],
+    "extras": [],
+    "status": "fails",
+    "note": "",
+    "run": {
+      "opened": false,
+      "title": "",
+      "widgets": 0,
+      "missing": [
+        "httpx2"
+      ],
+      "errors": [
+        "ModuleNotFoundError: No module named 'httpx2'"
+      ],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "aiosmtpd": "bot_mail/mail/smtp_server.py:16",
+      "httpx2": "bot_mail/llm/ollama.py:10"
+    },
+    "readme": {
+      "from_clone": "needs PyPI",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "cli_tool_audit",
+    "repo": "https://github.com/matthewdeanmartin/cli_tool_audit",
+    "clone_url": "https://github.com/matthewdeanmartin/cli_tool_audit.git",
+    "folder": "",
+    "command": "python -m cli_tool_audit gui",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "895bcb5",
+    "requires_python": ">=3.11",
+    "dependencies": [
+      "whichcraft>=0.6.1",
+      "semver>=3.0.2",
+      "packaging>=23.2",
+      "prettytable>=3.9.0",
+      "colorama>=0.4.6",
+      "colorlog>=6.8.0",
+      "tqdm>=4.66.1",
+      "toml>=0.10.2",
+      "tomlkit>=0.12.3"
+    ],
+    "extras": [],
+    "status": "fails",
+    "note": "",
+    "run": {
+      "opened": false,
+      "title": "",
+      "widgets": 0,
+      "missing": [
+        "whichcraft"
+      ],
+      "errors": [
+        "ModuleNotFoundError: No module named 'whichcraft'"
+      ],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "colorama": "cli_tool_audit/views.py:14",
+      "packaging": "cli_tool_audit/audit_manager.py:16",
+      "prettytable": "cli_tool_audit/views.py:15",
+      "semver": "cli_tool_audit/audit_manager.py:18",
+      "toml": "cli_tool_audit/config_manager.py:6",
+      "tomlkit": "cli_tool_audit/config_manager.py:7",
+      "tqdm": "cli_tool_audit/view_npm_stress_test.py:14",
+      "whichcraft": "cli_tool_audit/audit_manager.py:19"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "examexam",
+    "repo": "https://github.com/matthewdeanmartin/examexam",
+    "clone_url": "https://github.com/matthewdeanmartin/examexam.git",
+    "folder": "",
+    "command": "python -m examexam manager",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "",
+    "in_python": false,
+    "commit": "c044a39",
+    "requires_python": ">=3.11",
+    "dependencies": [
+      "Jinja2",
+      "rtoml>=0.1.0; python_version < '3.15'",
+      "rtoml>=0.14.0; python_version >= '3.15'",
+      "tomli-w>=1.2.0; python_version >= '3.15'",
+      "scipy",
+      "argcomplete",
+      "packaging",
+      "do_i_need_to_upgrade>=0.1.0",
+      "markdown",
+      "anthropic>=0.19.2",
+      "google-generativeai>=0.8.4",
+      "openai>=1.0.0",
+      "retry>=0.9.2",
+      "colorlog>=6.8.2",
+      "rich>=13.0.0",
+      "python-dotenv>=1.0.1"
+    ],
+    "extras": [
+      "web"
+    ],
+    "status": "fails",
+    "note": "",
+    "run": {
+      "opened": false,
+      "title": "",
+      "widgets": 0,
+      "missing": [
+        "argcomplete"
+      ],
+      "errors": [
+        "ModuleNotFoundError: No module named 'argcomplete'"
+      ],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "anthropic": "examexam/apis/third_party_apis.py:9",
+      "argcomplete": "examexam/__main__.py:10",
+      "certifi": "examexam/utils/urllib3_helper.py:6",
+      "dotenv": "examexam/__main__.py:11",
+      "fastapi": "examexam/frontends/web_ui.py:16",
+      "google": "examexam/apis/third_party_apis.py:10",
+      "jinja2": "examexam/generate_pretty_study_plan.py:56",
+      "markdown": "examexam/convert_to_pretty.py:5",
+      "markupsafe": "examexam/frontends/web_ui.py:21",
+      "openai": "examexam/apis/third_party_apis.py:11",
+      "retry": "examexam/apis/third_party_apis.py:13",
+      "rich": "examexam/frontends/rich_ui.py:13",
+      "scipy": "examexam/take_exam.py:44",
+      "tomli_w": "examexam/utils/toml_compat.py:23",
+      "urllib3": "examexam/utils/urllib3_helper.py:8"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "ftplib_gui",
+    "repo": "https://github.com/matthewdeanmartin/ftplib_gui",
+    "clone_url": "https://github.com/matthewdeanmartin/ftplib_gui.git",
+    "folder": "",
+    "command": "python -m ftplib_gui gui",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "e325496",
+    "requires_python": ">=3.10",
+    "dependencies": [],
+    "extras": [
+      "all",
+      "keyring",
+      "pyftpdlib",
+      "python-ftp-server"
+    ],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "ftplib-gui",
+      "widgets": 68,
+      "missing": [
+        "do_i_need_to_upgrade",
+        "pyftpdlib"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "git_mirror",
+    "repo": "https://github.com/matthewdeanmartin/git_mirror",
+    "clone_url": "https://github.com/matthewdeanmartin/git_mirror.git",
+    "folder": "",
+    "command": "python -m git_mirror gui",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "cc8c6c6",
+    "requires_python": ">=3.11",
+    "dependencies": [
+      "python-dotenv>=1.0.1,<2",
+      "keyring>=24,<26",
+      "toml>=0.10.2,<1",
+      "tomlkit>=0.12.3,<1",
+      "rich>=14.2.0",
+      "inquirer>=3.2.3,<4",
+      "textual>=8",
+      "colorlog>=6.8.0,<7",
+      "PyGithub>=2.2.0",
+      "GitPython>=3.1.42",
+      "httpx2>=2.0,<3",
+      "requests-cache>=1.2.0,<2",
+      "cli-tool-audit>=3.0.1"
+    ],
+    "extras": [],
+    "status": "fails",
+    "note": "",
+    "run": {
+      "opened": false,
+      "title": "",
+      "widgets": 0,
+      "missing": [
+        "git"
+      ],
+      "errors": [
+        "ModuleNotFoundError: No module named 'git'"
+      ],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "cli_tool_audit": "git_mirror/utils/check_cli_deps.py:1",
+      "dotenv": "git_mirror/pat_init.py:10",
+      "git": "git_mirror/core.py:18",
+      "github": "git_mirror/manage_github.py:16",
+      "httpx2": "git_mirror/manage_github.py:20",
+      "inquirer": "git_mirror/manage_config.py:14",
+      "packaging": "git_mirror/utils/version_check.py:2",
+      "platformdirs": "git_mirror/utils/file_system.py:3",
+      "rich": "git_mirror/custom_types.py:11",
+      "textual": "git_mirror/tui/app.py:16",
+      "toml": "git_mirror/manage_config.py:15",
+      "tomlkit": "git_mirror/manage_config.py:16"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "gui4aws",
+    "repo": "https://github.com/matthewdeanmartin/gui4aws",
+    "clone_url": "https://github.com/matthewdeanmartin/gui4aws.git",
+    "folder": "",
+    "command": "python -m gui4aws gui",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "3ece7f4",
+    "requires_python": ">=3.11",
+    "dependencies": [
+      "boto3>=1.35.0",
+      "do_i_need_to_upgrade>=0.0.1",
+      "keyring>=25.0.0",
+      "tomli>=2.4.1 ; python_full_version < '3.11'"
+    ],
+    "extras": [
+      "all",
+      "mysql",
+      "postgresql",
+      "sql"
+    ],
+    "status": "fails",
+    "note": "",
+    "run": {
+      "opened": false,
+      "title": "",
+      "widgets": 0,
+      "missing": [
+        "boto3"
+      ],
+      "errors": [
+        "ModuleNotFoundError: No module named 'boto3'"
+      ],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "boto3": "gui4aws/cli.py:12",
+      "botocore": "gui4aws/cli.py:13",
+      "do_i_need_to_upgrade": "gui4aws/upgrade_integration.py:9"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": [
+        "all",
+        "mysql",
+        "postgresql",
+        "sql"
+      ]
+    }
+  },
+  {
+    "name": "hissbytenotation",
+    "repo": "https://github.com/matthewdeanmartin/hissbytenotation",
+    "clone_url": "https://github.com/matthewdeanmartin/hissbytenotation.git",
+    "folder": "",
+    "command": "python -m hissbytenotation gui",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "16fa4d6",
+    "requires_python": ">=3.11",
+    "dependencies": [
+      "cerberus>=1.3.8"
+    ],
+    "extras": [
+      "all",
+      "diff",
+      "fmt",
+      "glom",
+      "validate"
+    ],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "HBN Explorer",
+      "widgets": 34,
+      "missing": [
+        "glom",
+        "black"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "idle",
+    "repo": "https://github.com/python/cpython/tree/main/Lib/idlelib",
+    "clone_url": "https://github.com/python/cpython/tree/main/Lib/idlelib",
+    "folder": "",
+    "command": "python -m idlelib",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "PSF-2.0",
+    "in_python": true,
+    "commit": "",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "idle",
+      "widgets": 19,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": null
+  },
+  {
+    "name": "keepachangelog-manager",
+    "repo": "https://github.com/matthewdeanmartin/keepachangelog-manager",
+    "clone_url": "https://github.com/matthewdeanmartin/keepachangelog-manager.git",
+    "folder": "",
+    "command": "python -m changelogmanager gui",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "Apache-2.0",
+    "in_python": false,
+    "commit": "65be8d2",
+    "requires_python": ">=3.11",
+    "dependencies": [
+      "jsonschema>=4.25.1,<5",
+      "packaging>=24.0",
+      "semantic_version>=2.10.0,<3",
+      "urllib3>=2.7.0",
+      "inquirer>=3.4.0",
+      "keyring>=25.0,<27",
+      "tomlkit>=0.13.2,<1"
+    ],
+    "extras": [
+      "all",
+      "fast",
+      "format",
+      "stdlib"
+    ],
+    "status": "fails",
+    "note": "",
+    "run": {
+      "opened": false,
+      "title": "",
+      "widgets": 0,
+      "missing": [
+        "re2",
+        "tomlkit"
+      ],
+      "errors": [
+        "ModuleNotFoundError: No module named 'tomlkit'"
+      ],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "jsonschema": "changelogmanager/schema_validation.py:18",
+      "packaging": "changelogmanager/lockfile.py:16",
+      "semantic_version": "changelogmanager/versioning.py:16",
+      "tomlkit": "changelogmanager/config.py:15"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": [
+        "all",
+        "fast",
+        "format",
+        "stdlib"
+      ]
+    }
+  },
+  {
+    "name": "keynest",
+    "repo": "https://github.com/matthewdeanmartin/keynest",
+    "clone_url": "https://github.com/matthewdeanmartin/keynest.git",
+    "folder": "",
+    "command": "python -m keynest.app",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "7e61ff5",
+    "requires_python": ">=3.11",
+    "dependencies": [
+      "keyring>=24.0.0",
+      "boto3>=1.34.0",
+      "do_i_need_to_upgrade>=0.0.1"
+    ],
+    "extras": [],
+    "status": "fails",
+    "note": "",
+    "run": {
+      "opened": false,
+      "title": "",
+      "widgets": 0,
+      "missing": [
+        "do_i_need_to_upgrade"
+      ],
+      "errors": [
+        "ModuleNotFoundError: No module named 'do_i_need_to_upgrade'"
+      ],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "do_i_need_to_upgrade": "keynest/upgrade_integration.py:9",
+      "keyring": "keynest/backends/os_keyring.py:24"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "markpickle",
+    "repo": "https://github.com/matthewdeanmartin/markpickle",
+    "clone_url": "https://github.com/matthewdeanmartin/markpickle.git",
+    "folder": "",
+    "command": "python -m markpickle gui",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "a42117a",
+    "requires_python": ">=3.11",
+    "dependencies": [
+      "mistune>=3.3.0"
+    ],
+    "extras": [
+      "all",
+      "format",
+      "images",
+      "tables"
+    ],
+    "status": "fails",
+    "note": "",
+    "run": {
+      "opened": false,
+      "title": "",
+      "widgets": 0,
+      "missing": [
+        "mistune"
+      ],
+      "errors": [
+        "ModuleNotFoundError: No module named 'mistune'"
+      ],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "mistune": "markpickle/_mistune_compat.py:34"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": [
+        "format",
+        "images",
+        "tables"
+      ]
+    }
+  },
+  {
+    "name": "matthewdeanmartin_pypi",
+    "repo": "https://github.com/matthewdeanmartin/matthewdeanmartin_pypi",
+    "clone_url": "https://github.com/matthewdeanmartin/matthewdeanmartin_pypi.git",
+    "folder": "pypi_profile",
+    "command": "python -m pypi_profile.gui",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "Apache-2.0",
+    "in_python": false,
+    "commit": "63ddae5",
+    "requires_python": ">=3.11",
+    "dependencies": [
+      "pluggy>=1.5.0",
+      "fastapi>=0.115.0",
+      "uvicorn>=0.30.0",
+      "jinja2>=3.1.0",
+      "pydantic>=2.0.0",
+      "prompt-toolkit>=3.0.0",
+      "keyring>=25.7.0",
+      "py-minisign>=0.13.2",
+      "schema-resume-validator>=1.1.0",
+      "starlette>=0.37.2",
+      "cryptography>=41.0.0"
+    ],
+    "extras": [
+      "all",
+      "build",
+      "fast",
+      "fetch",
+      "sign"
+    ],
+    "status": "hollow",
+    "note": "Loading a profile needs pydantic.",
+    "run": {
+      "opened": true,
+      "title": "pypi-profile GUI",
+      "widgets": 75,
+      "missing": [
+        "keyring",
+        "rtoml",
+        "pydantic"
+      ],
+      "errors": [
+        "ModuleNotFoundError: No module named 'pydantic'"
+      ],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "fastapi": "pypi_profile/server.py:10",
+      "jinja2": "pypi_profile/server.py:9",
+      "keyring": "pypi_profile/signing.py:14",
+      "minisign": "pypi_profile/key_management.py:11",
+      "pluggy": "pypi_profile/plugin_manager.py:7",
+      "prompt_toolkit": "pypi_profile/wizard.py:11",
+      "pydantic": "pypi_profile/models.py:7",
+      "schema_resume": "pypi_profile/importers.py:13"
+    },
+    "readme": {
+      "from_clone": "needs PyPI",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "metametameta",
+    "repo": "https://github.com/matthewdeanmartin/metametameta",
+    "clone_url": "https://github.com/matthewdeanmartin/metametameta.git",
+    "folder": "",
+    "command": "python -m metametameta gui",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "fb8b794",
+    "requires_python": ">=3.11",
+    "dependencies": [
+      "rich_argparse>=1.7.1",
+      "colorlog>=6.9.0",
+      "totalhelp>=0.1.1"
+    ],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "metametameta",
+      "widgets": 24,
+      "missing": [
+        "totalhelp",
+        "rich_argparse"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "openmock",
+    "repo": "https://github.com/matthewdeanmartin/openmock",
+    "clone_url": "https://github.com/matthewdeanmartin/openmock.git",
+    "folder": "",
+    "command": "python -m openmock gui",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "e413285",
+    "requires_python": ">=3.11",
+    "dependencies": [
+      "opensearch-py",
+      "python-dateutil>=2.8.2",
+      "aiohttp>=3.9,<4",
+      "python-ranges==0.2.1"
+    ],
+    "extras": [
+      "all",
+      "rest",
+      "web"
+    ],
+    "status": "fails",
+    "note": "",
+    "run": {
+      "opened": false,
+      "title": "",
+      "widgets": 0,
+      "missing": [
+        "opensearchpy"
+      ],
+      "errors": [
+        "ModuleNotFoundError: No module named 'opensearchpy'"
+      ],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "dateutil": "openmock/fake_opensearch.py:12",
+      "fastapi": "openmock/rest_bridge.py:4",
+      "opensearchpy": "openmock/__init__.py:9",
+      "ranges": "openmock/fake_opensearch.py:13",
+      "uvicorn": "openmock/rest_bridge.py:3"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": [
+        "all"
+      ]
+    }
+  },
+  {
+    "name": "pathkeeper",
+    "repo": "https://github.com/matthewdeanmartin/pathkeeper",
+    "clone_url": "https://github.com/matthewdeanmartin/pathkeeper.git",
+    "folder": "",
+    "command": "python -m pathkeeper gui",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "704835f",
+    "requires_python": ">=3.12",
+    "dependencies": [
+      "pytable-formatter>=0.1.1",
+      "argcomplete>=3.3.0",
+      "rich-argparse>=1.5.0",
+      "totalhelp>=0.1.0"
+    ],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "pathkeeper 0.1.4",
+      "widgets": 27,
+      "missing": [
+        "rich_argparse",
+        "argcomplete"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "pathlib_gui",
+    "repo": "https://github.com/matthewdeanmartin/pathlib_gui",
+    "clone_url": "https://github.com/matthewdeanmartin/pathlib_gui.git",
+    "folder": "",
+    "command": "python -m pathlib_gui",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "640de25",
+    "requires_python": ">=3.10",
+    "dependencies": [],
+    "extras": [
+      "trash",
+      "xml"
+    ],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "pathlib_gui — Python Filesystem Workbench",
+      "widgets": 247,
+      "missing": [
+        "send2trash"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "defusedxml": "pathlib_gui/inspectors/xml_inspector.py:10"
+    },
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "pip_ui",
+    "repo": "https://github.com/matthewdeanmartin/pip_ui",
+    "clone_url": "https://github.com/matthewdeanmartin/pip_ui.git",
+    "folder": "",
+    "command": "python -m pip_ui",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "9ef666e",
+    "requires_python": ">=3.11",
+    "dependencies": [],
+    "extras": [
+      "all",
+      "all-tools",
+      "build",
+      "deptry",
+      "devpi",
+      "flit",
+      "hatch",
+      "pip-audit",
+      "pipenv",
+      "pipx",
+      "poetry",
+      "pypiserver",
+      "twine",
+      "uv",
+      "virtualenv"
+    ],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "pip-ui v0.3.0 - Python Package Installer GUI",
+      "widgets": 130,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "pydoc_fork",
+    "repo": "https://github.com/matthewdeanmartin/pydoc_fork",
+    "clone_url": "https://github.com/matthewdeanmartin/pydoc_fork.git",
+    "folder": "",
+    "command": "python -m pydoc_fork gui",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "94c6e64",
+    "requires_python": ">=3.11",
+    "dependencies": [
+      "docopt-ng>=0.9.0,<1",
+      "jinja2>=3.1.6,<4",
+      "markdown>=3.8.1,<4",
+      "docutils>=0.23.1,<1",
+      "typing_extensions"
+    ],
+    "extras": [],
+    "status": "fails",
+    "note": "",
+    "run": {
+      "opened": false,
+      "title": "",
+      "widgets": 0,
+      "missing": [
+        "typing_extensions"
+      ],
+      "errors": [
+        "ModuleNotFoundError: No module named 'typing_extensions'"
+      ],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "docopt": "pydoc_fork/__main__.py:32",
+      "docutils": "pydoc_fork/reporter/rst_support.py:8",
+      "jinja2": "pydoc_fork/reporter/jinja_code.py:5",
+      "markdown": "pydoc_fork/reporter/formatter_html.py:12",
+      "typing_extensions": "pydoc_fork/inspector/custom_types.py:7"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "safari_writer",
+    "repo": "https://github.com/matthewdeanmartin/safari_writer",
+    "clone_url": "https://github.com/matthewdeanmartin/safari_writer.git",
+    "folder": "",
+    "command": "python -m safari_view.ui_tk.tk_app",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "fd80456",
+    "requires_python": ">=3.15",
+    "dependencies": [
+      "textual>=8.2",
+      "pyenchant>=3.2.0",
+      "pygments>=2.17.0",
+      "mastodon-py>=2.1.4",
+      "python-dotenv>=1.0",
+      "send2trash>=2.1.0",
+      "httpx2>=2.13.1,<3",
+      "dbf>=0.99.11",
+      "gitpython>=3.1.0",
+      "Pillow>=12.0.0",
+      "reportlab>=4.4.10"
+    ],
+    "extras": [],
+    "status": "fails",
+    "note": "",
+    "run": {
+      "opened": false,
+      "title": "",
+      "widgets": 0,
+      "missing": [
+        "PIL"
+      ],
+      "errors": [
+        "ModuleNotFoundError: No module named 'PIL'"
+      ],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {
+      "PIL": "safari_view/render/effects.py:7",
+      "rich": "safari_view/ui_terminal/widgets.py:10",
+      "textual": "safari_view/ui_terminal/textual_app.py:12"
+    },
+    "readme": {
+      "from_clone": "none",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "safe_whale",
+    "repo": "https://github.com/matthewdeanmartin/safe_whale",
+    "clone_url": "https://github.com/matthewdeanmartin/safe_whale.git",
+    "folder": "",
+    "command": "python -m safe_whale",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "357f186",
+    "requires_python": ">=3.11",
+    "dependencies": [
+      "platformdirs>=4.0"
+    ],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "safe-whale 0.1.0",
+      "widgets": 133,
+      "missing": [
+        "platformdirs"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "sumsmaster",
+    "repo": "https://github.com/matthewdeanmartin/sumsmaster",
+    "clone_url": "https://github.com/matthewdeanmartin/sumsmaster.git",
+    "folder": "",
+    "command": "python -m sumsmaster gui",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "022f249",
+    "requires_python": ">=3.10",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Sumsmaster 0.1.0 — free edition",
+      "widgets": 49,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "tkstatistics",
+    "repo": "https://github.com/matthewdeanmartin/tkstatistics",
+    "clone_url": "https://github.com/matthewdeanmartin/tkstatistics.git",
+    "folder": "",
+    "command": "python -m tkstatistics",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "81c3072",
+    "requires_python": ">=3.11",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "tkstatistics - tmphzww6say.statproj",
+      "widgets": 32,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  },
+  {
+    "name": "tuochat",
+    "repo": "https://github.com/matthewdeanmartin/tuochat",
+    "clone_url": "https://github.com/matthewdeanmartin/tuochat.git",
+    "folder": "",
+    "command": "python -m tuochat gui",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "8a4b5ed",
+    "requires_python": ">=3.11",
+    "dependencies": [
+      "keyring"
+    ],
+    "extras": [
+      "all",
+      "antitamper",
+      "code-interpreters",
+      "fast",
+      "gitlab",
+      "jira",
+      "js-dukpy",
+      "js-miniracer",
+      "lua",
+      "openrouter",
+      "prompt-toolkit",
+      "selfcheck",
+      "weak-sandbox",
+      "web"
+    ],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Tuochat",
+      "widgets": 252,
+      "missing": [
+        "rtoml",
+        "keyring",
+        "py_mini_racer",
+        "dukpy",
+        "lupa",
+        "bagit"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": [
+        "all",
+        "antitamper",
+        "code-interpreters",
+        "fast",
+        "gitlab",
+        "jira",
+        "js-dukpy",
+        "js-miniracer",
+        "lua",
+        "prompt-toolkit",
+        "selfcheck",
+        "weak-sandbox"
+      ]
+    }
+  },
+  {
+    "name": "turtledemo",
+    "repo": "https://github.com/python/cpython/tree/main/Lib/turtledemo",
+    "clone_url": "https://github.com/python/cpython/tree/main/Lib/turtledemo",
+    "folder": "",
+    "command": "python -m turtledemo",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "PSF-2.0",
+    "in_python": true,
+    "commit": "",
+    "requires_python": "",
+    "dependencies": [],
+    "extras": [],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "Python turtle-graphics examples",
+      "widgets": 22,
+      "missing": [],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": null
+  },
+  {
+    "name": "urllib_gui",
+    "repo": "https://github.com/matthewdeanmartin/urllib_gui",
+    "clone_url": "https://github.com/matthewdeanmartin/urllib_gui.git",
+    "folder": "",
+    "command": "python -m urllib_gui",
+    "checked": "2026-12-27",
+    "python": "3.14.11",
+    "platform": "Linux",
+    "license": "MIT",
+    "in_python": false,
+    "commit": "019070b",
+    "requires_python": ">=3.12",
+    "dependencies": [],
+    "extras": [
+      "all"
+    ],
+    "status": "opens",
+    "note": "",
+    "run": {
+      "opened": true,
+      "title": "urllib_gui",
+      "widgets": 116,
+      "missing": [
+        "do_i_need_to_upgrade",
+        "html2text",
+        "bs4",
+        "markdownify",
+        "inscriptis"
+      ],
+      "errors": [],
+      "dialogs": [],
+      "python": "3.14.11",
+      "platform": "Linux"
+    },
+    "unguarded_imports": {},
+    "readme": {
+      "from_clone": "yes",
+      "extras_undocumented": []
+    }
+  }
+]

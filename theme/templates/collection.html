@@ -1,0 +1,15 @@
+<ul class="usa-collection">
+  {% for app in apps|sort(attribute="title") %}
+  {% set fact = FACTS[app.app] %}
+  <li class="usa-collection__item">
+    <div class="usa-collection__body">
+      <{{ level }} class="usa-collection__heading"><a class="usa-link" href="{{ SITEURL }}/{{ app.url }}">{{ app.title }}</a></{{ level }}>
+      <p class="usa-collection__description">{{ app.description }}</p>
+      <ul class="usa-collection__meta" aria-label="More information">
+        <li class="usa-collection__meta-item">Python {{ fact.requires_python|python_version }}</li>
+        <li class="usa-collection__meta-item">Opened with no packages on <time datetime="{{ fact.checked }}">{{ fact.checked|long_date }}</time></li>
+      </ul>
+    </div>
+  </li>
+  {% endfor %}
+</ul>

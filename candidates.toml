@@ -1,0 +1,34 @@
+# Settings for "make find-apps", which looks for other people's apps on GitHub.
+
+# GitHub repository searches. "language:python" and the filters below are added to each.
+searches = [
+    "topic:tkinter-application",
+    "topic:tkinter-gui",
+    "topic:tkinter topic:zero-dependency",
+    "tkinter \"zero dependencies\"",
+    "tkinter \"zero-dependency\"",
+    "tkinter \"no dependencies\"",
+    "tkinter \"standard library\"",
+    "tkinter stdlib",
+    "tkinter \"pure python\"",
+    "tkinter \"single file\"",
+    "tkinter sqlite desktop",
+]
+pushed_after = "2024-01-01"
+max_megabytes = 20
+min_lines = 300  # shorter ones are mostly tutorials
+
+# Always look at these, whatever the searches return.
+also = [
+    "JonDuplain16/TkBuilder",
+    "remy1777/TkinterCalculator-main",
+]
+
+# Never list these. Say why.
+[skip]
+"VertiLaxCoder/NetBreaker" = "attack toolkit"
+"haseemajaz/MailForge-Pro" = "bulk email"
+"haseemajaz/EmailVerifier-Pro" = "bulk email"
+"tingchanming/delta-force-harmonica-tool" = "game automation"
+"Mazon0721/apex-aim-trainer" = "game overlay"
+"DieForGlory/deadlock_lobby_fix" = "changes firewall rules for a game"

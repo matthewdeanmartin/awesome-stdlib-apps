@@ -1,0 +1,13 @@
+[project]
+name = "awesome-stdlib-apps"
+version = "0.1.0"
+description = "A directory of Python desktop apps that need only the standard library"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "markdown>=3.10.2",
+    "pelican>=4.12.0",
+]
+
+[tool.uv]
+package = false

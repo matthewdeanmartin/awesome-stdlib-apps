@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% set fact = FACTS[article.app] %}
+{% block title %}{{ article.title }}: {{ article.tagline }}{% endblock %}
+{% block description %}{{ article.description }}{% endblock %}
+{% block path %}{{ article.url }}{% endblock %}
+{% block head %}
+<script type="application/ld+json">{{ {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": article.title,
+  "description": article.description,
+  "applicationCategory": article.schema,
+  "operatingSystem": "Windows, macOS, Linux",
+  "softwareRequirements": "Python " ~ (fact.requires_python|python_version) ~ " with tkinter",
+  "license": fact.license,
+  "url": SITEURL ~ "/" ~ article.url,
+  "downloadUrl": fact.repo,
+  "screenshot": SITEURL ~ "/theme/screenshots/" ~ article.app ~ ".png",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+}|tojson }}</script>
+{% endblock %}
+{% block content %}
+{% set crumbs = [("All apps", ""), (article.category, article.category.url)] %}{% set here = article.title %}{% include "crumbs.html" %}
+<div class="grid-row desktop:grid-gap-6">
+  <div class="desktop:grid-col-8 usa-prose">
+    <h1>{{ article.title }}</h1>
+    <p class="usa-intro">{{ article.description }}</p>
+    <h2>Run it</h2>
+<pre tabindex="0"><code>{{ fact|run_lines(article.setup) }}</code></pre>
+    {% if fact.in_python %}<p>There is nothing to download. It comes with Python.</p>
+    {% else %}<p>No git? <a href="{{ SITEURL }}/run/#without-git">Download the ZIP instead</a>.</p>{% endif %}
+    {% if article.app in SCREENSHOTS %}{% set size = SCREENSHOTS[article.app] %}
+    <img class="site-shot" src="{{ SITEURL }}/theme/screenshots/{{ article.app }}.png" width="{{ size[0] }}" height="{{ size[1] }}" alt="The {{ article.title }} window just after it opens, on Linux.">
+    {% endif %}
+    {{ article.content }}
+  </div>
+  <div class="desktop:grid-col-4">
+    <table class="usa-table usa-table--borderless site-facts">
+      <caption>Facts</caption>
+      <tbody>
+        <tr><th scope="row">Python</th><td>{{ fact.requires_python|python_version }}</td></tr>
+        <tr><th scope="row">Packages needed</th><td>None</td></tr>
+        <tr><th scope="row">License</th><td>{{ fact.license }}</td></tr>
+        <tr><th scope="row">Last checked</th><td><time datetime="{{ fact.checked }}">{{ fact.checked|long_date }}</time>{% if fact.commit %}, commit <code>{{ fact.commit }}</code>{% endif %}</td></tr>
+        <tr><th scope="row">Checked with</th><td>Python {{ fact.python }} on {{ fact.platform }}</td></tr>
+      </tbody>
+    </table>
+    <ul class="usa-list usa-list--unstyled">
+      <li><a class="usa-link" href="{{ fact.repo }}">Source code</a></li>
+      <li><a class="usa-link" href="{{ article.docs }}">Documentation</a></li>
+      <li><a class="usa-link" href="{{ SITEURL }}/checks/">What the check covers</a></li>
+    </ul>
+  </div>
+</div>
+{% endblock %}

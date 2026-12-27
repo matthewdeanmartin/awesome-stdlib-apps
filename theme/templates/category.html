@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}{{ category }} written in Python with no dependencies | {{ SITENAME }}{% endblock %}
+{% block description %}{{ category }} that run from a git clone with only Python and tkinter: {{ articles|map(attribute="title")|join(", ") }}.{% endblock %}
+{% block path %}{{ category.url }}{% endblock %}
+{% block content %}
+{% set crumbs = [("All apps", "")] %}{% set here = category %}{% include "crumbs.html" %}
+<h1>{{ category }}</h1>
+{% set apps = articles %}{% set level = "h2" %}{% include "collection.html" %}
+{% endblock %}
