@@ -30,7 +30,7 @@ The [script and its results](https://github.com/matthewdeanmartin/awesome-stdlib
 
 ## Where the apps come from
 
-A script searches GitHub for tkinter projects, reads their imports, and opens the ones that need no packages. Each
+A script searches GitHub, GitLab, PyPI and other places for tkinter projects, reads their imports, and opens the ones that need no packages. Each
 screenshot is then looked at, apps that don't belong are removed, and a description is written for this site. The picks
 are the ones that seem most useful on a computer where you can't install software.
 

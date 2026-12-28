@@ -44,7 +44,10 @@ def clone(app):
         subprocess.run(["git", "-C", target, "reset", "-q", "--hard", "FETCH_HEAD"], check=True)
     else:
         target.parent.mkdir(parents=True, exist_ok=True)
-        subprocess.run(["git", "clone", "-q", "--depth", "1", app["repo"], target], check=True)
+        # A missing repository asks for a password on some hosts: fail instead of waiting.
+        quiet = {**os.environ, "GIT_TERMINAL_PROMPT": "0", "GCM_INTERACTIVE": "never", "GIT_LFS_SKIP_SMUDGE": "1"}
+        run = ["git", "clone", "-q", "--depth", "1", "--", app["repo"], target]
+        subprocess.run(run, check=True, timeout=300, env=quiet)
     return subprocess.check_output(["git", "-C", target, "rev-parse", "--short", "HEAD"], text=True).strip()
 
 
@@ -78,15 +81,25 @@ def target(app):
 
 def command(app):
     words = ["python", *([] if "script" in app else ["-m"]), *target(app)]
-    return " ".join(f'"{word}"' if " " in word else word for word in words)
+    return " ".join(f'"{word}"' if re.search("[ ']", word) else word for word in words)
+
+
+def repo_page(repo):
+    """The web page of a repository written as "owner/name" (on GitHub) or as a whole address."""
+    return repo if repo.startswith("https://") else f"https://github.com/{repo}"
+
+
+def repo_name(repo):
+    """A name for files: owner__repo, with the host in front if it isn't GitHub."""
+    return re.sub(r"[^\w.-]+", "__", repo.removeprefix("https://")).strip("_")
 
 
 def read_apps():
     """Our own apps, then other people's, which are named owner__repo."""
     apps = tomllib.loads((ROOT / "apps.toml").read_text(encoding="utf-8"))["app"]
     for app in tomllib.loads((ROOT / "community.toml").read_text(encoding="utf-8"))["app"]:
-        repo = app["repo"]
-        apps.append({**app, "name": repo.replace("/", "__"), "repo": f"https://github.com/{repo}.git", "trusted": False})
+        page = repo_page(app["repo"])
+        apps.append({**app, "name": repo_name(app["repo"]), "page": page, "repo": app.get("clone_url", page + ".git"), "trusted": False})
     return apps
 
 
@@ -231,7 +244,7 @@ def check(app, timeout, local=False):
     run.pop("screenshot", None)
     return {
         "name": app["name"],
-        "repo": app["repo"].removesuffix(".git"),
+        "repo": app.get("page") or app["repo"].removesuffix(".git"),
         "clone_url": app["repo"],
         "folder": app.get("folder", ""),
         "command": command(app),

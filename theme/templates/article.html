@@ -23,7 +23,7 @@
   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
 } %}
 {% if article.app in SCREENSHOTS %}{% set data = dict(data, screenshot=SITEURL ~ "/theme/screenshots/" ~ article.app ~ ".png") %}{% endif %}
-{% if article.owner %}{% set data = dict(data, author={"@type": "Person", "name": article.owner, "url": "https://github.com/" ~ article.owner}) %}{% endif %}
+{% if article.owner %}{% set data = dict(data, author={"@type": "Person", "name": article.owner, "url": article.owner_page}) %}{% endif %}
 <script type="application/ld+json">{{ data|tojson }}</script>
 {% endblock %}
 {% block content %}
@@ -36,7 +36,7 @@
     <div class="usa-alert usa-alert--warning">
       <div class="usa-alert__body">
         <h2 class="usa-alert__heading">We haven’t reviewed this code</h2>
-        <p class="usa-alert__text">It was written by <a class="usa-link" href="https://github.com/{{ article.owner }}">{{ article.owner }}</a>. We opened it once in a sealed container. Read the code before you trust it with your files or passwords.</p>
+        <p class="usa-alert__text">It was written by <a class="usa-link" href="{{ article.owner_page }}">{{ article.owner }}</a>. We opened it once in a sealed container. Read the code before you trust it with your files or passwords.</p>
       </div>
     </div>
     {% endif %}

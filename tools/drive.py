@@ -17,6 +17,7 @@ import tkinter.messagebox
 import traceback
 
 OPEN_MILLISECONDS = 3000
+OTHER_LOOP_MILLISECONDS = 8000  # for apps that wait in their own loop or a dialog, and never call mainloop
 
 result = {"opened": False, "title": "", "widgets": 0, "missing": [], "errors": [], "dialogs": []}
 result["python"] = platform.python_version()
@@ -60,22 +61,28 @@ def fake_dialog(kind):
 
 def patch_tkinter():
     real_mainloop = tkinter.Misc.mainloop
+    real_init = tkinter.Tk.__init__
+
+    def record(root):
+        result.update(opened=True, title=root.title(), widgets=count_widgets(root))
+        screenshot()
+        finish()
 
     def mainloop(self, n=0):
         root = self._root()
-
-        def record():
-            result.update(opened=True, title=root.title(), widgets=count_widgets(root))
-            screenshot()
-            finish()
-
-        root.after(OPEN_MILLISECONDS, record)
+        root.after(OPEN_MILLISECONDS, record, root)
         real_mainloop(self, n)
+
+    def init(self, *args, **options):
+        real_init(self, *args, **options)
+        self.after(OTHER_LOOP_MILLISECONDS, record, self)
 
     def report_callback_exception(_self, kind, value, _trace):
         result["errors"].append(f"{kind.__name__}: {value}"[:300])
 
     tkinter.Misc.mainloop = mainloop
+    tkinter.mainloop = lambda n=0: mainloop(tkinter._get_default_root("run the main loop"), n)
+    tkinter.Tk.__init__ = init
     tkinter.Tk.report_callback_exception = report_callback_exception
     # A modal dialog would block the run forever.
     for name in dir(tkinter.messagebox):
@@ -86,14 +93,14 @@ def patch_tkinter():
 def main():
     target = sys.argv[1]
     sys.argv = sys.argv[1:]
-    is_script = target.endswith(".py")
+    is_script = target.lower().endswith((".py", ".pyw"))
     # What "python app.py" and "python -m app" do.
     sys.path[0] = os.path.dirname(os.path.abspath(target)) if is_script else os.getcwd()
     sys.meta_path.append(MissingImportLog)
     patch_tkinter()
     try:
         if is_script:
-            runpy.run_path(target, run_name="__main__")
+            runpy.run_path(os.path.abspath(target), run_name="__main__")  # python makes __file__ absolute too
         else:
             runpy.run_module(target, run_name="__main__", alter_sys=True)
     except SystemExit as error:

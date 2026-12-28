@@ -29,7 +29,8 @@ python -m app
 
 ## Without git {#without-git}
 
-1. Open the app's source page and choose **Code**, then **Download ZIP**.
+1. Open the app's source page and choose **Code**, then **Download ZIP**. On GitLab, choose **Code**, then
+   **zip**. On Codeberg, choose the **…** menu, then **Download ZIP**.
 2. Unzip the file.
 3. Open a terminal in the unzipped folder. It is the one that contains `README.md`.
 4. Run the last command from the app's page.

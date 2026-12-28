@@ -1,0 +1,4575 @@
+{
+ "1072699644-cell/desktop-plan-widget": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "3-manifolds/tkinter_gl": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "3447nazmul/nazfetch": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "987640673/qishui-downloader": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "abdelfattahaboud/battery-widget": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "AbdullahBakir97/Py-Desktop-Expense_Tracker": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "matplotlib, pandas, sv_ttk, tkcalendar, ttkthemes"
+ },
+ "abhijeet-raj05/Text-Editor-App-Using-Python": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "Abhinav2371/PAISA-PULSE-FINANCE-TRACKER": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "matplotlib, pandas"
+ },
+ "ABHIRAM-CREATOR06/MOVIE-APPLICATION": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "bs4, requests"
+ },
+ "active-X1/Student-Management-System": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "fastapi, kivy, nicegui"
+ },
+ "afnan-nex/StudentManagement-withPY": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, customtkinter, requests"
+ },
+ "Ahmed-Adnan-AlSalman/HR-Management-System": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, pandas, ttkbootstrap"
+ },
+ "aivrar/portable-music-server": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "fastapi, httpx, numpy, pydantic, requests"
+ },
+ "ajcecil/tk_flow": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, reportlab, tk_flow"
+ },
+ "AKairn/mini-calendario": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "akarshit-1609/tkinter-toggle": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "Akascape/CTkCodeBox": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "customtkinter, pygments, tklinenums"
+ },
+ "Akascape/CTkColorPicker": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, customtkinter"
+ },
+ "Akascape/CTkListbox": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "Akascape/CTkMenuBar": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "customtkinter"
+ },
+ "Akascape/CTkMessagebox": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "Akascape/CTkPDFViewer": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "Akascape/CTkRadarChart": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "customtkinter"
+ },
+ "Akascape/CTkScrollableDropdown": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "Akascape/CTkTable": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "Akascape/CTkToolTip": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "customtkinter"
+ },
+ "Akascape/CTkXYFrame": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "CTkTable, customtkinter"
+ },
+ "Akascape/Easy-Tier-List": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "CTkColorPicker, CTkMenuBar, CTkMessagebox, PIL, customtkinter"
+ },
+ "Akascape/py-window-styles": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "Akascape/TkCurve": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "Akascape/TkDial": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, colour"
+ },
+ "Akascape/tkinter-toolkit": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "Akascape/TkNodeSystem": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "__main__, customtkinter"
+ },
+ "akhi07rx/Python-TK-Calculator": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "customtkinter"
+ },
+ "alejandroautalan/pygubu-designer": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "autopep8, bootstack, mako, platformdirs, pygubu"
+ },
+ "AlekseyKudrya1973/TransFormator": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "aleponce4/libs-spectroscopy-workbench": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, markdown, matplotlib, numpy, pandas"
+ },
+ "alihadimoghadam/CryptoTracker": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "requests"
+ },
+ "AlineHub-tech/EmployeeAM": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "AliNejadiran/TaskManagerPro": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "customtkinter"
+ },
+ "Alok-2002/MyPass-For-Windows": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "pyperclip"
+ },
+ "Alok-2002/PythonCloudFlow": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "boto3, boxsdk, dropbox, google_auth_oauthlib, googleapiclient"
+ },
+ "alpertunga-bile/AIUpscaleGUI": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "customtkinter, cv2, numpy, requests, spandrel"
+ },
+ "Alter-404/multi-asset-portfolio-manager": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "matplotlib, numpy, pandas, seaborn, sklearn"
+ },
+ "aminomrani1/input-lock": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "exited before opening a window: This script works on Windows only.",
+  "windows_call": "input_lock.py:100"
+ },
+ "aminomrani1/tehran-floating-clock": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "AmirAli104/Text2Excel": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "openpyxl"
+ },
+ "AmirmasoudCS/TA-application": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "fpdf, matplotlib, openpyxl"
+ },
+ "AmirrezaGhiasvand/warehouse-tracker": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "jdatetime, openpyxl"
+ },
+ "Anaserose/paksward": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "Andereoo/TkinterWeb-Tkhtml": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "tkinterweb_tkhtml"
+ },
+ "AndreMariano100/CompoundWidgets": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, ttkbootstrap"
+ },
+ "AngelDG9/bitage": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "yfinance"
+ },
+ "Anon365-Project/dreame-sprachpaket-manager": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "requests"
+ },
+ "anthony-bernaert/ctk-sidebar": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, customtkinter"
+ },
+ "areebaghazal88/Python-based-Automated-Invoices-and-Quotations-Generator": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "fpdf, pymysql"
+ },
+ "Ariocodes/Nadirkitap.com-ISBN-lookup-project": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, bs4, cloudscraper, cv2, openpyxl"
+ },
+ "ashu1230/Alarm-clock": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "simpleaudio"
+ },
+ "AstroloNeko/desktop-calendar-widget": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, psutil"
+ },
+ "asyncgui/asyncgui": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "attack444/DiskCleaner": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "customtkinter"
+ },
+ "attilaasghari/heart-rate-fragmentation": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "matplotlib, numpy"
+ },
+ "authorsauravkushwaha/scientific-calculator": {
+  "status": "did not open",
+  "checked": "2026-12-28",
+  "why": "SyntaxError: closing parenthesis '}' does not match opening parenthesis '(' on line 215 (calculator_engine.py, line 216)"
+ },
+ "aVan1ty/Praktikum-Pemrograman-Komputer": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "Axorax/tkforge": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "colorama, requests"
+ },
+ "ayushprabhakar38/Python-Productivity-Manager-Tkinter-GUI-": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "BABIN-JOE/Pharmacy-Management-System": {
+  "status": "did not open",
+  "checked": "2026-12-28",
+  "why": "TclError: couldn't open \"background.png\": no such file or directory"
+ },
+ "bakbergen777/Database-Management-System": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, docx"
+ },
+ "baltacibaha/SQL-Quick-Transfer---Cross-Database-Migration-Tool": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PyQt6, cryptography, flask, flask_cors, sqlalchemy"
+ },
+ "BassemMohamed44/Velix-App": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, customtkinter, requests, yt_dlp"
+ },
+ "bawazirmohammed/python_port_scanner_GUI": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "bilalyazicioglu/Car-Rental-py": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "matplotlib"
+ },
+ "billyjojojobulido/hotaru": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "botisgoat/fast-autoclicker": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "boubou666/desktop-overlay": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "burkillife27/Bin2Dec": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "bvb6417/tk-native-win": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "bylickilabs/Secure-Utility-Suite": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "cryptography"
+ },
+ "CANMOSE/Ekran-onizleme-tkinter-Screen-Preview-tkinter-": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, cv2, mss, numpy"
+ },
+ "caozuohua/llama-control": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "CarlosCardinaleV/Escape-Room-Subterraneo": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "Caverna, Cerrojo, Equipo, Jugador"
+ },
+ "CheeseinatorOG/Windows-Perf-Efficiency-Daemon": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "AttributeError: module 'ctypes' has no attribute 'WINFUNCTYPE'",
+  "windows_call": "perf_efficiency_daemon.py:55"
+ },
+ "ChenJinCloud/md-reader": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "cherylkahla/free-interstitial-log": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "chrisdel101/tkinter-devtools": {
+  "status": "did not open",
+  "checked": "2026-12-28",
+  "why": "ModuleNotFoundError: No module named 'tkinter_devtools'"
+ },
+ "christian1-malonga/tic-tac-toe-minimax": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "codeaashu/python-projects": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "future, twilio"
+ },
+ "codeperfectplus/movens": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "coderatul/emailGUI": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "contactshaikhwasim/tkinter-dash": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "CZY1326/Offline-Package-Manager": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "py7zr, rarfile, tkinterdnd2"
+ },
+ "Dark-Vinaal/Calculator-PY": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "DarkZachi83/Nornica": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "davidho123/defgui": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "DC1024/swap-monitors": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "deeptangshu29/youtube-video-downloader": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "Deivincci/comandante-turing": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "ModuleNotFoundError: No module named 'winreg'",
+  "windows_call": "modules/archivos_bloqueados.py:319"
+ },
+ "dev-chirodeep/budget-tracker-visualizer": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "fpdf, matplotlib, pandas"
+ },
+ "dev-luigi/neural-network-digits": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, matplotlib, numpy"
+ },
+ "devarshi16/Form-Labeller": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, cv2, numpy, ttkthemes"
+ },
+ "dexxstar1854/window_maker": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "dhruvesh/wifi-failover": {
+  "status": "may need Windows",
+  "checked": "2026-12-28",
+  "why": "no window",
+  "windows_call": "wifi_failover/installation.py:298"
+ },
+ "dineshnaidu10/barcode-verifier": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "pyodbc"
+ },
+ "dineshnaidu10/bom-verifier": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "pandas"
+ },
+ "dineshnaidu10/equipment-management-system": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "openpyxl"
+ },
+ "Diya2511/secure-email-authentication": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "mysql"
+ },
+ "djoezeke/TkinterUI": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "dmnfarrell/tkintertable": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "bbfreeze, matplotlib, pylab, tkColorChooser, tkFileDialog"
+ },
+ "DragosPancescu/tk-alert": {
+  "status": "did not open",
+  "checked": "2026-12-28",
+  "why": "ModuleNotFoundError: No module named 'tk_alert'"
+ },
+ "drmed92/LiteDicom-Lightweight-CT-DICOM-viewer": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, numpy, pydicom"
+ },
+ "dsfb/simple_database_record_hipolitorodrigues_fork": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "ttkbootstrap"
+ },
+ "ebarthur/grocery-shop": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "matplotlib, networkx, psycopg2"
+ },
+ "ecodad/wattch": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "einye/tic-tac-toe": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "ekonovember/eko-deco": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, matplotlib, numpy"
+ },
+ "Eliya-G/coffee-o-clock": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "EriczjrWinter/OPM-MIDI-Realtime": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "numpy, sounddevice"
+ },
+ "EriczjrWinter/PCE-PSG-MIDI-Realtime": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "numpy"
+ },
+ "ErynVornTechnologies/network-indicator": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "AttributeError: module 'ctypes' has no attribute 'WinDLL'",
+  "windows_call": "network_indicator.py:73"
+ },
+ "ExTc-aShiSh/Cooker_whistle_counter": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "numpy, requests, sounddevice"
+ },
+ "ezshelbyx/eis-core": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "fa0311/tkinter_colored_logging_handlers": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "coloredlogs"
+ },
+ "fab1o13/pip-desktop-buddy": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "faisalayazsolangi66/clipboard-history": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "fangface-hub/tkinterex": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "fengshengzhu/GameSaveSync": {
+  "status": "may need Windows",
+  "checked": "2026-12-28",
+  "why": "gaierror: [Errno -3] Temporary failure in name resolution",
+  "windows_call": "src/tray.py:61"
+ },
+ "fire-eggs/Danbooru2021": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "requests"
+ },
+ "framboise-pi/Parole": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "cryptography, pyperclip"
+ },
+ "FunnyBoxCute/SimpleToolbox": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "gabyah92/HackerRankLeaderboardGUI": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "openpyxl, pandas, requests"
+ },
+ "geekkkk404/deepl-quick": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "Geffed/tkclicker": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "ghanteyyy/tkcap": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "ghost-injection/AI-Research-OffSec": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "GirandolA-YH/quick-mosaic": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "gladw-in/movie-ticket-booking": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, mysql"
+ },
+ "guneshpatil1/Student_Expense_Tracker": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "gunohaozheum/eas-mail-exporter": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "gustavowbu/structtkinter": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "guylovesleep/brightnessscroll": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "H4Z4RD-H42/RED-Spectrogram": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "ttkbootstrap"
+ },
+ "hamathithazin718-blip/Hangman-game": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "hangman_app"
+ },
+ "have-you-tried-restarting/claude-usage-pet": {
+  "status": "may need Windows",
+  "checked": "2026-12-28",
+  "why": "exited before opening a window: 1",
+  "windows_call": "claude_pet.py:39"
+ },
+ "Hexanol777/PAC-Pixel-Art-Converter": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, customtkinter, cv2, imageio, numpy"
+ },
+ "HGK-lab/claude-usage-widget": {
+  "status": "may need Windows",
+  "checked": "2026-12-28",
+  "why": "exited before opening a window: 1",
+  "windows_call": "main.py:98"
+ },
+ "hhxpoint/food-delivery-system": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "matplotlib"
+ },
+ "hihilll/desk-translator": {
+  "status": "may need Windows",
+  "checked": "2026-12-28",
+  "why": "TclError: bad cursor spec \"size_nw_se\"",
+  "windows_call": "desk_translator.py:252"
+ },
+ "Hrishi-Brittania/OrderBooks-Trainer": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "https://codeberg.org/Benjamin_Loison/termux-gui": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://codeberg.org/brent/par2deep": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://codeberg.org/DeeJay/PiCameraApp": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://codeberg.org/ET-Kiel/tk102gpx": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://codeberg.org/GASP/GASP_Code": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "pygame"
+ },
+ "https://codeberg.org/glowiak/dd-gui": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://codeberg.org/Hybrid-Project-Developers/archlinux-postinstall-gui": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://codeberg.org/hydergaxi/tk": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://codeberg.org/ilja/gibme": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://codeberg.org/Infrapink/calconv": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "astro, numpy"
+ },
+ "https://codeberg.org/irmen/pyc64": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, cbmcodecs2, py65"
+ },
+ "https://codeberg.org/keincode/pruebas_tkinter": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://codeberg.org/Michael0x18/razer-laptop-control-gui": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://codeberg.org/mueller_minki/xprinter": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://codeberg.org/Owlrooster/PluralNotes-GUI": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "https://codeberg.org/pentergust/ytdlp-gui": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://codeberg.org/procrastinationsolutions/yle-dl_gui": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://codeberg.org/Quantum-Computing-Jufo-2019/quantum-computer-GUI": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://codeberg.org/schrmh/xrandr-gui": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://codeberg.org/talon0334/tk-bookmark-manager": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://codeberg.org/tblock/tblock-gui": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://codeberg.org/viperultra/terneo-thermostat-gui": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://codeberg.org/Wezl/soko.py": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://codeberg.org/ZelphirKaltstahl/xiaolong-dictionary": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, jsonschema, matplotlib, screeninfo"
+ },
+ "https://forge.apps.education.fr/basthon/tkinter-web-backend": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "websockets"
+ },
+ "https://forge.apps.education.fr/gerardjean-christophe/2026_1977_KillKill": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "requests, tkinterdnd2"
+ },
+ "https://framagit.org/alabarre/fltk": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "https://framagit.org/AntoineMeyer/fltk": {
+  "status": "did not open",
+  "checked": "2026-12-28",
+  "why": "no window"
+ },
+ "https://framagit.org/BenoitJY/grillego-v2-py3": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://framagit.org/deden/fltk": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "https://framagit.org/DiggerDwarf/fltk": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "https://framagit.org/jean-emmanuel/SLFileLoader": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://framagit.org/Kehwos/fltk": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "https://framagit.org/OJd_dJO/fltk": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "https://framagit.org/openastrotracker_stuff/oatcontrol_xplatform": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://framagit.org/peeweek/python-desktop-webapp": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://framagit.org/Superjulien/Bruteweb": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "mechanize"
+ },
+ "https://git.disroot.org/fisher74/JHMW": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://git.gay/bkd/bmsg": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "playsound3, requests, rsa, ttkthemes"
+ },
+ "https://git.gay/coffeeshop-development/cocoagui": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "https://git.gay/NeutralTBR/git.gay": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitea.com/coderlatam/tkinter_interfaces": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitea.com/dhttk.member02/dhttk.member02": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitea.com/Gokuldevx/visitor-gate-pass": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitea.com/Reshin/CustomTkinter": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "darkdetect, packaging"
+ },
+ "https://gitea.com/starosta/CombineXL": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "openpyxl"
+ },
+ "https://gitlab.com/0warn/once": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "customtkinter, inquirer, requests, rich"
+ },
+ "https://gitlab.com/0warn/pautopsy": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/0xmate0s/youtube-audio-downloader": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "pywebio"
+ },
+ "https://gitlab.com/15094355603gjl/resipy": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/1B05H1N/documentation-generator": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/3wheelsAI/pyvan": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/46837074/tkinter-concesionaria": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/7Sindhu/QR_BarCode_Generator": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, barcode, qrcode"
+ },
+ "https://gitlab.com/7Sindhu/Weather_Now": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/a-potemkin/ms-average-app": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "colorama, comtypes, matplotlib, numpy, scipy"
+ },
+ "https://gitlab.com/a-potemkin/ms-gmm-noise-filter": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "matplotlib, nomspectra, numpy, pandas, scipy"
+ },
+ "https://gitlab.com/ABartalesi/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Abdeelhaq2006/flet-1": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/abdelilahkira/CTkFileDialog-plus": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "CTkMessagebox, CTkToolTip, PIL, customtkinter, typeguard"
+ },
+ "https://gitlab.com/activitytrack/python3-activitytrack": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/adamclmns/lather_ui": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "suds"
+ },
+ "https://gitlab.com/Adarshboja/Key-logger-detection": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/adinotaadi/Py-PassMan": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/adinotaadi/PythonGUIFileEncryptorAndDecryptor": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/adityajanjanam/WIndowsDesktopCalculator": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/adombeck/dogtail": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ahkar98/30-Days-Of-Python": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ahoffsta/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/alamogildea/InstaReport": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/alantwm192/Face_recognition_based_attendance_system": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, cv2, numpy, pandas"
+ },
+ "https://gitlab.com/albert_menrat_public/python/practice/tkinterpractice": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Alej-Garz/Recipe-Picker": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, numpy, pyglet"
+ },
+ "https://gitlab.com/alelec/gmail-desktop": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Alexendros/documind": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Alexendros/memooth": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "cairo, gi, psutil"
+ },
+ "https://gitlab.com/AlexSantosJunior/meal_register": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "fuzzywuzzy, google, google_auth_oauthlib, gspread, sqlalchemy"
+ },
+ "https://gitlab.com/Alexvl92/App_ttk": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "psutil, pyspeedtest, ttkbootstrap, winapps"
+ },
+ "https://gitlab.com/allanpatrick/MedLab": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Ameer781/30-Days-Of-Python": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/amiteshmaurya/google-search-gui": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Ammad_Younas/QR_Generator": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ammarproficient/Python_GUI": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Amoutardier/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/amr3k/PyCalc": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/anarcat/ecdysis": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/AndreBore04/PyTubeFX": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, customtkinter, pytubefix, requests"
+ },
+ "https://gitlab.com/animikhaich/VSEPIA": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Aniruddha_Disale/cadencex": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/AnonCatalyst/NmapGuidon": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Aparajit-Garg/Tkinter-GUI": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/aphrodixxx/silverbullet3": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/argav304/Voice-Prescription": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ArijitKD/Internship-Form-App": {
+  "status": "did not open",
+  "checked": "2026-12-28",
+  "why": "exited before opening a window: 1"
+ },
+ "https://gitlab.com/ArijitKD/win32messagebox": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/armel.guido/composechess": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/armel.guido/timeline": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/asenchenko/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/AshwinderSinghGarcha/tkinter_projects": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/atiwari71/pythonfuzz": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/audite/tidig-sync": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/aulavirtualturismo/PySimpleGUI": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, PySide2, PySimpleGUI27, RPi, audiotsm"
+ },
+ "https://gitlab.com/aurelienlair/python-playwright-e2e": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/barber-enterprise-group/rfp-fitgap": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/basant21/automation_framework": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Bcaj/basetkinter": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/beaexpert/lexitanon": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/beenje/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Beetsaber/createPDF": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "https://gitlab.com/bekfurr/Video-and-Picture-on-tkinter": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bekir64/python3TkinterCalculator": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bekir64/pythontkinterqrcode": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bekir64/pythontkintersnake": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bekir64/pythontkinterweatherapp": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/berrange/libvirt-appdev-guide-python": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/beuc/renpy-ttk": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bhaswardg/pyoceanview": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bilalabdulkadir/packaging-python-org": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bionano/credo/tango_devservers/schottkl2500led": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bix01/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/blackhunterxxx888/packaging-python-org": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/blakeridgway/keykoala": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "cryptography, pyperclip"
+ },
+ "https://gitlab.com/BnDLett/PyMedia": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Bo7dan/EasyCalc": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bocaletto-luca-group/Appointment-Management": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bocaletto-luca-group/Compressor-Decompressor-Archives": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bocaletto-luca-group/Desktop-Recorder": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bocaletto-luca-group/Gallery-Image": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bocaletto-luca-group/IP-Port-Scanner": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bocaletto-luca-group/PhoneBook": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bocaletto-luca-group/TextEditorQt": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bocaletto-luca-group/Timed-Shutdown-PC": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bocaletto-luca-group/Tris2Player": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bocaletto-luca-group/Wikipedia-Search": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "googletrans, wikipediaapi"
+ },
+ "https://gitlab.com/bocaletto-luca-group/World-Clock-With-Alarm": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "pytz"
+ },
+ "https://gitlab.com/Bocaletto-Luca/Python-zero-to-hero": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Bocaletto-Luca/SystemAuditDashboard": {
+  "status": "did not open",
+  "checked": "2026-12-28",
+  "why": "exited before opening a window: 1"
+ },
+ "https://gitlab.com/bohaop/practice/python-3d-cubic-projection": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bohaop/practice/python-bull-and-cows": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bohaop/practice/python-calculator": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bohaop/practice/python-mic-monitor": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bohaop/practice/python-mouse-tracker": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bohaop/practice/python-web-camera": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/bourtemb/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/breisfeld/openpkpd": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/BRuDesDev/ttkbootstrap": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "https://gitlab.com/brzoza3102/Archeo2022": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Btt19961/Btt-LoginPanelGui": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Btt19961/BtTkinter-ProgressBar": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Btt19961/LyricsVocalRec": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PyLyrics, PyQt5, gtts, lyrics_extractor, speech_recognition"
+ },
+ "https://gitlab.com/CauaNamikz/Checkterm": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/cehayford/tkinter_ese": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/cerfacs/opentea3": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, arnica, click, colorama, jsonschema"
+ },
+ "https://gitlab.com/cerfacs/tiny_3d_engine": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "arnica, click, loguru, numpy"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-89582701": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-89592212": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-89616423": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-89644389": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-89652559": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-89679599": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-89691048": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-89802699": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-89875132": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-89886781": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-89894023": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-89910835": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-89919466": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-89931839": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-89949968": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-89958073": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-89999680": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-90010297": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-90034077": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-90049732": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-90060893": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-90069108": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-90117294": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-90125278": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-90138460": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-90167579": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-90175176": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/chandler.bing/ecoscan-9493499-deletion_scheduled-90186133": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Chris.McGowan/PyTkQuickGui": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, coloredlogs, tkfontchooser, ttkbootstrap"
+ },
+ "https://gitlab.com/cjchang23/python-cp-gui": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/CleStil/lyot_filter_simulator_python_gui": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/cnchef/pyautogui": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/coacharnold/flac-convert-gui": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "mutagen"
+ },
+ "https://gitlab.com/cogits/course/pyqt6": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/conghieu2003/iuh-yody-kttkpm": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/conslab/conslablib": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PyMata, crccheck, mqttools, numpy, serial"
+ },
+ "https://gitlab.com/cristescuvlad/item-swiper": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/cryz/Arduino_Control-Robot-from-PC": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/cs4212019/cs421-mysql_python": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "mysql"
+ },
+ "https://gitlab.com/csgoing2/solarsystemgenerator": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/custom-projects-ctr/python/custom-modules/tkinter-selection-dialog": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/cyberwrylabfadliwiryawirawan/kekecawawan-ungkapanmembagongkan": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/damiankrzystolik/tkinter-qr-code-generator": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/danialsource/Dictionarypy": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/davidcapulot2025/Automa-o-em-python": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/dcpp-launchpad-fork-code/lanowen-adchppgui-plus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/dcpp-launchpad-fork-code/sulan80-adchppgui": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/debarghamitraroy/Desktop-Notifier": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/debarghamitraroy/Internet-Speed-Test-App": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "speedtest"
+ },
+ "https://gitlab.com/debarghamitraroy/Shutdown-App": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/deekshith0509/Kivy-PyExecutor": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Deependra-Bhatt/python_gui": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Devendra-Singh6464/Calculato-r": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Devendra-Singh6464/Calculator": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/devorld/py-tkinter": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/DIJEXX/djangoProjectAccelingvo": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/dineshsinghdhami/mini-projects": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/dishantraut/dsa-guide-python": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Diwas2055/python-asyncio-guide": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/dj1954413/Envahisseurs": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/DLWillson/Python-QuickStartGuide": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/dmdhrumilmistry/country_wise_covid_cases_GUI": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/dmorel69/s3browse": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "boto3, botocore"
+ },
+ "https://gitlab.com/dmurana/muninn-dl": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/dnapoletano/massi": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/dockerlite/tmcad": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/dogtail/dogtail": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Dominicdaniel86/github-issues-importer": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/dressedinblack/wolfamdvolt-gui": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Dsudor/python-gui": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/dtpsrv/comidpython": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Duka/iksoks": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Dunimd/Encre": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, aiohttp, alibabacloud_dingtalk, alibabacloud_tea_openapi, alibabacloud_tea_util"
+ },
+ "https://gitlab.com/ebaketa/calculator-python": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/elgert/toga": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/englert/getting-started-with-guis": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/enricogalli/python-tkinter-multiline-label": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/enricogalli/python-tkinter-number-guess-game": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, appdirs"
+ },
+ "https://gitlab.com/enricogalli/python-tkinter-tooltip": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "https://gitlab.com/Esmail-sarhadi/binary-encoding-visualization": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "matplotlib, numpy"
+ },
+ "https://gitlab.com/fab-far/siril-preprocessing-gui": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, PyQt6, PySide6, appdirs, astropy"
+ },
+ "https://gitlab.com/fastflo/hanmatek_psu": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/felipepiovezan/menu_controls": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/felixbj/automata-forge": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/felixbj/graph-forge": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ferdnyc/dogtail": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ferrod29/spectroscopy-toolset": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ffxi_multibox/ffxi_launcher": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/fletools/flex-interlinear-copy": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "pyperclip"
+ },
+ "https://gitlab.com/Flushot/eltuxusb": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/fowenpatrick/tkinter-boilerplate": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/foxyyk69/InternetLogger": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/frameworks9481016/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/frederic-zinelli/tkutils": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, myutils, synch_files, typing_extensions"
+ },
+ "https://gitlab.com/freedesktop-sdk/mirrors/freedesktop/dbus/dbus-python": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/fullmetalsleeve/CSG.Corrade-Simple-Gui": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "requests"
+ },
+ "https://gitlab.com/fuzzy-kyle/caged-ollama": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/fuzzy-kyle/meshtastic-gui": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "meshtastic, pubsub"
+ },
+ "https://gitlab.com/geirg/grbl-cnc-sender": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/gerowen/curlflow": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/gitlab-org/security-products/analyzers/fuzzers/pythonfuzz": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/glab-forks/debian/python-team/packages/python-django-guid": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/glab-forks/debian/python-team/packages/python-guizero": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/glaciereq1/orbital-aero-sim": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Gordieiev/School-Bell-Ubuntu-Raspberry-Python": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, Tkinter, playsound, requests, tkFileDialog"
+ },
+ "https://gitlab.com/gragaproduction/dna_evolver-gabriela": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/gsmaterial/python-projects/piedra-papel-tijera-python-gui": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, pygame"
+ },
+ "https://gitlab.com/guanggevwu/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/gui-co/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/gunnarwolf/fuse_in_python_guide": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/gunzenvolution/rabbitmq-python": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/guztavo.sole/stack-calculator-project": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Hackhubadi/BulletDroid": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/hafizachmadr/steganography": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/hafizurrahaman/python_tkinter_gui": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Hanene2004/Medical-Manager-Desktop-Application": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Hans5958-Mirrors/SkyTemple/py-desmume": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/hanzokraft/serum-1-to-serum-2-headless-parser": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/harshverma27/dogtail": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/hbo50/human-computer-interfaces": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/heartkor/sappho": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "click, ithildin, matplotlib, numpy, scipy"
+ },
+ "https://gitlab.com/hemmond/countdown": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/hkex/resipy": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/hope8hope/mediaflow": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/hpctoolkit/hpcanalysis": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/hperrey/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/hsbasu/leaptime-manager": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ht7082/dlgfiledirselector": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ht7082/treeviewwithvalues": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/HttpAnimations/ExpressGUI": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/HttpAnimations/lutris": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/HttpAnimations/Wine-Runner": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/huntersnod/apisfreellm-forge": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/hydrargyrum/vignette": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/hylkedonker/clinbin": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/id.lorincz.adam/usb-label-print": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, ptouch"
+ },
+ "https://gitlab.com/idan159/netwatch": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ikus-soft/tkvue": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/imdewan/Blood-Bank-Management-System": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/inan19x/is_mail": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ishikajaiswal30/Jarvis-Voice-Assistant": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ivan_aguiar/ivanaguiar-python-aws-coding-interview": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ixiflower/camera-assistant": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/j.michaelduhart/dsa-patterns": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/j3zza/a-level-project-2025-26": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "matplotlib"
+ },
+ "https://gitlab.com/j_4321/arxivscript": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/j_4321/coordinate-getter": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, numpy"
+ },
+ "https://gitlab.com/j_4321/PyTkEditor": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, Xlib, cups, docutils, ewmh"
+ },
+ "https://gitlab.com/jamamjadalone/yt-playlist-extractor-gui": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "pytubefix"
+ },
+ "https://gitlab.com/jarl-hoyem/pyrigor": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/jayanta.jay18/python-curses-tut": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/jdenemar/centos-src-libvirt-python": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/jeanslack/ffcuesplitter-gui": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/jeevanhs9/Password-generator": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/jenn38163-ctrl/samsung-atw-key-generator": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/jeremy-hub-other/share/python-async-gui-app": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/jeremy-hub-other/share/python-qt5-gui-app": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/jikortus/dogtail": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/JimmyPla6z/fyle": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/jkotan/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/jonathands/py-script-manager-gui": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/JonniTech/Pyside6-Learning": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Jordi-aguilar/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/JuanPerdomo00/fuse_in_python_guide": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/jweisner/python-svg-polygon": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/kabaretstudio/kabaret.script_view": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/KallMeMoh/Not-Your-Average-Python": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/kartikmehta8/systemctl-gui-client": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/kartikmehta8/UnReal-TicTacToe": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Kenkyoo/python-weather": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/kennisinstituut-voor-mobiliteitsbeleid/kim-explorer": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/kiralaine/Spotify-tkinter": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/kitsunix.0x01/kitsunix-downloader": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/kos-software/kos-convert": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/kozmonot20/AGA-OS": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/kreezxil/blood-pressure-tracker": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, matplotlib, pandas"
+ },
+ "https://gitlab.com/kreezxil/blood-sugar-tracker": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "matplotlib, pandas"
+ },
+ "https://gitlab.com/krzysztof_kaczmarek/id-photo-maker": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Kunal.v7/Photography-Safe-Vault": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/KyrilosKamal/Python-Refrence": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/labofotonica/microscope-control": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Lakyn80/webp_tkinter": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/lapointek/python-tkinter-apps": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/learning-python-edu/complete-python-course-with-10-real-world-projects/ch24": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/LearningEverythingFirstTIme/Ambient-Aware": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/leoteissier/babbel-buddy": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, dotenv, openai, spellchecker"
+ },
+ "https://gitlab.com/librecube/prototypes/python-cfdp-gui": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/libvirt/libvirt-appdev-guide-python": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/limdizz/tkinter-programs": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/linux-app/ipvanish-linux-client": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/linuxgoose/linguistics-robin": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/livetennisapi/tennis-api-exercises": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/lkcl/pyjs": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/load-test3/hkex-resipy-568": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/lporras567/programas_python": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "ConfigParser, HTMLParser, IPython, OpenSSL, PyInstaller"
+ },
+ "https://gitlab.com/lrlunin/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ludmila.klenov/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/luidsonlsti/agenda-tkinter-mvc": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/luiz.spies/fusion-simulator-suite": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "fpdf, matplotlib, mpl_toolkits, numpy, scipy"
+ },
+ "https://gitlab.com/LukasKlawuhn/dosun-fuwari-solver": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, ortools"
+ },
+ "https://gitlab.com/m-fazeel/CarRental": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/m0hamed-ux/tkinter-mongodb": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/macallister-crane/tkinter-miles-to-kilometers-widget": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Macktireh/PostgresDataExporterGUI": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "customtkinter, psycopg2"
+ },
+ "https://gitlab.com/mahdi4260/tkinter-apps": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/manuel_wagesreither/video-annotator": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/MarcellPerger1/pythonfuzz": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/MarcinCichy/files-lister": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/MarcinCichy/glo": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/MarcinCichy/locklauncher": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/marcuwynu23/wxPython-project-template": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/marek.r.wozniak/basic_tkinter_api_dnac_test": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "requests, urllib3"
+ },
+ "https://gitlab.com/marknadilo/icttc-aeon-sapi": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "https://gitlab.com/MarkusStaiger/esercizio_gui_python_calcolo_triangolo": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/martin.stejskal/rgb_led_cube_app": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "OpenGL, yaml, zmq"
+ },
+ "https://gitlab.com/masoudkaarimi/python-contacts-manager": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/MatheusRamo/resipy": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/matteo-lez-projects/individual/personal/flappybird-cheat": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/matveevsoul/streetframe-game": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/MauroJaque/port-de-micro-gui-a-micropython": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/MaximusOfTheNorth/MiniPyNetApp": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/MaxIV/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/MaxP92/python-Tsunami-Vanguard": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Maxwell333/paradise-radio": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/mayorga.vicente43/port-de-micro-gui-a-micropython": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/mdelaclaire/flet": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/MechtaFork/IntelligenceDrawer": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/mehmoodulhaq570/AI-Language-Detector-and-Translator": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/metk/tyber": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/mf235/contour-resize-matcher": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "https://gitlab.com/mial12/tkinter_regression": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/MichaelHuth/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/MiguelLpb/digitalisierungslabor": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/mikigo/dogtail": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/misfitxtm/PenPass_Generator": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/mkaczmar/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/mo.alzabibi/Daily-payments-receipts": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/mohamedsaidbenyaiche/mongodb_tkinterui": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/mohit45badgujar/tkinter_projects": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/mokeybytes/Fedora-41-Post-Install-GUI-for-Gnome": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/molanjad2011/Calculator": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/moondial-pal/toga": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/mostlytesting/qa-dashboard": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/moto-timo/dogtail": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/MR223200/To-Do-List-App": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/mrFoxxx6/select_the_rectangle_from_a_big_image": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "https://gitlab.com/NateMartes/TaskManager": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/NawelCHABANE/quote-generator": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/neva_blyad/discogs_tags-plugin-for-exfalso2": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/nicolai-cioban/python-portfolio": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/nikhilsha/tkgl": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/niks21502/packaging-python-org": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/NitroShell/Magic-8-Ball": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/NitroShell/TkinterTests": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Noczio/roms-renamer": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Novacode1337/astrophotography_sharp_and_denoise": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Novacode1337/AutonomousVehicleControlBeginnersGuide": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/nqrsen/python-desktop-pet": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/nsf-noirlab/general-resources/site_monitoring/ringss/director": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/nsrc-solaris/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/oasis-acquisition/oasis-gui": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/official-Arvind/omni-sync": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/oleksio20/alien_invasion": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/open-source-projects-lambda/Employeemanagement-with-gui-calculation-python": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "mysql"
+ },
+ "https://gitlab.com/openfields1/VAT_class": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PySide2, astropy, astroquery, matplotlib, numpy"
+ },
+ "https://gitlab.com/optersoft/python/statistic": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/optersoft/python/toga-basic": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Oriolgarcia16/taurus-plotpy": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/oscf/trapper-client": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/oskkil/qr-code-generator": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ovallcorba/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/parveshdhull/aws_usage": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/paulweimert2006-commits/ATLAS-DesktopClient": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/pedrosousa-dev13/pessoal/projeto-leetcode": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/peetapit/president_variant": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/pem120/crafty-client-gui": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/pgmolloy/PDF-Package-Analyzer": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/pokemon-quiz-ecosystem/pokemon-quiz-desktop-python": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/portfolio-python/python/tkinterfileexplorer": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/prathameshnium/Scientific-Python-Snippets": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "matplotlib, numpy, pandas"
+ },
+ "https://gitlab.com/pratyush0898/Random-Mouse-Mover": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/pratyush0898/type-broker": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, cv2, easyocr, pyautogui, pytesseract"
+ },
+ "https://gitlab.com/Psypherium2010/gradwaitad": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/puiggaleix/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/pyfox/pywebview": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/python-command-line/Calculator-Python-Tkinter": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/python-command-line/Login-Panel-Python-Tkinter": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/python-mini-game/mil-to-km-conv-tkinter": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/python-on-guile/python-on-guile": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/python3-scripts/text-editor": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/python930813/python-gui": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/PythWare/batch-binary-file-scanner": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/qd-merlin/motion-control-gui": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/qrcode-ai-com/qrcode-barcode-scanner": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/queerscriptors/rttk-queerscriptors": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89576414": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89601412": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89609211": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89624863": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89634376": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89665053": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89699333": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89709876": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89725205": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89739341": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89748332": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89759790": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89778856": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89793419": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89812077": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89828524": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89842437": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89850662": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89860538": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89900110": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89926183": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89940567": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89967532": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-89983924": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-90019130": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-90082508": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-90104866": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-90155034": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rachel.green.r/ecoscan-9493499-deletion_scheduled-90205722": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/radim_sveda/tkinter": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/radp349/heurystyczna-optymalizacja-wielokryterialnych-problemow-komiwojazera-3-algorytmy-gui-python": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/radp349/python-hvac-scada-crc-gui": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/radp349/tkinter-symulator-stanowiska-dyspozytorskiego": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Raimal-Raja/AutoReply-Whatsapp-Bot": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/raimundo.macedo/agenda-python": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rainmana/pythonfuzz": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ramast/cookiecutter-django-rest-framework-pytest-rules": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ramses70/wicd-ng": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rasal/atm-project": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/raupulus/python-video-publisher": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Reaishma/Languagetranslator": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "deep_translator, kivy"
+ },
+ "https://gitlab.com/redhat/centos-stream/src/libvirt-python": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ReFraX/Simple-GUI-Python-Calculator": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/reihanwuddh/tkinter-gait-recognition": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/reiyua/MSLockscreenImageGrabber": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rejithregi208-group2/tkinter-examples": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/revaz/glups": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rexshail/30-Days-Of-Python": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/riccardo.castagner/resipy": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ridloabelian/saif-agent": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Rigir/illustrated-guide-to-python-3": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/RishiK-06/AeroflyFS-Native-Converter": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rkashyap621/Python-Password_Manager_GUI": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rkashyap621/Python-Pomodoro_GUI": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/RKrahl1/vignette": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rogeruiz/fuse_in_python_guide": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rohanmore1/e-awas-dsc-client-python": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/rohanmore1/nic-network-monitor-desktop-app": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/RPowell-C/InfiniNote": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ruloxinala/scorelisto-python-gui": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/s_r_e_e_r_a_j/NetRaptor": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "scapy"
+ },
+ "https://gitlab.com/Saad711T/DatabaseConnector": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "mysql"
+ },
+ "https://gitlab.com/saeed.hanafi.ciw/calendar-tkinter-python": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/saeed.hanafi.ciw/clock-with-tkinter-python": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/saeed.hanafi.ciw/png-converter-tkinter-python": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/sagisos/object-tracking-in-video-computer-vision": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/saksim/jx3Python-autoGUI": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Saltyy/pdf2doc": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, PyPDF2, docx, fitz, pandas"
+ },
+ "https://gitlab.com/sambryant/guitar-sight-reading": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/sampathraj1203/sbmlabs_screen_recorder": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Sanjay1712KSK/Tic-Tac-Toe": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/sankarabhotlamanovidya-afk/result-management-system": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/sarshijkarn/youtube-bulk-unsubscriber-python-tkinter-gui": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Sashank2664/Telugu-Student-Help-Chat-Bot": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/sbouma/l2": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/sbtg/psy-taliro": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/school-215130028/app2-smartcalc-v3.0-desktop-python": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/sefy76/scientific-toolkit": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, bleak, brukeropus, chardet, cv2"
+ },
+ "https://gitlab.com/seomobil/OpenAi-GPT-GUI": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "requests"
+ },
+ "https://gitlab.com/seomobil/OpenAI-Vector-Storage-Manager": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/seomobil/Text-to-Speech-PyGUI-for-Whisper": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Serberar/claude-usage": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, customtkinter"
+ },
+ "https://gitlab.com/Serberar/editor-metadatos-imagenes": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "https://gitlab.com/sergey8160819/sergeygpttkinter": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/sergirubio/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Sharmarke-Said/pomodor-GUI-app": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Sharukesh3/GUI-Driven-Text-Compression": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Shubham.K707/nivesa": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Shukoj/HyperBsp": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Shukoj/Hyprhype": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/siguls/siguls-gui": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Sistav/Fractals": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/sivamanik.44/nifty_volume_viewer": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/sjaak31367/python-mandelbrot-renderer": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Sk-2018/opencv-chess-bot": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Skrishnan586/30-Days-Of-Python": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/small-projects-datagona/analog_world_clocks": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "pytz"
+ },
+ "https://gitlab.com/smartlegionlab/smart-task-manager": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Sn1ped/Python-Tkinter-Messaging-App": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/soham-limhan/wordtopdfconverter": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/sos687www/cv-hybrid-interferogram-decoder": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/spectrelonewolf/conversor-simple-local": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Spet001/t_5_6_ff_editor": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/spit-fe/cse/tkinter-demo": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/spseol/prg-no/start-tkinter": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/spseol/prg-no/Tkinter-validace": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ssmmaa/curso2025-26/presenciaagentes": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ssmmaa/curso2025-26/primermcp": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Starodybczev/Quest-Master-Adventure-Generator": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/StefRe/dogtail": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/steve_speier/pyfanfretbrd": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/sthibaul/dogtail": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/stokito/pyrite": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/stormyowl/guides": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/supermoderno/q02_music": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/supyaeyee/python-oop-guide": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/svbcrypto/sfguide-data-engineering-with-snowpark-python": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/SwedishViking/footprintgenerator": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/swiecickib/swiecickis-grind": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/syedusama5556/PySilon-malware": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/synchrotron-soleil/control-system/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/sztaroszta/BGone": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "https://gitlab.com/sztaroszta/CombineXL": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "openpyxl"
+ },
+ "https://gitlab.com/sztaroszta/NetscapeGen": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "pandas"
+ },
+ "https://gitlab.com/sztaroszta/ShortcutLens": {
+  "status": "did not open",
+  "checked": "2026-12-28",
+  "why": "exited before opening a window: 1"
+ },
+ "https://gitlab.com/sztaroszta/VoidFinder": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "send2trash"
+ },
+ "https://gitlab.com/tapattan/python-desktop": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/tarenjk24/Tkinter-Designer": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, jinja2, requests"
+ },
+ "https://gitlab.com/tatsu_knitting/patronus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/taurus-org/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/tbensap18/examples": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/tbensap18/fbs-tutorial": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/textworker/legacy-python/textworker-tkinter": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "cairosvg, libtextworker, pygubu"
+ },
+ "https://gitlab.com/ThatGuyCodes605/pythonSnake": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/theahsancom/scripts-manager": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/thebeastunleashed/termux-gui-python-bindings": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/TheBigEye/python-os": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, psutil, tkintermapview, tkinterweb"
+ },
+ "https://gitlab.com/TheMaster1127/TrackmaniaMapInfoAnalyzer": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "requests"
+ },
+ "https://gitlab.com/theyink/MusicaTheoria": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "customtkinter, flask, matplotlib, numpy"
+ },
+ "https://gitlab.com/thia80.ferreira/task-manager-api": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "alembic, customtkinter, fastapi, jose, passlib"
+ },
+ "https://gitlab.com/thoschi/pydcviewer": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, PySimpleGUI, cv2, imutils, numpy"
+ },
+ "https://gitlab.com/timpoclast/lutris": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/toxicbishop/Music-with-python": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, customtkinter, pygame"
+ },
+ "https://gitlab.com/tpsi1023-ufcd5417/projeto-2-tkinter-quiz": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/trannguyenvu3482/iuh-yody-kttkpm": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/travers232/inventory": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "bcrypt, decouple, pydantic, sqlalchemy"
+ },
+ "https://gitlab.com/travers232/kingkoder": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/tsevis/Hipparchus": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "numpy, shapely"
+ },
+ "https://gitlab.com/tsevis/MacWhisperer": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "audioop, pyaudio, whisper"
+ },
+ "https://gitlab.com/uche-wealth/CLI-BLOG": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/uche-wealth/kairos-blog": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ugniussle/ytplaylistdownloaderpython": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/uiperpoy-group/ssh-remote-desktops": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Unity-Billal-mesloub/guiTest": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Uugyfgyb/paper-orchestra-studio": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/v1dhun/dns_traffic_analyzer": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/vahrum/patronus": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, customtkinter, fpdf"
+ },
+ "https://gitlab.com/vallsv/taurus": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/vbnin/RaspiClock": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "Tkinter, filelock"
+ },
+ "https://gitlab.com/VigilantCRS/experience-semantic-protocol_taoss": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ViktorToreRudolf/Apps/busng": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, matplotlib, numpy, pandas, scipy"
+ },
+ "https://gitlab.com/vitanzaasuntos/local-ai-lab": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Voldgalf/FixitPy": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Wahid7852/AutoInstaller_Proj": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/walukrypt/Intro-To-TKinter-Youtube-Course": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/wassim-devel/dogtail": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/wbarillon/tkinter_spa": {
+  "status": "did not open",
+  "checked": "2026-12-28",
+  "why": "ModuleNotFoundError: No module named 'tkinter_spa'"
+ },
+ "https://gitlab.com/wekan/trello-attachments-downloader": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/wessling75/story-bible-merger": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/williamcanin/tkcrud": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "mysql, tkcalendar"
+ },
+ "https://gitlab.com/windowmaker1/Windowmaker": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/winguilite/winguilite": {
+  "status": "may need Windows",
+  "checked": "2026-12-28",
+  "why": "exited before opening a window: None",
+  "windows_call": "WinGUILite.py:3"
+ },
+ "https://gitlab.com/wirandagilang/python-gui-clone-excel-file": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/wispsy/desktop-interface": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/xibuoya/Custom-Message-Box-python-library": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/xjq0721/3Dmigoto-Wheel-GUI-Python": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/xuandev/figma-design-toolkit": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/xxsazend12345/packaging-python-org": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/yamoahekow88/30-Days-Of-Python": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/yaroslavrape/pythonfuzz": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/YashThakkar/project-guide-manager": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/ydirson/dogtail": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/yenega/yenega": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, bcrypt, mysql, screeninfo"
+ },
+ "https://gitlab.com/yingshaoxo/flutter-ocr": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Yipi4ek123/ssh-remote-desktop": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/yt2sailor/calendar-py": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/yuanzhongqiao/Traffic-Signal-Violation-Detection-System": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, cv2, imageio, keras, numpy"
+ },
+ "https://gitlab.com/yujmo/pygubu": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "appdirs"
+ },
+ "https://gitlab.com/yusuf-emre-albayrak/python-desktop-note-encrypter": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/zentrocdot/unicode-emoji-export": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, cairo, gi, reportlab"
+ },
+ "https://gitlab.com/zkrdrd/pwgen": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/zmar_pub/twice-modular": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Znoj-Desktop/python-gui": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/Znoj-WEB/gitlabprojects": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/zohl/async-gui-ipython-kernel": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/zr_magdace/hangman_tkinter_python": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://gitlab.com/zzgeopty/resipy": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://salsa.debian.org/freddybobjo/pyside2": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://salsa.debian.org/hsbasu/simple-pwgen": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://salsa.debian.org/Linux77/dStorage": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "https://salsa.debian.org/python-team/packages/python-django-guid": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://salsa.debian.org/python-team/packages/python-guizero": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "https://salsa.debian.org/qt-kde-team/qt/pyside2": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://salsa.debian.org/science-team/python-pyqtgraph": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://salsa.debian.org/tcltk-team/ttkthemes": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, ttkwidgets"
+ },
+ "https://sourceforge.net/projects/alarm-clock-with-auto-alarm": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "pygame"
+ },
+ "https://sourceforge.net/projects/diskmize": {
+  "status": "did not open",
+  "checked": "2026-12-28",
+  "why": "ModuleNotFoundError: No module named 'PIL'"
+ },
+ "https://sourceforge.net/projects/e-srm": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://sourceforge.net/projects/free-csv-editor": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://sourceforge.net/projects/jocalculator": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://sourceforge.net/projects/jukebox": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://sourceforge.net/projects/molecular-weight-calculation": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "https://sourceforge.net/projects/peppermintos": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://sourceforge.net/projects/pocket-editor": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://sourceforge.net/projects/pyisocalc": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "https://sourceforge.net/projects/pylife-the-game-of-life": {
+  "status": "no license",
+  "checked": "2026-12-28"
+ },
+ "https://sourceforge.net/projects/screenframe-capture": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, pyautogui"
+ },
+ "https://sourceforge.net/projects/sdf-merger": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "rdkit"
+ },
+ "https://sourceforge.net/projects/simple-pomodoro-timer": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "https://sourceforge.net/projects/system-resource-monitor": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "matplotlib, plyer, psutil"
+ },
+ "https://sourceforge.net/projects/tapclock": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "https://sourceforge.net/projects/translate-gui": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "https://sourceforge.net/projects/volume-calculator-python": {
+  "status": "did not open",
+  "checked": "2026-12-28",
+  "why": "TclError: bitmap \"Images/volcon.ico\" not defined"
+ },
+ "https://sourceforge.net/projects/water-drop-method": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, cv2, matplotlib, nidaqmx, numpy"
+ },
+ "HuangJiaLian/HuanBu_Metronome": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "simpleaudio"
+ },
+ "huozhongbufan/a-share-toolkit": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PySide6, numpy"
+ },
+ "HuzPro/tk-uia": {
+  "status": "may need Windows",
+  "checked": "2026-12-28",
+  "why": "CalledProcessError: Command '['/usr/local/bin/python', 'probes/subclass_overhead.py', 'provided']' returned non-zero exi",
+  "windows_call": "probes/_widget_zoo.py:53"
+ },
+ "hxw-dream/codex-usage-strip": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "AttributeError: module 'ctypes' has no attribute 'WINFUNCTYPE'",
+  "windows_call": "codex_usage_overlay.py:97"
+ },
+ "iamAntimPal/SuiteSpot": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, bcrypt, mysql, tkcalendar"
+ },
+ "IAmNotEnder/Minecraft-But-Made-With-Python": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "Icarogamer2441/pytkinterui": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "ikeman32/EasyGui_TK_Project": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "Ilia-Shakeri/Password-Security-Checker": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "Ircama/tk_date_entry": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "IsraaXx/Customer-Segmentation-KMeans": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "pandas"
+ },
+ "itsmeamitesh01/screenring": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "fastapi, psutil, pydantic, uvicorn"
+ },
+ "jacobwilliams/vibegui": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "qtpy"
+ },
+ "jainnaitikdev/Metadata-Cleaner": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, docx, exifread, openpyxl, piexif"
+ },
+ "jaja1620/photo-mole-game": {
+  "status": "may need Windows",
+  "checked": "2026-12-28",
+  "why": "RuntimeError: 未找到技能载荷目录（skill_payload/photo-mole-game）",
+  "windows_call": "installer/photo_mole_installer.py:452"
+ },
+ "jameel066/sentinel": {
+  "status": "may need Windows",
+  "checked": "2026-12-28",
+  "why": "zen runpy>\", line 294, in run_path File \"<frozen runpy>\", line 98, in _run_module_code File \"<frozen runpy>\", line 88, i",
+  "windows_call": "sentinel.py:214"
+ },
+ "jamesccupps/k5-studio": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "exited before opening a window: K5 Studio is Windows only.",
+  "windows_call": "k5studio/gui.py:1129"
+ },
+ "jamesccupps/mpk-mini-iv-tools": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "exited before opening a window: MPK Macro Studio is Windows only (it uses winmm and SendInput).",
+  "windows_call": "audio_test.py:20"
+ },
+ "jark006/FtpServer": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "OpenSSL, PIL, asynchat, asyncore, pystray"
+ },
+ "jarred-new/ytBro": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "yt_dlp"
+ },
+ "javoh1837-web/ml-antivirus": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "joblib, numpy, sklearn"
+ },
+ "jdsteel61/desktop-todo": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "JeffWang0325/Image-Identification-for-Self-Driving-Cars": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, cv2, easygui, flask, joblib"
+ },
+ "jeremystevens/pure-python-game-engine": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "JohanEstebanCuervo/tkinter_form": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "JohnM2809/YouScribe": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "jolders/devnetnode": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, customtkinter, mysql, netmiko, numpy"
+ },
+ "JourneyCodesAyush/PDF-Toolkit": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, PyPDF2, customtkinter"
+ },
+ "JoyM268/centralized-lab-management-system": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "paramiko, scapy"
+ },
+ "JuanManuelFriasCortes/SIGP-Loan-Management-System": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "openpyxl, sqlalchemy"
+ },
+ "JulianChia/ADP": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, numpy"
+ },
+ "junglin830/deskpop": {
+  "status": "may need Windows",
+  "checked": "2026-12-28",
+  "why": "exited before opening a window: 2",
+  "windows_call": "deskpop.py:54"
+ },
+ "jwat1461/pouchdown": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "K-Vabolis/Image-Converter": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "KagurazakaChizuru/dafeiyu-live-notify": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "AttributeError: module 'ctypes' has no attribute 'windll'",
+  "windows_call": "games.py:137"
+ },
+ "KaiFelixBennett/powermeter": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "cairo, gi"
+ },
+ "kejjtoli/DragDropTK": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, pynput"
+ },
+ "Kezyoow/local-llm-chat": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "KGcodexX/Inventory-System---OPEN-SOURCE": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, fpdf, google, gspread, matplotlib"
+ },
+ "kjungmo/amr_stack": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "numpy, yaml"
+ },
+ "kkm6744/rowvista": {
+  "status": "did not open",
+  "checked": "2026-12-28",
+  "why": "exited before opening a window: 2"
+ },
+ "kp147852-droid/Math-helper-desktop": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "sympy"
+ },
+ "KpihX/tkinter_kit": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "kubaam/Text-Master-360-py": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "kujirahand/tkeasygui-python": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, pyperclip, pytest, toml"
+ },
+ "Kunhtrats/ClipForge": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "l453rp0mm35/Airtable2Backup": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "LANSGANBS/LLM-Eval": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, bs4, matplotlib, numpy, requests"
+ },
+ "LeeLeeLeez/altium-tools": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "LionKimbro/tkintertester": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "loanelly/l-triggerbot-cs2": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "LogOne87/Ritm": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "lore0101/KitsuneApp": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PySide6"
+ },
+ "LucasZeon/GeradorDeQuinquenio": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "dateutil, openpyxl, pandas"
+ },
+ "Lucus-dot/3gpp-tdoc-downloader": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "LYL-Z/avenger": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "MadGamerHD/GTA-TXD-Merger": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "mahadev0811/BilledIn": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, barcode, keyboard, svgwrite, win32api"
+ },
+ "mahadev0811/MissingPersonDetector": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, cv2, deepface, pandas, tkcalendar"
+ },
+ "ManHinnn0509/tk-yt-downloader": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, pytubefix, requests"
+ },
+ "ManzoLogica/VP2Ledger": {
+  "status": "may need Windows",
+  "checked": "2026-12-28",
+  "why": "exited before opening a window: error: please give the station address with --host (see --help)",
+  "windows_call": "src/vp2ledger/ledger.py:46"
+ },
+ "marduk191/z-image-distillation-trainer": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "diffusers, numpy, peft, torch, tqdm"
+ },
+ "mashhood-dev/SpenkerPython": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "tkcalendar"
+ },
+ "Mason-Dino/CTk-themes": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "customtkinter"
+ },
+ "matesh/mqttk": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "paho"
+ },
+ "MatinAfzal/IRIS-GUI": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, customtkinter, numpy, pandas, sklearn"
+ },
+ "matinapap/Pong-Game-Python": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "maximelonguepe/gwolves-battery-overlay": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "AttributeError: module 'ctypes' has no attribute 'WinDLL'",
+  "windows_call": "gwolves_battery/desktop.py:19"
+ },
+ "mccrypt1/Xbox-Controller-To-Lovense": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "AttributeError: module 'ctypes' has no attribute 'windll'",
+  "windows_call": "core.py:318"
+ },
+ "mdimasprasetyo/UniversalFileComparisonTool": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "mehdirzfx/imglab": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "cv2, numpy"
+ },
+ "mertkilic0111/a4-photo-pdf": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, tkinterdnd2"
+ },
+ "metinakyel21-max/esp32-air-drawing": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, serial"
+ },
+ "mhmdrzanouriyani/monitor-screen-glitch": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "mhmedreded-ai/numerical-methods-toolkit-core6": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "customtkinter, numpy, sympy, tabulate"
+ },
+ "Mizogg/Bitcoin-Private-Key-Search-Tool": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "bloomfilter, numpy"
+ },
+ "mlosavio/CodeAgentMonitor": {
+  "status": "may need Windows",
+  "checked": "2026-12-28",
+  "why": "exited before opening a window: 2",
+  "windows_call": "cam.py:104"
+ },
+ "Moaijay/claude-workbench": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "mohammad-hussein-dev/precision-click": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "pynput"
+ },
+ "MohammadAmin-Hosseini/rna-sequence-analyzer": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "Mohammadtcccfcy/login-page": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "morteza323/attendance-management-system": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "fastapi, pandas, pydantic, ttkbootstrap"
+ },
+ "MortisBTD/antigravity-patcher": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "moxer-mmh/TimeTracker": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "tkcalendar"
+ },
+ "MR-Axel/folder-weight": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "MrMamamia/NIM-CONSOLE": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "MuhammadRidhaRezeki/Keylogger-Lab": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "MUOUKK/ukk-optimize": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "MuradIsazade777/PixelRunner": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "Natuworkguy/InGame": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "Nele117/FastIP": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "Nextrich/gui_ui": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "nicotrilles/file_sorter_app": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "niki-nakamura/tanto-mgmt": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "Nino-11/password-generator": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "cryptography"
+ },
+ "nixrajput/inventory-management-system": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "cx_Oracle, fpdf, tkcalendar"
+ },
+ "NmediaCloud/smart-mirror-backup": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "NockiDevTech/pyui": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "django"
+ },
+ "normalpersonlaona/ai-huaci": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "AttributeError: module 'ctypes' has no attribute 'windll'",
+  "windows_call": "main.py:352"
+ },
+ "NotVirusTotal/moderntkinter": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "nurlan-aliyev/RestaurantManagementSystem": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, bs4, database"
+ },
+ "OctaDist/OctaDist": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "matplotlib, mpl_toolkits, numpy, plotly, py3Dmol"
+ },
+ "Octonove/octonove-core": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "octoprocessor/Nif-Vertex-Processor": {
+  "status": "did not open",
+  "checked": "2026-12-28",
+  "why": "exited before opening a window: 2"
+ },
+ "ogmaxence/csv-tool": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "OhayoRINK/Bubblin-Capture": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, keyboard, matplotlib, numpy, pandas"
+ },
+ "Omophagos/International-Dollar": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, PyPDF2, base58, cryptography, pyautogui"
+ },
+ "OneTrain2005/NodePy": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "openHacking/PyDeskUI": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, yt_dlp"
+ },
+ "OpenSoftware-World/AdWMGUI": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, pyappdevkit, pystray"
+ },
+ "org-org-org/ImageDownloader": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "pailgrape/nvidia-ai-monitor": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, serial"
+ },
+ "ParthJadhav/Tkinter-Designer": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, jinja2, requests"
+ },
+ "pathev/ChessTrainer": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, chess, scipy"
+ },
+ "PerthGoat/SuperTextNodeEdit": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "Pey1364/barkav-desktop": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, jdatetime"
+ },
+ "PoisonXploIT/cofre": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "cryptography"
+ },
+ "potatoesarenotdumb/cornerpad-studio": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "AttributeError: module 'ctypes' has no attribute 'windll'",
+  "windows_call": "src/actions.py:7"
+ },
+ "Pranjal360Agarwal/ApnaBharat-Bus-Booking-Reservation-System": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, customtkinter, django, mysql, opencage"
+ },
+ "prashant-g0/bookstore-management-system-sqlite3-mini-project": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "PrathameshDhande22/Student-Management-System-in-Python": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, TkToolTip, mysql, tkcalendar"
+ },
+ "PrometheanLink/Transcribe-pro": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "pydub"
+ },
+ "pruka/convertIMGtoPDF": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "img2pdf, tkinterdnd2"
+ },
+ "pShawnYKH/Password-Manager-Project": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "Public-Domain-Laboratories/TkInter_Notepad": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "PZhR07/ShopDesk": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "persiantools"
+ },
+ "QAZIMAAZARSHAD/Income-Tax-Calculator": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "fpdf, pyglet"
+ },
+ "qlmq/GridResourceMonitor": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "AttributeError: module 'ctypes' has no attribute 'WinDLL'",
+  "windows_call": "app/__init__.py:38"
+ },
+ "quack-tic/bookbinder": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "Qwejay/Qflow": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, pyautogui, pynput"
+ },
+ "qwer007xxs/macro-recorder": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "RaffaeleFiorillo/APPythonix": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "customtkinter"
+ },
+ "ragardner/tksheet": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "raghul1822/Tkinter_Expense_Tracker": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "raguramrrp/90-days-90-projects-day-03-intelligent-file-organizer": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "pandas"
+ },
+ "rajeevperli666/FlightBookingSystem-PythonGUI": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "ramzgrowthlab/quick-dock-launcher": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "ImportError: cannot import name 'windll' from 'ctypes' (/usr/local/lib/python3.14/ctypes/__init__.py)",
+  "windows_call": "quickdock.py:16"
+ },
+ "RandyGraham/Python-TKML": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "rdbende/Sun-Valley-ttk-theme": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "RealAoss/briefdesk": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "remy1777/TkinterCalculator-main": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "Reniel-Relearn/life-creation": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "reshmaharidhas/Basic-Calculator": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "rhettadam/CSVUE": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, duckdb, matplotlib, numpy, pandas"
+ },
+ "RhetTbull/guitk": {
+  "status": "did not open",
+  "checked": "2026-12-28",
+  "why": "exit code 0"
+ },
+ "rhitamcoder/wpmify": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "RicardoeeE/deskglance": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "ModuleNotFoundError: No module named 'winreg'",
+  "windows_call": "src/deskglance/app.py:462"
+ },
+ "rigvedmaanas/CustomTkinterBuilder": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "CustomtkinterCodeViewer, PIL, PyInstaller, customtkinter, darkdetect"
+ },
+ "RMANOV/algorithmic-arts": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "RMNO21/MovieSorting": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "RobertJN64/TKinterModernThemes": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "rootCircle/Zoom-AutoRecorder": {
+  "status": "did not open",
+  "checked": "2026-12-28",
+  "why": "exited before opening a window: None"
+ },
+ "ruidegua/se-ellipsometry": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "matplotlib, numpy, pandas, refellips, refnx"
+ },
+ "SagarBiswas-MultiHAT/SecureBankingSystem": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "argon2"
+ },
+ "Sahil1719/lumina-79g": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "AttributeError: module 'ctypes' has no attribute 'WINFUNCTYPE'",
+  "windows_call": "app.py:30"
+ },
+ "salmanrahman7/File-Organizer-App": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "Sanderovich2/PromptWizard": {
+  "status": "may need Windows",
+  "checked": "2026-12-28",
+  "why": "exited before opening a window: 1",
+  "windows_call": "promptwizard/autostart.py:24"
+ },
+ "sansan0/ai-code-context-helper": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, charset_normalizer, pynput, pystray"
+ },
+ "sansan0/netease-note-backup": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, aiohttp, bs4, playwright"
+ },
+ "SciKit-Surgery/imshowTk": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "cv2"
+ },
+ "ScriptedChicken/TKinter-Manager": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "sebasj13/TopasGraphSim": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, customtkinter, matplotlib, numpy, pymedphys"
+ },
+ "shaoyeaichangge/agent-task-hud": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "shed-crypto/grafgit": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "shito666/lithophane-studio": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, numpy"
+ },
+ "shokoe/RomGoGetter": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "shreyamalogi/Intelligent-Travel-Recommendation-Engine": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "matplotlib, numpy, pandas, sklearn"
+ },
+ "Sieep-Coding/spark": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "matplotlib, sv_ttk, watchdog"
+ },
+ "simon-milata/TkinterOS": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "simone-caravetta/Reciproca": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "selenium, webdriver_manager"
+ },
+ "SmallHorseBrother/ai-cli-chat-search": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "smsiebe/tkgis": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, customtkinter, geopandas, matplotlib, numpy"
+ },
+ "Snelli-1/Snelli-Graphical-AVR-Miner": {
+  "status": "did not open",
+  "checked": "2026-12-28",
+  "why": "exited before opening a window: 1"
+ },
+ "Stewart86/roadtaxTracker": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "peewee"
+ },
+ "streanger/tkinter-fonts-viewer": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "pkg_resources"
+ },
+ "Sturdy-Thimble/Simple-Solitaire": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "stwdhfs/python-snake": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "SufiyanAasim/smart-study-planner": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "sunwicked/adbGUI": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "taha-zaidii/Synapse": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "TarikurRahmann/Coffee-Shop-Management-System": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "TeenageMutantCoder/Alarm-Clock": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, pygame"
+ },
+ "the-pythonist/tkinter_dndr": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "theBullfish/GritBoxOPS-DupeSweep": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "Thedaybreak0117/tk-ui-lint": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "theyonecodes/CISO-Auditor": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "Thiagolzz/Sistema-Financeiro-CRUD-THDEV": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "tiiow-fedora/ti83-basic-interpreter": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "timele555/hp-p1007-printer-controller": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "AttributeError: module 'ctypes' has no attribute 'WinDLL'",
+  "windows_call": "app.py:259"
+ },
+ "ttxl314/DanduPet": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "tushar05v/Simple-scientific-calculator": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "Umair-Farooque/SpareParts-Management-System": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, PyQt6, barcode"
+ },
+ "upreti-abiral/To-Do-List-App": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "uutgi/quotaline": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "vanstrouble/fitzone": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "argon2, customtkinter, prettytable, sqlalchemy"
+ },
+ "vasyl-tihai/claude-quota-widget": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "ModuleNotFoundError: No module named 'winreg'",
+  "windows_call": "common.py:13"
+ },
+ "vednig/shadowTk": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "numpy"
+ },
+ "VGokulsai/cloud-pet": {
+  "status": "may need Windows",
+  "checked": "2026-12-28",
+  "why": "RuntimeError: could not read /work/app/vault/Threads/Outreach.md: [Errno 2] No such file or directory: '/work/app/vault/",
+  "windows_call": "hotkeys.py:106"
+ },
+ "VishalChoubey1019/Sorting-Visualizer": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "Vladyk-Oladyk/Risk-Management-Forex": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "volobado/chatgpt-codex-usage-widget": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "AttributeError: module 'ctypes' has no attribute 'WinDLL'",
+  "windows_call": "codex_usage/chrome.py:24"
+ },
+ "Voltur792/sleep-pause-timer": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL"
+ },
+ "wairas/happy-tools-tkinter": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, Tkinter, matplotlib, numpy, opex"
+ },
+ "weilizhe8-del/claude-code-traffic-light": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "WG73/claude-token-usage": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "Wicked34/PCStorageCleaner": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "send2trash"
+ },
+ "Wulian233/hidpi-tk": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "ww330115/token-ledger": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "AttributeError: module 'ctypes' has no attribute 'WINFUNCTYPE'",
+  "windows_call": "token_ledger.py:1086"
+ },
+ "xanthium-enterprises/python-tkinter-ttkbootstrap-csv-text-file-data-logger-arduino": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "serial, ttkbootstrap"
+ },
+ "xmonader/tkraft": {
+  "status": "no way to start it found",
+  "checked": "2026-12-28"
+ },
+ "Yamil-Serrano/Zypher-Lite": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "customtkinter, darkdetect, yt_dlp"
+ },
+ "yannprada/tk_time_picker": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "yashIT16/yash-xss-framework": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "bs4, customtkinter, requests, urllib3"
+ },
+ "Yashwanthraja21/Agam": {
+  "status": "not tkinter",
+  "checked": "2026-12-28"
+ },
+ "ygy2200/NicSwitch": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "YisusChrist/spankbang-dl": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "bs4, cloudscraper, core_helpers, inquirer, requests"
+ },
+ "yuzhihan-01/WinMemoryBooster": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "AttributeError: module 'ctypes' has no attribute 'WinDLL'",
+  "windows_call": "memory_api.py:19"
+ },
+ "Zeray-World/StartupSheriff": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "ModuleNotFoundError: No module named 'winreg'",
+  "windows_call": "StartupSheriff.py:40"
+ },
+ "Zeray-World/WinMemTidy": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "AttributeError: module 'ctypes' has no attribute 'WinDLL'",
+  "windows_call": "mt_app.py:63"
+ },
+ "ZetaMap/Kandinsky-Numworks": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "ion, sdl2"
+ },
+ "zFa3/Connect-4": {
+  "status": "too small",
+  "checked": "2026-12-28"
+ },
+ "zhao1136-art/SleepPostponeTool": {
+  "status": "needs Windows",
+  "checked": "2026-12-28",
+  "why": "AttributeError: module 'ctypes' has no attribute 'windll'",
+  "windows_call": "app.py:62"
+ },
+ "zieang88888/rail-contactor-analyzer": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, customtkinter"
+ },
+ "zyf722/wintoucher": {
+  "status": "needs packages",
+  "checked": "2026-12-28",
+  "why": "PIL, pynput, pystray"
+ }
+}

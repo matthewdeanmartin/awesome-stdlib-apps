@@ -1,6 +1,7 @@
-# Other people's apps. The owner approved this list on 2026-12-27. Nobody has reviewed the code.
+# Other people's apps. The owner approved 184 on 2026-12-27 and 46 on 2026-12-28. Nobody has reviewed the code.
 #
-# repo               owner/name on GitHub
+# repo               owner/name on GitHub, or the whole address on another host
+# clone_url          if it isn't the address with .git on the end
 # module or script   how it starts, as in apps.toml
 # title, category, description   written for this site. No full stop at the end of the description
 # needs              other software, hardware or accounts for its main job
@@ -1617,4 +1618,410 @@ description = "Turn a screenshot of a formula into LaTeX"
 license = "MIT"
 needs = "a DeepSeek API key"
 system = "Windows"
+language = "Chinese"
+
+[[app]]
+repo = "https://gitlab.com/andy-freund/faas-solid-backup-tool"
+module = "faas_backup"
+folder = "src"
+args = ["gui"]
+title = "FaaS Solid Backup Tool"
+category = "Files and folders"
+description = "Back up an external drive to a bigger one, resume if interrupted, and verify the copy"
+license = "MIT"
+language = "German, English"
+
+[[app]]
+repo = "https://gitlab.com/Bocaletto-Luca/FileIntegrityChecker"
+script = "main_eng.py"
+title = "File Integrity Checker"
+category = "System and security"
+description = "Hash the files in a folder, then check later whether any have changed"
+license = "AGPL-3.0"
+system = "Linux"
+
+[[app]]
+repo = "https://gitlab.com/EmanueleCAS/assistente"
+script = "myAssistente5_4.py"
+title = "myAssistente"
+category = "Notes, tasks and time"
+description = "Type commands to an assistant that remembers notes and opens files, programs and websites"
+license = "CC-BY-4.0"
+
+[[app]]
+repo = "https://gitlab.com/FranzBias/App-Analyzer-Installer"
+script = "app-analyzer-installer.py"
+title = "App Analyzer Installer"
+category = "System and security"
+description = "Save a list of the apps installed on a Linux computer and reinstall them on another"
+license = "MIT"
+needs = "administrator rights to reinstall apps"
+system = "Linux"
+language = "Italian"
+
+[[app]]
+repo = "https://gitlab.com/grubberdubber/inventer"
+script = "main.py"
+title = "INVENTER"
+category = "Money and business"
+description = "Track a supermarket's stock, movements and low-stock alerts"
+license = "MIT"
+language = "Spanish"
+
+[[app]]
+repo = "https://gitlab.com/hope8hope/Desktop-Time-Tracker-Python-Tkinter-SQLite"
+script = "main.py"
+title = "Desktop Time Tracker"
+category = "Notes, tasks and time"
+description = "Time your work by project, correct entries by hand and export them as CSV"
+license = "MIT"
+
+[[app]]
+repo = "https://gitlab.com/ijxp-group/NoteIDE"
+script = "main.py"
+title = "NoteIDE"
+category = "Developer tools"
+description = "Edit and run code in a small offline editor with syntax highlighting"
+license = "Unlicense"
+
+[[app]]
+repo = "https://gitlab.com/jamamjadalone/episode-renamer"
+script = "episode_renamer.py"
+title = "Episode Renamer"
+category = "Files and folders"
+description = "Rename a folder of TV episodes in one go, with a preview first"
+license = "MIT"
+
+[[app]]
+repo = "https://gitlab.com/kreezxil/Json-Studio"
+script = "json-studio.py"
+title = "JSON Studio"
+category = "Developer tools"
+description = "Edit, search, check and format JSON files as a tree"
+license = "MIT"
+
+[[app]]
+repo = "https://gitlab.com/leolynn7/video-stream-downloader"
+script = "video_stream_downloader.py"
+title = "Video Stream Downloader"
+category = "Music, video and pictures"
+description = "Save a video stream from its address as an MP4 file"
+license = "MIT"
+needs = "FFmpeg"
+
+[[app]]
+repo = "https://gitlab.com/mf235/text-bulk-replacer"
+script = "text-bulk-replacer.py"
+title = "Text Bulk Replacer"
+category = "Text and documents"
+description = "Find and replace text across a folder of files, after a preview of every line that would change"
+license = "MIT"
+language = "Japanese"
+
+[[app]]
+repo = "https://gitlab.com/smalltux/mood"
+script = "mood.py"
+title = "Mood"
+category = "Text and documents"
+description = "Search for an emoji by name or keyword and copy it"
+license = "GPL-2.0-only"
+
+[[app]]
+repo = "https://gitlab.com/sztaroszta/FolderForge"
+script = "folder_forge.py"
+title = "FolderForge"
+category = "Files and folders"
+description = "Create a tree of folders from a CSV file, or sort loose files into folders"
+license = "AGPL-3.0"
+
+[[app]]
+repo = "https://gitlab.com/tsevis/gh2ghx"
+script = "main.py"
+title = "gh2ghx"
+category = "Science and engineering"
+description = "Convert Grasshopper .gh files into readable .ghx XML"
+license = "MIT"
+
+[[app]]
+repo = "https://gitlab.com/wispsy/clownfish"
+module = "clownfish"
+folder = "src"
+title = "Clownfish"
+category = "Developer tools"
+description = "Use a shell in a terminal with tabs, split panes and SSH sessions"
+license = "MIT"
+system = "Linux and macOS"
+
+[[app]]
+repo = "https://gitlab.com/xmc672/farkle"
+script = "main.py"
+title = "Farkle"
+category = "Games"
+description = "Play the dice game Farkle against another person or the computer"
+license = "GPL-3.0"
+
+[[app]]
+repo = "985ch/gui-runner"
+module = "gui_runner.main"
+folder = "src"
+title = "GUI Runner"
+category = "Developer tools"
+description = "Give your Python and Node.js scripts a form for their settings, described in a JSON file"
+license = "MIT"
+
+[[app]]
+repo = "jtao/pandoc_gui"
+script = "gui.py"
+title = "Pandoc GUI"
+category = "Text and documents"
+description = "Convert documents between Word, Markdown, HTML and dozens of other formats"
+license = "MIT"
+needs = "Pandoc"
+
+[[app]]
+repo = "KamiyaK/tenugui"
+module = "tenugui.ui"
+folder = "src"
+title = "Tenugui"
+category = "Data and statistics"
+description = "Clean up inconsistent spellings and units in a CSV file, using rules you can check"
+license = "MIT"
+language = "Japanese"
+
+[[app]]
+repo = "https://codeberg.org/hojak/Hex"
+script = "src/Main.py"
+title = "Hex"
+category = "Games"
+description = "Play the board game Hex against a person or the computer"
+license = "AGPL-3.0"
+
+[[app]]
+repo = "https://codeberg.org/knt47/timgres"
+module = "timgres"
+args = ["--gui"]
+title = "timgres"
+category = "Game tools"
+description = "View and export the levels, pictures and animations in The Incredible Machine games"
+license = "CC0-1.0"
+needs = "files from a copy of the game"
+
+[[app]]
+repo = "https://framagit.org/Skippythekangoo/AutoTowersGeneratorOpenscadPrusaslicer"
+script = "src/autotowers.py"
+title = "AutoTowersGenerator"
+category = "Science and engineering"
+description = "Make test towers that show the best temperature, speed and flow for a 3D printer"
+license = "AGPL-3.0"
+needs = "OpenSCAD and PrusaSlicer"
+language = "French"
+
+[[app]]
+repo = "authorsauravkushwaha/smart-calendar"
+script = "main.py"
+title = "SmartCal"
+category = "Notes, tasks and time"
+description = "Keep events and birthdays in an offline calendar that also shows this day in history"
+license = "MIT"
+
+[[app]]
+repo = "Awesomeav23/FutureForge"
+script = "main.py"
+title = "FutureForge"
+category = "Learning"
+description = "Answer four questions and see which of 508 careers fit a high school student"
+license = "MIT"
+
+[[app]]
+repo = "bidarx/ctxslice"
+module = "ctxslice"
+folder = "src"
+args = ["--gui"]
+title = "ctxslice"
+category = "AI tools"
+description = "Pack a code repository into one file for an AI model, with secrets removed"
+license = "MIT"
+
+[[app]]
+repo = "blue0x1/mystickeys"
+module = "mystickeys.gui"
+title = "MysticKeys"
+category = "System and security"
+description = "Set the colors and effects of an MSI laptop keyboard"
+license = "MIT"
+needs = "an MSI laptop with a color keyboard, and administrator rights"
+system = "Linux"
+
+[[app]]
+repo = "CK439224/sql-trainer-sandbox"
+module = "app.main"
+title = "SQL Trainer Sandbox"
+category = "Learning"
+description = "Learn SQL with 24 lessons and 138 exercises on practice databases"
+license = "MIT"
+
+[[app]]
+repo = "fdragowski480677/sysguard"
+module = "sysguard.gui"
+title = "sysguard"
+category = "System and security"
+description = "Look for signs of keyloggers and other threats on your own Linux computer, without changing anything"
+license = "MIT"
+system = "Linux"
+
+[[app]]
+repo = "giamiester/ace-gotchi"
+script = "main.py"
+title = "Ace Gotchi"
+category = "Games"
+description = "Look after a pixel-art fighter plane as a virtual pet"
+license = "MIT"
+system = "Windows"
+hide_screenshot = true
+
+[[app]]
+repo = "ilxstudio/ILX-Launcher"
+script = "main.py"
+title = "ILX Launcher"
+category = "Developer tools"
+description = "Run, reload, test and profile a Python desktop app from one window"
+license = "MIT"
+
+[[app]]
+repo = "KarimBk7/Wordle-Solver"
+script = "main.py"
+title = "Wordle Solver"
+category = "Game tools"
+description = "List the words still possible from the colors in a Wordle round"
+license = "MIT"
+
+[[app]]
+repo = "kritagyadubey/EzSort"
+module = "ezsort.gui"
+title = "EzSort"
+category = "Files and folders"
+description = "Sort a messy folder into subfolders without deleting or overwriting anything"
+license = "MIT"
+
+[[app]]
+repo = "krushannagori/LinkVault"
+module = "linkvault"
+folder = "src"
+title = "LinkVault"
+category = "System and security"
+description = "Keep private bookmarks in a file locked with a master password"
+license = "MIT"
+
+[[app]]
+repo = "malinkin-s/finnpower-counter"
+module = "finnpower_counter.gui"
+title = "Part Completion Tracker"
+category = "Science and engineering"
+description = "Track which parts of a shift's work a CNC punching machine has finished"
+license = "MIT"
+needs = "program files from a Finn-Power machine"
+
+[[app]]
+repo = "Mustafacelikk13/ieee754-visualizer"
+script = "main.py"
+title = "IEEE 754 Visualizer"
+category = "Learning"
+description = "See, step by step, how a computer stores a decimal number"
+license = "MIT"
+language = "Turkish"
+
+[[app]]
+repo = "nolchhonleang/Leang-s_Block_Game"
+script = "Leang's_Block_Game.py"
+title = "Leang's Blocks"
+category = "Games"
+description = "Arrange falling blocks to clear lines"
+license = "MIT"
+
+[[app]]
+repo = "ouns-ous/taskflow-desktop"
+script = "main.py"
+title = "TaskFlow Studio"
+category = "Notes, tasks and time"
+description = "Plan tasks on a list or Kanban board, with a focus timer and statistics"
+license = "MIT"
+
+[[app]]
+repo = "Rudra070707/Python-File-Organizer"
+script = "src/gui.py"
+title = "File Organizer"
+category = "Files and folders"
+description = "Sort files by rules, find duplicates, and undo any move"
+license = "MIT"
+
+[[app]]
+repo = "SamZewdu/tidy"
+module = "tidy.gui"
+folder = "src"
+title = "tidy"
+category = "Files and folders"
+description = "Sort a folder by simple rules, with a preview and undo"
+license = "MIT"
+
+[[app]]
+repo = "Semzarar/korean-isbn-scraper"
+script = "isbn_lookup.py"
+args = ["--gui"]
+title = "Korean ISBN Lookup"
+category = "Text and documents"
+description = "Look up Korean books by ISBN and copy the titles, authors and prices as CSV"
+license = "GPL-3.0"
+
+[[app]]
+repo = "silwal204/OzZoo"
+script = "main.py"
+title = "OzZoo"
+category = "Games"
+description = "Run an Australian zoo for 30 days, one turn at a time"
+license = "MIT"
+
+[[app]]
+repo = "terezakohutova/kocicka"
+script = "kocicka.py"
+title = "Kočička"
+category = "Notes, tasks and time"
+description = "Keep a desktop cat that counts your working time and reminds you to take breaks"
+license = "MIT"
+language = "Czech"
+
+[[app]]
+repo = "victormayor/sc3k_unradio"
+module = "sc3k_unradio.gui"
+title = "SC3K Unradio"
+category = "Game tools"
+description = "Remove permanent radiation from a saved SimCity 3000 city"
+license = "MIT"
+needs = "a SimCity 3000 saved city"
+
+[[app]]
+repo = "vikashdear5-afk/Super-Notepad-Python"
+script = "NOTEPAD.PY"
+title = "Super Notepad"
+category = "Text and documents"
+description = "Write plain text with find and replace, recent files and font choices"
+license = "MIT"
+
+[[app]]
+repo = "YeChenglin8888/content-to-qa"
+module = "content_to_qa.gui"
+folder = "src"
+title = "Content to QA"
+category = "AI tools"
+description = "Turn a file of texts into questions and answers for training an AI model"
+license = "MIT"
+needs = "an AI model server or API key"
+language = "Chinese"
+
+[[app]]
+repo = "Zeray-World/FileChunker"
+script = "文件分块器.py"
+title = "FileChunker"
+category = "Files and folders"
+description = "Split a large file into parts, with a script that joins and checks them"
+license = "MIT"
 language = "Chinese"

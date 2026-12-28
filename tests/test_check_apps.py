@@ -7,6 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 
 import check_apps
 import find_candidates
+import forges
 
 
 def block(*lines):
@@ -62,8 +63,46 @@ class SourceTests(unittest.TestCase):
         self.assertEqual(found["third_party"], [])
         self.assertEqual(found["starts"], [{"script": "main.py"}])
 
+    def test_finds_package_in_src(self):
+        with tempfile.TemporaryDirectory() as name:
+            package = Path(name) / "src" / "app"
+            package.mkdir(parents=True)
+            (package / "__init__.py").touch()
+            (package / "__main__.py").write_text("import tkinter\n", encoding="utf-8")
+            self.assertEqual(find_candidates.read_source(Path(name))["starts"], [{"module": "app", "folder": "src"}])
+
     def test_reports_third_party(self):
         self.assertEqual(self.read(main="import tkinter\nimport customtkinter\n")["third_party"], ["customtkinter"])
+
+
+class ForgeTests(unittest.TestCase):
+    def test_names(self):
+        self.assertEqual(check_apps.repo_name("a/b.c"), "a__b.c")
+        self.assertEqual(check_apps.repo_name("https://gitlab.com/a/sub/b"), "gitlab.com__a__sub__b")
+
+    def test_addresses(self):
+        self.assertEqual(forges.split_address("https://www.gitlab.com/a/b/-/tree/main"), ("gitlab.com", "a/b"))
+        self.assertEqual(forges.split_address("https://codeberg.org/a/b.git"), ("codeberg.org", "a/b"))
+        for bad in ("ext::sh -c x", "git@github.com:a/b.git", "https://example.com/", "https://gitlab.com/a/--b c"):
+            self.assertEqual(forges.split_address(bad), ("", ""), bad)
+
+    def test_license_from_clone(self):
+        with tempfile.TemporaryDirectory() as name:
+            self.assertEqual(find_candidates.find_license(Path(name)), "")
+            (Path(name) / "COPYING").write_text("GNU GENERAL PUBLIC LICENSE\n   Version 3, 29 June 2007", encoding="utf-8")
+            self.assertEqual(find_candidates.find_license(Path(name)), "GPL-3.0")
+
+
+class WindowsTests(unittest.TestCase):
+    def test_how_sure(self):
+        with tempfile.TemporaryDirectory() as name:
+            main = Path(name) / "main.py"
+            main.write_text("import tkinter\n", encoding="utf-8")
+            self.assertEqual(find_candidates.failure("module 'ctypes' has no attribute 'windll'", Path(name)), "needs Windows")
+            self.assertEqual(find_candidates.failure("exit code 1", Path(name)), "did not open")
+            main.write_text("import tkinter\nimport winreg\n", encoding="utf-8")
+            self.assertEqual(find_candidates.failure("exit code 1", Path(name)), "may need Windows")
+            self.assertEqual(find_candidates.windows_call(Path(name)), "main.py:2")
 
 
 class ScreenshotTests(unittest.TestCase):

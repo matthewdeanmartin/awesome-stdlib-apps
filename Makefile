@@ -3,6 +3,9 @@ PYTHON_VERSION ?= 3.14
 PYTHON = $(UV) run --no-project --python $(PYTHON_VERSION) python
 PORT ?= 8000
 APPS ?=
+IN ?=
+AGAIN ?=
+EVERYTHING ?=
 
 .PHONY: help check-apps check-apps-here find-apps readme gha-lock gha-check install assets html publish check serve test clean
 
@@ -11,7 +14,7 @@ help:
 	@echo '  make check-apps                  open every app in apps.toml, in Docker'
 	@echo '  make check-apps APPS="pip_ui"    check only these apps'
 	@echo '  make check-apps-here APPS="x"   open a trusted app on this computer instead'
-	@echo '  make find-apps                   look for other apps on GitHub, for review'
+	@echo '  make find-apps                   look for other apps on GitHub and elsewhere, for review'
 	@echo 'Site'
 	@echo '  make readme                      write README.md from content/apps'
 	@echo '  make install                     install the site tools'
@@ -31,7 +34,7 @@ check-apps-here:
 	$(PYTHON) tools/check_apps.py --local $(APPS)
 
 find-apps:
-	$(PYTHON) tools/find_candidates.py
+	$(PYTHON) tools/find_candidates.py $(if $(IN),--in $(IN)) $(if $(AGAIN),--again) $(if $(EVERYTHING),--everything)
 
 test:
 	$(PYTHON) -m unittest discover -s tests
@@ -52,6 +55,7 @@ publish: assets
 	$(UV) run pelican content -s publishconf.py
 
 readme:
+	$(PYTHON) scripts/write_pages.py
 	$(PYTHON) scripts/write_readme.py
 
 check: test html

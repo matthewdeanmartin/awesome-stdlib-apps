@@ -1,4 +1,4 @@
-# Settings for "make find-apps", which looks for other people's apps on GitHub.
+# Settings for "make find-apps", which looks for other people's apps on GitHub and elsewhere.
 
 # GitHub repository searches. "language:python" and the filters below are added to each.
 searches = [
@@ -14,6 +14,20 @@ searches = [
     "tkinter \"single file\"",
     "tkinter sqlite desktop",
 ]
+# Plain words for the hosts below. They match a project's name and description.
+forge_searches = ["tkinter", "ttk", "python gui", "python desktop"]
+# SourceForge shows 25 projects for each of these.
+sourceforge_searches = [
+    "tkinter", "tkinter python", "python tkinter gui", "tkinter desktop", "tkinter editor", "tkinter game", "tkinter manager",
+    "tkinter viewer", "tkinter calculator", "tkinter converter", "tkinter sqlite", "tkinter standard library", "ttk",
+]
+# Words in repository addresses archived by Software Heritage, for hosts whose own search is often unavailable. Bitbucket
+# works here too ("bitbucket.org tkinter"), but it allows few lookups an hour and nearly all are old coursework.
+archive_searches = [
+    "codeberg.org tk", "codeberg.org gui", "codeberg.org tkinter",
+]
+# PyPI has no search for programs, so read the packages with names like these and keep the ones about tkinter.
+pypi_names = "tkinter|ttk|(^|[-_])tk([-_]|$)|gui([-_]|$)"
 pushed_after = "2024-01-01"
 max_megabytes = 20
 min_lines = 300  # shorter ones are mostly tutorials
@@ -22,10 +36,85 @@ min_lines = 300  # shorter ones are mostly tutorials
 also = [
     "JonDuplain16/TkBuilder",
     "remy1777/TkinterCalculator-main",
+    # Codeberg turns away searches when it is busy. These came from a web search.
+    "https://codeberg.org/ZelphirKaltstahl/xiaolong-dictionary",
+    "https://codeberg.org/xbard/OrthoForge",
+    "https://codeberg.org/MKITOS/CBT",
+    "https://codeberg.org/mueller_minki/xprinter",
+    "https://codeberg.org/knt47/timgres",
+    "https://codeberg.org/ilja/gibme",
+    "https://codeberg.org/DeeJay/PiCameraApp",
+    "https://codeberg.org/hojak/Hex",
+    "https://codeberg.org/brent/par2deep",
+    "https://codeberg.org/Palace4Software/timesync",
+    "https://codeberg.org/Wezl/soko.py",
+    "https://codeberg.org/irmen/pyc64",
+    "https://codeberg.org/louzaonet/Paloma_Simulator",
+    "https://codeberg.org/Infrapink/calconv",
 ]
+
+# Other code hosts with a public search. "gitea" also means Forgejo. SourceHut asks robots not to use its search, and
+# Bitbucket has none.
+[[forge]]
+host = "gitlab.com"
+kind = "gitlab"
+
+[[forge]]
+host = "salsa.debian.org"
+kind = "gitlab"
+
+[[forge]]
+host = "gitlab.freedesktop.org"
+kind = "gitlab"
+
+[[forge]]
+host = "gitlab.archlinux.org"
+kind = "gitlab"
+
+[[forge]]
+host = "opencode.net"
+kind = "gitlab"
+
+[[forge]]
+host = "gitgud.io"
+kind = "gitlab"
+
+[[forge]]
+host = "framagit.org"
+kind = "gitlab"
+
+[[forge]]
+host = "forge.apps.education.fr"
+kind = "gitlab"
+
+[[forge]]
+host = "codeberg.org"
+kind = "gitea"
+
+[[forge]]
+host = "gitea.com"
+kind = "gitea"
+
+[[forge]]
+host = "git.disroot.org"
+kind = "gitea"
+
+[[forge]]
+host = "git.gay"
+kind = "gitea"
+
+[[forge]]
+host = "code.forgejo.org"
+kind = "gitea"
+
+[[forge]]
+host = "git.maronato.dev"
+kind = "gitea"
 
 # Never list these. Say why.
 [skip]
+"https://codeberg.org/oop7/IDM-Activator" = "gets around a trial period"
+"https://codeberg.org/yui__/ScreamGUI" = "unlocks paid game content"
 "VertiLaxCoder/NetBreaker" = "attack toolkit"
 "haseemajaz/MailForge-Pro" = "bulk email"
 "haseemajaz/EmailVerifier-Pro" = "bulk email"
@@ -61,3 +150,37 @@ also = [
 "ismirhas/python-web-vulnerability-scanner" = "vulnerability scanner"
 "lilikk888/py-port-scanner-monitor" = "port scanner"
 "maimai-GreeN/polyglot-image-maker" = "hides files inside pictures"
+"https://gitlab.com/bocaletto-luca-group/Send-Remote-Commands" = "sends commands to run on another computer, unencrypted"
+"https://gitlab.com/Bocaletto-Luca/PySecScope" = "collects other users' shell histories and weak spots"
+"https://gitlab.com/andy-freund/lan-hacker" = "port scanner"
+"https://gitlab.com/andy-freund/askoheat-serial-debugger" = "needs pyserial for its main job"
+"https://gitlab.com/franc-pedro/tello-console" = "needs djitellopy to fly the drone"
+"https://gitlab.com/felix-the-dev/CalculettePython" = "the full calculator doesn't open on Linux"
+"https://gitlab.com/enricogalli/python-tkinter-scrolling-frame" = "a widget, not an app"
+"https://gitlab.com/glab-forks/debian/python-team/packages/python-easygui" = "a library, not an app"
+"https://salsa.debian.org/python-team/packages/python-easygui" = "a library, not an app"
+"https://git.disroot.org/fisher74/tkinter1" = "course exercises"
+"faizanA786/blackjack" = "saves passwords as plain text"
+"hellotool/ttk-text" = "a widget, not an app"
+"itsDevlune/TkAnimator" = "a library, not an app"
+"unlibra/tkinter-unblur" = "a library, not an app"
+"XL1126/XL-GUI" = "a copy of PySimpleGUI"
+"https://codeberg.org/MKITOS/CBT" = "saves its password as plain text, with a default login"
+"https://codeberg.org/vasty8/udemy-100-days-of-code-day-028-pomodoro-gui" = "course exercise"
+"BennyShihab/heart-score-calculator" = "medical decisions, and nobody has checked it"
+"Doc314x/fritzbox-2fa-patch" = "turns off a router's two-factor check"
+"Dougwan/ESR-Disc-Patcher" = "gets around a console's copy protection"
+"Jaspreet584/Bemi" = "comes with someone's own health data"
+"Prakash-Oli/Attendance-Tracker" = "comes with what look like real students' names"
+"nadanael144/mailnet" = "course project"
+"VenkataGopiRavipati/Student-management-system-using-python" = "course project"
+"DevYoussef703/Python-password-Manager---local-password-manager" = "protects passwords with a Caesar cipher"
+"Geffed/chroma_siege" = "all rights reserved"
+"dummylaze/cc-quota-tracker" = "switches between several accounts"
+"JrYu-git/sesame" = "signs in to one kind of campus network, on Windows only"
+"https://gitlab.com/AnonUsAl1/Tb_Miner" = "a class demonstration"
+"soulalt/AliceInCradle-Trainer" = "game cheat"
+"4locker2312/DragonEye-Sniffer" = "network sniffer"
+"drawang/typing-assistant" = "imitates human typing"
+"Quang170107/bg-clicker" = "game automation"
+"arkhamvm/keypresser" = "game automation"
