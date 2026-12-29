@@ -73,4 +73,4 @@ gha-lock:
 
 gha-check:
 	gh actions-lock --verify
-	uvx zizmor==1.33.1 --offline --min-confidence medium .github/workflows
+	uvx zizmor==1.33.1 --offline .github/workflows
